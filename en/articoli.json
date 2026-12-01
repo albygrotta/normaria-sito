@@ -178,6 +178,33 @@
       ],
       "titolo_seo": "Failed the Citizenship Test? What Happens Next",
       "descrizione_seo": "Failing part of the naturalization test is not a denial: USCIS retests the failed part within 90 days. What a second failure means and how to ask for a hearing."
+    },
+    {
+      "slug": "rule-404b-other-acts",
+      "titolo": "When can a jury hear about a defendant's past crimes?",
+      "occhiello": "Law, rule by rule",
+      "sommario": "Rule 404 blocks the step from character to conduct, then lets the same evidence in for motive, knowledge, identity and other purposes. What decides an objection is the chain of reasoning behind the offer, and the written notice the prosecutor now owes before trial.",
+      "data": "2026-12-01",
+      "aggiornato": "2026-12-01",
+      "libri": [
+        "federal-rules-evidence"
+      ],
+      "fonti": [
+        {
+          "testo": "Federal Rule of Evidence 404 — Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_404"
+        },
+        {
+          "testo": "Federal Rule of Evidence 405 — Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_405"
+        },
+        {
+          "testo": "Federal Rule of Evidence 403 — Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+        }
+      ],
+      "titolo_seo": "Rule 404(b): other crimes and acts",
+      "descrizione_seo": "How Rule 404(b) blocks propensity reasoning, which purposes let other-act evidence in, and what the 2020 notice requirement asks of the prosecutor."
     }
   ]
 }
