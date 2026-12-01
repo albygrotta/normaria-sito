@@ -872,6 +872,45 @@
       "occhiello": "Concorsi in corso",
       "data": "2026-11-28",
       "aggiornato": "2026-11-28"
+    },
+    {
+      "slug": "motivazione-del-provvedimento-art-3",
+      "titolo": "Quanto deve essere motivato un provvedimento amministrativo?",
+      "occhiello": "Il diritto spiegato",
+      "sommario": "L'art. 3 della legge 241/1990 chiede presupposti di fatto, ragioni giuridiche e il legame con l'istruttoria. Quanta motivazione serva cambia con il margine di scelta dell'amministrazione, e il comma 2 esclude dall'obbligo una categoria di atti che nei quesiti viene regolarmente inclusa.",
+      "data": "2026-12-01",
+      "aggiornato": "2026-12-01",
+      "manuali": [
+        "amministrativo"
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 3 l. 241/1990, Motivazione del provvedimento — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art3"
+        },
+        {
+          "testo": "Art. 21-septies l. 241/1990, Nullità del provvedimento — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies"
+        },
+        {
+          "testo": "Art. 21-octies l. 241/1990, Annullabilità del provvedimento — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies"
+        },
+        {
+          "testo": "La motivazione del provvedimento amministrativo, scheda di diritto — Diritto.it",
+          "url": "https://www.diritto.it/la-motivazione-del-provvedimento-amministrativo-scheda-di-diritto/"
+        },
+        {
+          "testo": "La motivazione dell'atto amministrativo — Filodiritto",
+          "url": "https://www.filodiritto.com/la-motivazione-dellatto-amministrativo"
+        },
+        {
+          "testo": "La motivazione della p.a. nei concorsi pubblici — Diritto.it",
+          "url": "https://www.diritto.it/la-motivazione-della-p-a-nei-concorsi-pubblici/"
+        }
+      ],
+      "titolo_seo": "Motivazione del provvedimento: l'art. 3",
+      "descrizione_seo": "Che cosa deve contenere la motivazione di un provvedimento, quali atti ne sono esclusi, il rinvio ad altri atti e perché il vizio porta all'annullabilità."
     }
   ]
 }
