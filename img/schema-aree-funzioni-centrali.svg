@@ -1,0 +1,48 @@
+<svg viewBox="0 0 330 436" style="min-width:0;max-width:340px;margin:0 auto" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Le quattro aree del comparto Funzioni centrali secondo l'art. 13 del contratto collettivo 2019-2021, dall'alto in basso: area delle elevate professionalità, che richiede la laurea magistrale e di norma un'esperienza pluriennale, ed è l'area del concorso della Corte dei conti; area dei funzionari, laurea triennale o magistrale; area degli assistenti, scuola secondaria di secondo grado; area degli operatori, assolvimento dell'obbligo scolastico. Per l'area delle elevate professionalità il concorso chiede due requisiti insieme: la laurea magistrale nelle classi indicate dal bando e almeno tre anni di lavoro documentato presso una pubblica amministrazione, in posizioni per cui è richiesta la laurea. Le domande si chiudono il 28 dicembre 2026 alle 16.30.">
+  <style>
+    .m { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    .s { font-family: "IBM Plex Sans", system-ui, sans-serif; }
+    .cap { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; }
+    .area { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 12px; font-weight: 600; }
+    .req { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 9.5px; }
+    .vce { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 10.5px; }
+  </style>
+  <rect width="330" height="436" fill="#F5F0E6"/>
+
+  <text x="0" y="13" class="cap" fill="#9E2B25">Comparto funzioni centrali</text>
+  <line x1="0" y1="24" x2="330" y2="24" stroke="#111D30" stroke-opacity="0.18"/>
+  <text x="0" y="42" class="s" font-size="11" fill="#4A5468">Le quattro aree dell'art. 13 del contratto</text>
+  <text x="0" y="57" class="s" font-size="11" fill="#4A5468">2019-2021, e il titolo per entrarci.</text>
+
+  <g>
+    <rect x="0" y="76" width="330" height="50" fill="#9E2B25" fill-opacity="0.09" stroke="#9E2B25" stroke-opacity="0.55"/>
+    <rect x="0" y="76" width="4" height="50" fill="#9E2B25"/>
+    <text x="14" y="98" class="area" fill="#111D30">Elevate professionalità</text>
+    <text x="320" y="97" text-anchor="end" class="cap" fill="#9E2B25">il bando</text>
+    <text x="14" y="115" class="req" fill="#4A5468">Laurea magistrale e, di norma, esperienza pluriennale</text>
+
+    <rect x="0" y="132" width="330" height="50" fill="#111D30" fill-opacity="0.05" stroke="#111D30" stroke-opacity="0.22"/>
+    <text x="14" y="154" class="area" fill="#111D30">Funzionari</text>
+    <text x="14" y="171" class="req" fill="#4A5468">Laurea triennale o magistrale</text>
+
+    <rect x="0" y="188" width="330" height="50" fill="#111D30" fill-opacity="0.05" stroke="#111D30" stroke-opacity="0.22"/>
+    <text x="14" y="210" class="area" fill="#111D30">Assistenti</text>
+    <text x="14" y="227" class="req" fill="#4A5468">Scuola secondaria di secondo grado</text>
+
+    <rect x="0" y="244" width="330" height="50" fill="#111D30" fill-opacity="0.05" stroke="#111D30" stroke-opacity="0.22"/>
+    <text x="14" y="266" class="area" fill="#111D30">Operatori</text>
+    <text x="14" y="283" class="req" fill="#4A5468">Assolvimento dell'obbligo scolastico</text>
+  </g>
+
+  <line x1="0" y1="316" x2="330" y2="316" stroke="#111D30" stroke-opacity="0.18"/>
+
+  <g>
+    <text x="0" y="338" class="cap" fill="#9E2B25">I due requisiti, insieme</text>
+    <text x="0" y="360" class="vce" fill="#111D30">1. Laurea magistrale nella classe indicata</text>
+    <text x="14" y="375" class="vce" fill="#111D30">dal bando per il codice scelto.</text>
+    <text x="0" y="395" class="vce" fill="#111D30">2. Almeno 3 anni in una pubblica</text>
+    <text x="14" y="410" class="vce" fill="#111D30">amministrazione, in posizioni da laureato.</text>
+    <text x="0" y="431" class="m" font-size="10" fill="#4A5468">Domande entro il 28 dicembre 2026, ore 16.30</text>
+  </g>
+</svg>
