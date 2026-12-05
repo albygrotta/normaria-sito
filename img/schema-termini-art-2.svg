@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 492" width="330" height="492"
+     role="img" aria-label="I termini di conclusione del procedimento previsti dall'articolo 2 della legge 241/1990 e le tre strade che si aprono quando il termine scade"
+     style="min-width:0;max-width:340px;margin:0 auto">
+  <style>
+    .bg   { fill:#F5F0E6; }
+    .card { fill:#ffffff; stroke:#D8D0BE; stroke-width:1; }
+    .head { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.6px; }
+    .big  { font-family:"IBM Plex Mono",monospace; font-size:25px; font-weight:500;
+            fill:#111D30; }
+    .t    { font-family:"IBM Plex Sans",sans-serif; font-size:13px; font-weight:600; fill:#111D30; }
+    .d    { font-family:"IBM Plex Sans",sans-serif; font-size:12px; fill:#4A5468; }
+    .sm   { font-family:"IBM Plex Sans",sans-serif; font-size:10.5px; fill:#4A5468; }
+    .e    { font-family:"IBM Plex Mono",monospace; font-size:9.5px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.1px; }
+    .foot { font-family:"IBM Plex Sans",sans-serif; font-size:11.5px; fill:#4A5468; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="330" height="492"/>
+
+  <text class="head" x="14" y="22">QUANTO TEMPO HA LA PA</text>
+  <line x1="14" y1="32" x2="316" y2="32" stroke="#9E2B25" stroke-width="2"/>
+
+  <rect class="card" x="14" y="46" width="302" height="86" rx="2"/>
+  <text class="big" x="64" y="84" text-anchor="middle">30</text>
+  <text class="sm" x="64" y="104" text-anchor="middle">giorni: la regola</text>
+  <text class="sm" x="64" y="120" text-anchor="middle">comma 2</text>
+  <line x1="114" y1="60" x2="114" y2="118" stroke="#D8D0BE" stroke-width="1"/>
+  <text class="big" x="165" y="84" text-anchor="middle">90</text>
+  <text class="sm" x="165" y="104" text-anchor="middle">massimo d.P.C.M.</text>
+  <text class="sm" x="165" y="120" text-anchor="middle">comma 3</text>
+  <line x1="216" y1="60" x2="216" y2="118" stroke="#D8D0BE" stroke-width="1"/>
+  <text class="big" x="266" y="84" text-anchor="middle">180</text>
+  <text class="sm" x="266" y="104" text-anchor="middle">casi complessi</text>
+  <text class="sm" x="266" y="120" text-anchor="middle">comma 4</text>
+
+  <text class="e" x="14" y="150">SI CONTANO DAL RICEVIMENTO DELLA DOMANDA</text>
+  <text class="e" x="14" y="164">SOSPENDIBILI UNA VOLTA, PER MAX 30 GIORNI</text>
+  <line x1="14" y1="178" x2="316" y2="178" stroke="#D8D0BE" stroke-width="1"/>
+
+  <text class="head" x="14" y="200">IL TERMINE SCADE: TRE STRADE</text>
+
+  <rect class="card" x="14" y="212" width="302" height="68" rx="2"/>
+  <rect x="14" y="212" width="3" height="68" fill="#9E2B25"/>
+  <text class="t" x="30" y="234">Potere sostitutivo</text>
+  <text class="d" x="30" y="254">Un'altra figura conclude entro</text>
+  <text class="d" x="30" y="270">la metà del termine originario</text>
+
+  <rect class="card" x="14" y="290" width="302" height="68" rx="2"/>
+  <rect x="14" y="290" width="3" height="68" fill="#9E2B25"/>
+  <text class="t" x="30" y="312">Ricorso al giudice</text>
+  <text class="d" x="30" y="332">Accertamento dell'obbligo di</text>
+  <text class="d" x="30" y="348">provvedere, entro un anno</text>
+
+  <rect class="card" x="14" y="368" width="302" height="68" rx="2"/>
+  <rect x="14" y="368" width="3" height="68" fill="#9E2B25"/>
+  <text class="t" x="30" y="390">Indennizzo per il ritardo</text>
+  <text class="d" x="30" y="410">30 euro al giorno, fino a 2.000,</text>
+  <text class="d" x="30" y="426">nei procedimenti d'impresa</text>
+
+  <line x1="14" y1="452" x2="316" y2="452" stroke="#D8D0BE" stroke-width="1"/>
+  <text class="foot" x="14" y="470">Alla scadenza il potere di provvedere resta.</text>
+  <text class="foot" x="14" y="484">Il provvedimento tardivo è valido.</text>
+</svg>
