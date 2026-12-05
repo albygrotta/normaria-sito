@@ -952,6 +952,41 @@
       ],
       "titolo_seo": "Corte dei conti, 32 posti: chi può fare domanda",
       "descrizione_seo": "Area elevate professionalità: servono laurea magistrale e tre anni in una PA. Otto codici, preselezione sui titoli, scritto lungo. Scadenza 28 dicembre."
+    },
+    {
+      "slug": "termini-del-procedimento-art-2",
+      "titolo": "Entro quanto tempo la pubblica amministrazione deve rispondere?",
+      "occhiello": "Il diritto spiegato",
+      "sommario": "Trenta giorni sono la regola, ma solo per le amministrazioni statali e gli enti pubblici nazionali. Alla scadenza il potere di provvedere resta e il provvedimento tardivo è valido: quello che cambia sono le strade aperte a chi aspetta, fra potere sostitutivo, ricorso al giudice, indennizzo e risarcimento.",
+      "data": "2026-12-05",
+      "aggiornato": "2026-12-05",
+      "manuali": [
+        "amministrativo"
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 2 l. 241/1990, Conclusione del procedimento — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2"
+        },
+        {
+          "testo": "Art. 2-bis l. 241/1990, Conseguenze per il ritardo — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2bis"
+        },
+        {
+          "testo": "Art. 28 d.l. 69/2013, Indennizzo da ritardo — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-06-21;69~art28"
+        },
+        {
+          "testo": "Artt. 30 e 31 del codice del processo amministrativo — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104"
+        },
+        {
+          "testo": "Rassegna sul risarcimento del danno, 27 settembre 2025 — Giustizia amministrativa",
+          "url": "https://www.giustizia-amministrativa.it/documents/20142/77374442/Rassegna+risarcimento+del+danno+27+settembre+2025.pdf/a7b0d21e-2346-5b3b-89d0-616a5d45b482"
+        }
+      ],
+      "titolo_seo": "I termini del procedimento: l'art. 2",
+      "descrizione_seo": "Trenta, novanta e centottanta giorni, la sospensione, il potere sostitutivo, il ricorso entro un anno e l'indennizzo di 30 euro al giorno per il ritardo."
     }
   ]
 }

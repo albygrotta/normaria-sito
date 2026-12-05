@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://normaria.net/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
+  <url><loc>https://normaria.net/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
   <url><loc>https://normaria.net/metodo.html</loc><priority>0.9</priority></url>
-  <url><loc>https://normaria.net/articoli.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://normaria.net/articoli.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://normaria.net/video.html</loc><priority>0.7</priority></url>
+  <url><loc>https://normaria.net/articoli/termini-del-procedimento-art-2.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/articoli/concorso-corte-dei-conti-32-elevate-professionalita.html</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/articoli/motivazione-del-provvedimento-art-3.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/articoli/concorso-senato-segretari-parlamentari-preliminare.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
@@ -32,8 +33,8 @@
   <url><loc>https://normaria.net/articoli/concorso-asmel-2026-elenchi-idonei.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/articoli/accesso-agli-atti-tre-forme.html</loc><lastmod>2026-09-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/articoli/concorso-coesione-2026-882-posti.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
-  <url><loc>https://normaria.net/en/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://normaria.net/en/articles.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://normaria.net/en/</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://normaria.net/en/articles.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
   <url><loc>https://normaria.net/en/articles/the-65-20-rule.html</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/en/articles/the-2025-civics-test.html</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/en/articles/the-naturalization-interview.html</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
@@ -41,6 +42,7 @@
   <url><loc>https://normaria.net/en/articles/hearsay-in-plain-words.html</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/en/articles/failing-part-of-the-naturalization-test.html</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/en/articles/rule-404b-other-acts.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://normaria.net/en/articles/hesi-a2-math-section.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://normaria.net/privacy.html</loc><priority>0.3</priority></url>
   <url><loc>https://normaria.net/cookie.html</loc><priority>0.3</priority></url>
 </urlset>
