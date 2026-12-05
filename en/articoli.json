@@ -205,6 +205,41 @@
       ],
       "titolo_seo": "Rule 404(b): other crimes and acts",
       "descrizione_seo": "How Rule 404(b) blocks propensity reasoning, which purposes let other-act evidence in, and what the 2020 notice requirement asks of the prosecutor."
+    },
+    {
+      "slug": "hesi-a2-math-section",
+      "titolo": "HESI A2 math: 55 questions, 50 minutes, and five that do not count",
+      "occhiello": "Exam preparation",
+      "sommario": "The published outline gives the math section 55 items and 50 minutes, and Elsevier's own totals show that five of those items are unscored pilot questions. What the section asks is mostly conversion: fractions to percentages, metric to household units, the clock to military time.",
+      "data": "2026-12-05",
+      "aggiornato": "2026-12-05",
+      "libri": [
+        "hesi-a2"
+      ],
+      "fonti": [
+        {
+          "testo": "HESI Admission Assessment exam overview, item counts and times (Elsevier document) — East Central University",
+          "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
+        },
+        {
+          "testo": "Admission Assessment Exam Review, 6th edition, subject areas — Elsevier",
+          "url": "https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0"
+        },
+        {
+          "testo": "HESI A2 requirements and frequently asked questions — Temple College",
+          "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
+        },
+        {
+          "testo": "HESI A2 nursing entrance exam preparation guide — Germanna Community College",
+          "url": "https://germanna.edu/sites/default/files/2025-07/HESI-A2-Nursing-Entrance-Exam-Preparation-Guide.pdf"
+        },
+        {
+          "testo": "About the nursing entrance exam, calculator policy — Denver College of Nursing",
+          "url": "https://www.denvercollegeofnursing.edu/content/denver/en/admissions/about-the-entrance-exam.html"
+        }
+      ],
+      "titolo_seo": "HESI A2 math section, question by question",
+      "descrizione_seo": "The math section has 55 items in 50 minutes, five of them unscored. What it covers, the on-screen calculator, and why conversion decides the result."
     }
   ]
 }
