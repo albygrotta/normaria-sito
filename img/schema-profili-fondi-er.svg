@@ -1,0 +1,66 @@
+<svg viewBox="0 0 330 446" xmlns="http://www.w3.org/2000/svg" role="img"
+     style="min-width:0;max-width:340px;margin:0 auto"
+     aria-label="I tre profili del concorso della Regione Emilia-Romagna per quattordici funzionari sui fondi europei. Profilo A, procedure amministrative: 8 posti, di cui 4 riservati, 140 ammessi alla prova scritta. Profilo B, programmi e progetti: 4 posti, di cui 2 riservati, 70 ammessi. Profilo C, risorse economiche e finanziarie: 2 posti, di cui 1 riservato, 70 ammessi.">
+  <style>
+    .m { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    .s { font-family: "IBM Plex Sans", system-ui, sans-serif; }
+    .cap { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+    .lettera { font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; }
+    .nome { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 12px; font-weight: 600; }
+    .cifra { font-family: "IBM Plex Mono", monospace; font-size: 22px; font-weight: 500; }
+    .voce { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 9px; letter-spacing: 0.04em; }
+  </style>
+  <rect width="330" height="446" fill="#F5F0E6"/>
+
+  <text x="10" y="18" class="m cap" fill="#9E2B25">Una domanda, un solo profilo</text>
+  <line x1="10" y1="27" x2="320" y2="27" stroke="#111D30" stroke-opacity="0.2"/>
+
+  <!-- A -->
+  <rect x="10" y="40" width="310" height="124" fill="none" stroke="#111D30" stroke-opacity="0.3"/>
+  <text x="22" y="66" class="lettera" fill="#9E2B25">A</text>
+  <text x="46" y="60" class="nome" fill="#111D30">Procedure</text>
+  <text x="46" y="75" class="nome" fill="#111D30">amministrative</text>
+  <line x1="22" y1="88" x2="308" y2="88" stroke="#111D30" stroke-opacity="0.15"/>
+  <text x="22" y="118" class="cifra" fill="#111D30">8</text>
+  <text x="22" y="134" class="voce" fill="#4A5468">posti</text>
+  <text x="22" y="147" class="voce" fill="#4A5468">banditi</text>
+  <text x="118" y="118" class="cifra" fill="#9E2B25">4</text>
+  <text x="118" y="134" class="voce" fill="#4A5468">di cui</text>
+  <text x="118" y="147" class="voce" fill="#4A5468">riservati</text>
+  <text x="214" y="118" class="cifra" fill="#111D30">140</text>
+  <text x="214" y="134" class="voce" fill="#4A5468">ammessi</text>
+  <text x="214" y="147" class="voce" fill="#4A5468">allo scritto</text>
+
+  <!-- B -->
+  <rect x="10" y="176" width="310" height="124" fill="none" stroke="#111D30" stroke-opacity="0.3"/>
+  <text x="22" y="202" class="lettera" fill="#9E2B25">B</text>
+  <text x="46" y="196" class="nome" fill="#111D30">Programmi, progetti,</text>
+  <text x="46" y="211" class="nome" fill="#111D30">servizi e policy</text>
+  <line x1="22" y1="224" x2="308" y2="224" stroke="#111D30" stroke-opacity="0.15"/>
+  <text x="22" y="254" class="cifra" fill="#111D30">4</text>
+  <text x="22" y="270" class="voce" fill="#4A5468">posti</text>
+  <text x="22" y="283" class="voce" fill="#4A5468">banditi</text>
+  <text x="118" y="254" class="cifra" fill="#9E2B25">2</text>
+  <text x="118" y="270" class="voce" fill="#4A5468">di cui</text>
+  <text x="118" y="283" class="voce" fill="#4A5468">riservati</text>
+  <text x="214" y="254" class="cifra" fill="#111D30">70</text>
+  <text x="214" y="270" class="voce" fill="#4A5468">ammessi</text>
+  <text x="214" y="283" class="voce" fill="#4A5468">allo scritto</text>
+
+  <!-- C -->
+  <rect x="10" y="312" width="310" height="124" fill="none" stroke="#111D30" stroke-opacity="0.3"/>
+  <text x="22" y="338" class="lettera" fill="#9E2B25">C</text>
+  <text x="46" y="332" class="nome" fill="#111D30">Risorse economiche</text>
+  <text x="46" y="347" class="nome" fill="#111D30">e finanziarie</text>
+  <line x1="22" y1="360" x2="308" y2="360" stroke="#111D30" stroke-opacity="0.15"/>
+  <text x="22" y="390" class="cifra" fill="#111D30">2</text>
+  <text x="22" y="406" class="voce" fill="#4A5468">posti</text>
+  <text x="22" y="419" class="voce" fill="#4A5468">banditi</text>
+  <text x="118" y="390" class="cifra" fill="#9E2B25">1</text>
+  <text x="118" y="406" class="voce" fill="#4A5468">di cui</text>
+  <text x="118" y="419" class="voce" fill="#4A5468">riservato</text>
+  <text x="214" y="390" class="cifra" fill="#111D30">70</text>
+  <text x="214" y="406" class="voce" fill="#4A5468">ammessi</text>
+  <text x="214" y="419" class="voce" fill="#4A5468">allo scritto</text>
+
+</svg>
