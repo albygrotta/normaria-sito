@@ -240,6 +240,37 @@
       ],
       "titolo_seo": "HESI A2 math section, question by question",
       "descrizione_seo": "The math section has 55 items in 50 minutes, five of them unscored. What it covers, the on-screen calculator, and why conversion decides the result."
+    },
+    {
+      "slug": "authenticating-text-messages-rule-901",
+      "titolo": "What does it take to get a text message in front of a jury?",
+      "occhiello": "Law, rule by rule",
+      "sommario": "Rule 901 asks for evidence sufficient to support a finding that the item is what the proponent says it is. The judge does not decide the screenshot is genuine, only that a jury could find it so. The four methods that carry most cases, the notice trap in Rule 902, and why clearing authentication settles nothing about hearsay.",
+      "data": "2026-12-10",
+      "aggiornato": "2026-12-10",
+      "libri": [
+        "federal-rules-evidence"
+      ],
+      "fonti": [
+        {
+          "testo": "Rule 901, Authenticating or Identifying Evidence, with advisory committee notes — Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_901"
+        },
+        {
+          "testo": "Rule 902, Evidence That Is Self-Authenticating, including the 2017 additions (13) and (14) — Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_902"
+        },
+        {
+          "testo": "Rule 104, Preliminary Questions, on conditional relevance — Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_104"
+        },
+        {
+          "testo": "Rule 403, Excluding Relevant Evidence for Prejudice, Confusion, Waste of Time — Legal Information Institute, Cornell Law School",
+          "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+        }
+      ],
+      "titolo_seo": "Authenticating text messages under Rule 901",
+      "descrizione_seo": "What Rule 901 requires, the four methods that carry most cases, the Rule 902 certificates for digital records, and the notice requirement that defeats them."
     }
   ]
 }
