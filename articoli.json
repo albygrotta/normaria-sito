@@ -1019,6 +1019,41 @@
       ],
       "titolo_seo": "Concorso Regione Emilia-Romagna: 14 funzionari sui fondi europei",
       "descrizione_seo": "Tre profili fra cui sceglierne uno solo, 8-4-2 posti, sette riserve, preselezione da 30 quesiti in 30 minuti e domande entro le 13:00 del 23 dicembre 2026."
+    },
+    {
+      "slug": "nullita-e-annullabilita-provvedimento",
+      "titolo": "Un provvedimento illegittimo è nullo o soltanto annullabile?",
+      "occhiello": "Il diritto spiegato",
+      "sommario": "La legge 241/1990 distingue tre esiti per un provvedimento viziato: la nullità dell'art. 21-septies, l'annullabilità dell'art. 21-octies, comma 1, e i vizi che il comma 2 rende irrilevanti. Cambiano gli effetti dell'atto e cambiano i termini: sessanta giorni per chiedere l'annullamento, centottanta per far dichiarare la nullità.",
+      "data": "2026-12-10",
+      "aggiornato": "2026-12-10",
+      "manuali": [
+        "amministrativo"
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 21-septies della legge 241/1990, nullità del provvedimento, testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies!vig="
+        },
+        {
+          "testo": "Art. 21-octies della legge 241/1990, annullabilità del provvedimento, testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies!vig="
+        },
+        {
+          "testo": "Art. 21-nonies della legge 241/1990, annullamento d'ufficio, testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
+        },
+        {
+          "testo": "Codice del processo amministrativo (d.lgs. 104/2010), artt. 29, 31 e 114, testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104!vig="
+        },
+        {
+          "testo": "Nullità del provvedimento amministrativo: inquadramento e giurisprudenza sull'art. 21-septies — Brocardi",
+          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21septies.html"
+        }
+      ],
+      "titolo_seo": "Nullità e annullabilità del provvedimento amministrativo",
+      "descrizione_seo": "Artt. 21-septies e 21-octies della legge 241/1990: quando il provvedimento è nullo, quando è annullabile, i vizi che non contano e i termini di 60 e 180 giorni."
     }
   ]
 }
