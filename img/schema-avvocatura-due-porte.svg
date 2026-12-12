@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 474" role="img" style="min-width:0;max-width:340px;margin:0 auto">
+  <defs>
+    <marker id="pa" markerWidth="8" markerHeight="8" refX="4" refY="3.2" orient="auto">
+      <path d="M0 0 L6.4 3.2 L0 6.4 z" fill="#9E2B25"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="330" height="474" fill="#F5F0E6"/>
+
+  <text x="26" y="20" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.6" fill="#9E2B25">VIA INTERNA</text>
+
+  <rect x="26" y="28" width="278" height="26" fill="none" stroke="#111D30" stroke-width="1"/>
+  <text x="165" y="45" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.4" fill="#111D30">LAUREA IN GIURISPRUDENZA</text>
+
+  <line x1="165" y1="54" x2="165" y2="66" stroke="#9E2B25" stroke-width="1" marker-end="url(#pa)"/>
+
+  <rect x="26" y="70" width="278" height="42" fill="none" stroke="#111D30" stroke-width="1"/>
+  <text x="165" y="87" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.4" fill="#111D30">CONCORSO PER PROCURATORE</text>
+  <text x="165" y="102" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#4A5468">18-35 anni, 3 scritte, soglia 6/10</text>
+
+  <line x1="165" y1="112" x2="165" y2="124" stroke="#9E2B25" stroke-width="1" marker-end="url(#pa)"/>
+
+  <rect x="26" y="128" width="278" height="42" fill="none" stroke="#111D30" stroke-width="1"/>
+  <text x="165" y="145" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.4" fill="#111D30">PROCURATORE DELLO STATO</text>
+  <text x="165" y="160" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#4A5468">almeno 2 anni di servizio effettivo</text>
+
+  <text x="26" y="196" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1.6" fill="#9E2B25">VIA ESTERNA</text>
+
+  <rect x="26" y="204" width="278" height="178" fill="none" stroke="#4A5468" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="42" y="224" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">avvocati iscritti all'albo da 6 anni</text>
+  <text x="42" y="248" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">magistrati ordinari, militari,</text>
+  <text x="42" y="261" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">amministrativi e tributari</text>
+  <text x="42" y="285" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">dipendenti statali con 5 anni</text>
+  <text x="42" y="298" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">e abilitazione forense</text>
+  <text x="42" y="322" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">professori di materie giuridiche</text>
+  <text x="42" y="335" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">con abilitazione forense</text>
+  <text x="42" y="359" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">dipendenti di regioni ed enti con</text>
+  <text x="42" y="372" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#111D30">5 anni e abilitazione forense</text>
+  <rect x="32" y="218" width="4" height="4" fill="#9E2B25"/>
+  <rect x="32" y="242" width="4" height="4" fill="#9E2B25"/>
+  <rect x="32" y="279" width="4" height="4" fill="#9E2B25"/>
+  <rect x="32" y="316" width="4" height="4" fill="#9E2B25"/>
+  <rect x="32" y="353" width="4" height="4" fill="#9E2B25"/>
+
+  <line x1="165" y1="382" x2="165" y2="396" stroke="#9E2B25" stroke-width="1" marker-end="url(#pa)"/>
+
+  <polyline points="26,149 12,149 12,431 22,431" fill="none" stroke="#9E2B25" stroke-width="1" marker-end="url(#pa)"/>
+
+  <rect x="26" y="400" width="278" height="58" fill="#111D30"/>
+  <text x="165" y="420" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="0.4" fill="#F5F0E6">CONCORSO PER AVVOCATO</text>
+  <text x="165" y="434" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="0.4" fill="#F5F0E6">DELLO STATO, 15 POSTI</text>
+  <text x="165" y="449" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="9.5" fill="#B9C0CC">domande entro il 19 gennaio 2027</text>
+</svg>
