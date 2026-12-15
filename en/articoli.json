@@ -271,6 +271,42 @@
       ],
       "titolo_seo": "Authenticating text messages under Rule 901",
       "descrizione_seo": "What Rule 901 requires, the four methods that carry most cases, the Rule 902 certificates for digital records, and the notice requirement that defeats them."
+    },
+    {
+      "slug": "the-english-test-what-counts-as-passing",
+      "titolo": "The English test: who takes it, and what counts as passing",
+      "occhiello": "The test explained",
+      "sommario": "Speaking is judged from the interview itself, while reading and writing each ask for one correct sentence out of three. What fails a sentence, who is exempt by age and length of residence, and why the 65/20 rule belongs to the civics side.",
+      "data": "2026-12-15",
+      "aggiornato": "2026-12-15",
+      "titolo_seo": "The English test: what counts as passing",
+      "descrizione_seo": "One sentence out of three for reading and for writing, speaking judged during the N-400 interview, and the 50/20 and 55/15 exemptions explained.",
+      "libri": [
+        "us-citizenship-128",
+        "us-citizenship-seniors"
+      ],
+      "fonti": [
+        {
+          "testo": "8 CFR 312.1 — English literacy requirement and exceptions, Cornell LII",
+          "url": "https://www.law.cornell.edu/cfr/text/8/312.1"
+        },
+        {
+          "testo": "8 CFR 312.2 — Knowledge of history and government, Cornell LII",
+          "url": "https://www.law.cornell.edu/cfr/text/8/312.2"
+        },
+        {
+          "testo": "The Naturalization Interview and Test — USCIS",
+          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test"
+        },
+        {
+          "testo": "USCIS Policy Manual, Volume 12, Part E, Chapter 2: English and Civics Testing",
+          "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+        },
+        {
+          "testo": "8 CFR 312.5 — Failure to meet the requirements, Cornell LII",
+          "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
+        }
+      ]
     }
   ]
 }
