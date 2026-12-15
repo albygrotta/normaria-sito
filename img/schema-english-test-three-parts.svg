@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 484" width="330" height="484"
+     role="img" aria-label="The three parts of the English test at the naturalization interview: speaking, reading and writing, and what ends each part"
+     style="min-width:0;max-width:340px;margin:0 auto">
+  <style>
+    .bg   { fill:#F5F0E6; }
+    .card { fill:#ffffff; stroke:#D8D0BE; stroke-width:1; }
+    .head { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.6px; }
+    .n    { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500; fill:#F5F0E6; }
+    .t    { font-family:"IBM Plex Sans",sans-serif; font-size:13px; font-weight:600; fill:#111D30; }
+    .a    { font-family:"IBM Plex Mono",monospace; font-size:9.5px; font-weight:500;
+            fill:#4A5468; letter-spacing:1px; }
+    .d    { font-family:"IBM Plex Sans",sans-serif; font-size:12px; fill:#4A5468; }
+    .e    { font-family:"IBM Plex Mono",monospace; font-size:9.5px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.1px; }
+    .foot { font-family:"IBM Plex Sans",sans-serif; font-size:11.5px; fill:#4A5468; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="330" height="484"/>
+  <text class="head" x="14" y="22">THE ENGLISH TEST: THREE PARTS</text>
+  <line x1="14" y1="32" x2="316" y2="32" stroke="#9E2B25" stroke-width="2"/>
+
+  <rect class="card" x="14" y="46" width="302" height="120" rx="2"/>
+  <rect x="28" y="60" width="18" height="18" rx="2" fill="#9E2B25"/>
+  <text class="n" x="33.5" y="73">1</text>
+  <text class="t" x="56" y="74">Speaking</text>
+  <text class="a" x="56" y="92">8 CFR 312.1(c)(1)</text>
+  <text class="d" x="56" y="112">Judged from the answers to the</text>
+  <text class="d" x="56" y="128">officer's questions on Form N-400.</text>
+  <text class="e" x="56" y="150">NOT A SEPARATE EXERCISE</text>
+
+  <rect class="card" x="14" y="178" width="302" height="120" rx="2"/>
+  <rect x="28" y="192" width="18" height="18" rx="2" fill="#9E2B25"/>
+  <text class="n" x="33.5" y="205">2</text>
+  <text class="t" x="56" y="206">Reading</text>
+  <text class="a" x="56" y="224">READING VOCABULARY LIST</text>
+  <text class="d" x="56" y="244">Read aloud so the meaning comes</text>
+  <text class="d" x="56" y="260">through. Short words may be dropped.</text>
+  <text class="e" x="56" y="282">ONE SENTENCE OUT OF THREE</text>
+
+  <rect class="card" x="14" y="310" width="302" height="120" rx="2"/>
+  <rect x="28" y="324" width="18" height="18" rx="2" fill="#9E2B25"/>
+  <text class="n" x="33.5" y="337">3</text>
+  <text class="t" x="56" y="338">Writing</text>
+  <text class="a" x="56" y="356">WRITING VOCABULARY LIST</text>
+  <text class="d" x="56" y="376">Dictated. Spelling errors are allowed,</text>
+  <text class="d" x="56" y="392">but abbreviations are marked wrong.</text>
+  <text class="e" x="56" y="414">ONE SENTENCE OUT OF THREE</text>
+
+  <text class="foot" x="14" y="454">Exempt by age and residence: 50/20 and 55/15.</text>
+  <text class="foot" x="14" y="470">The civics test applies either way.</text>
+</svg>
