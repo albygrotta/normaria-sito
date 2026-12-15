@@ -1091,6 +1091,46 @@
       ],
       "titolo_seo": "Concorso avvocato dello Stato 2026: chi può fare domanda",
       "descrizione_seo": "Quindici posti di avvocato dello Stato, domande entro il 19 gennaio 2027: le nove categorie ammesse, le quattro prove scritte da otto ore, le soglie di 8 e 7 e la via del concorso per procuratore."
+    },
+    {
+      "slug": "scia-termini-potere-inibitorio",
+      "titolo": "SCIA: per quanto tempo l'amministrazione può ancora fermare l'attività?",
+      "occhiello": "Il diritto spiegato",
+      "sommario": "L'attività parte il giorno della segnalazione e il controllo arriva dopo: sessanta giorni per il divieto, trenta in edilizia, poi l'autotutela. Dal 18 dicembre 2025 il tetto è di sei mesi, e si contano dalla presentazione.",
+      "data": "2026-12-15",
+      "aggiornato": "2026-12-15",
+      "titolo_seo": "SCIA: entro quando l'ufficio può intervenire",
+      "descrizione_seo": "Sessanta giorni per il divieto, trenta in edilizia, poi sei mesi di autotutela dalla presentazione: i termini dell'art. 19 della legge 241/1990.",
+      "manuali": [
+        "amministrativo",
+        "bibbia-camera-commercio"
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 19 della legge 7 agosto 1990, n. 241 (SCIA), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art19!vig="
+        },
+        {
+          "testo": "Art. 21-nonies della legge 241/1990 (annullamento d'ufficio), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
+        },
+        {
+          "testo": "Legge 2 dicembre 2025, n. 182 (semplificazione 2025) — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-02;182"
+        },
+        {
+          "testo": "Decreto legge 19 febbraio 2026, n. 19, conv. l. 20 aprile 2026, n. 50 — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19"
+        },
+        {
+          "testo": "Consiglio di Stato 7 novembre 2025, n. 8680: termine perentorio e potere inibitorio sulla SCIA — LavoriPubblici",
+          "url": "https://www.lavoripubblici.it/news/scia-commerciale-potere-inibitorio-termini-affidamento-consiglio-stato-8680-2025-37183"
+        },
+        {
+          "testo": "TAR Veneto, sez. II, 3 marzo 2026, n. 508: decorrenza e natura decadenziale del termine — Rivista giuridica dei comuni",
+          "url": "https://www.rivistagiuridicadeicomuni.eu/2026/03/14/scia-potere-di-autotutela-e-decorrenza-del-termine/"
+        }
+      ]
     }
   ]
 }
