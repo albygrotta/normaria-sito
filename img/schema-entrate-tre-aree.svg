@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 450" style="min-width:0;max-width:340px;margin:0 auto" role="img" aria-label="Le tre aree della prova scritta del concorso Agenzia delle Entrate, con punteggio massimo e soglia minima">
+  <rect width="330" height="450" fill="#F5F0E6"/>
+  <text x="30" y="40" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="2" fill="#9E2B25">LA PROVA SCRITTA</text>
+  <text x="30" y="62" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#111D30">100 punti, divisi in tre aree</text>
+  <line x1="30" y1="76" x2="300" y2="76" stroke="#9E2B25" stroke-width="2"/>
+
+  <!-- PRIMA AREA: max 50, min 35 -->
+  <text x="30" y="106" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#111D30">PRIMA AREA</text>
+  <text x="30" y="122" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#4A5468">diritto tributario, teoria dell'imposta</text>
+  <rect x="30" y="130" width="250" height="20" fill="#E6DECE" stroke="#111D30" stroke-width="1"/>
+  <rect x="30" y="130" width="175" height="20" fill="#111D30" opacity="0.18"/>
+  <line x1="205" y1="126" x2="205" y2="154" stroke="#9E2B25" stroke-width="2.5"/>
+  <text x="286" y="144" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111D30">50</text>
+  <text x="205" y="168" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9E2B25" text-anchor="middle">min 35</text>
+
+  <!-- SECONDA AREA: max 30, min 21 -->
+  <text x="30" y="200" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#111D30">SECONDA AREA</text>
+  <text x="30" y="216" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#4A5468">civile e commerciale, crisi, contabilità</text>
+  <rect x="30" y="224" width="150" height="20" fill="#E6DECE" stroke="#111D30" stroke-width="1"/>
+  <rect x="30" y="224" width="105" height="20" fill="#111D30" opacity="0.18"/>
+  <line x1="135" y1="220" x2="135" y2="248" stroke="#9E2B25" stroke-width="2.5"/>
+  <text x="186" y="238" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111D30">30</text>
+  <text x="135" y="262" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9E2B25" text-anchor="middle">min 21</text>
+
+  <!-- TERZA AREA: max 20, min 14 -->
+  <text x="30" y="294" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#111D30">TERZA AREA</text>
+  <text x="30" y="310" font-family="IBM Plex Sans, sans-serif" font-size="10" fill="#4A5468">UE, amministrativo, penale, inglese, informatica</text>
+  <rect x="30" y="318" width="100" height="20" fill="#E6DECE" stroke="#111D30" stroke-width="1"/>
+  <rect x="30" y="318" width="70" height="20" fill="#111D30" opacity="0.18"/>
+  <line x1="100" y1="314" x2="100" y2="342" stroke="#9E2B25" stroke-width="2.5"/>
+  <text x="136" y="332" font-family="IBM Plex Mono, monospace" font-size="11" fill="#111D30">20</text>
+  <text x="100" y="356" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9E2B25" text-anchor="middle">min 14</text>
+
+  <line x1="30" y1="382" x2="300" y2="382" stroke="#111D30" stroke-width="1"/>
+  <text x="30" y="404" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="1.5" fill="#9E2B25">IDONEITÀ</text>
+  <text x="30" y="424" font-family="IBM Plex Sans, sans-serif" font-size="11.5" fill="#111D30">70 punti sul totale e il minimo in</text>
+  <text x="30" y="438" font-family="IBM Plex Sans, sans-serif" font-size="11.5" fill="#111D30">ognuna delle tre aree.</text>
+</svg>
