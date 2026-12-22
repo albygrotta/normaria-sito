@@ -1160,6 +1160,50 @@
           "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
         }
       ]
+    },
+    {
+      "slug": "obbligo-astensione-conflitto-interessi",
+      "titolo": "Quando un funzionario pubblico deve astenersi da una decisione?",
+      "occhiello": "Il diritto spiegato",
+      "sommario": "L'obbligo nasce dall'art. 6-bis della legge 241/1990 e riguarda anche chi scrive un parere. I casi stanno nel codice di comportamento, sull'astensione decide il responsabile dell'ufficio, e negli appalti la prova spetta a chi invoca il conflitto.",
+      "data": "2026-12-22",
+      "aggiornato": "2026-12-22",
+      "titolo_seo": "Conflitto di interessi: quando astenersi",
+      "descrizione_seo": "Art. 6-bis della legge 241/1990, art. 7 del codice di comportamento e art. 16 del codice appalti: chi si astiene, chi decide, cosa succede all'atto.",
+      "manuali": [
+        "amministrativo",
+        "bibbia-camera-commercio"
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 6-bis della legge 7 agosto 1990, n. 241 (conflitto di interessi), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art6bis!vig="
+        },
+        {
+          "testo": "Art. 7 del d.P.R. 16 aprile 2013, n. 62 (obbligo di astensione), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art7!vig="
+        },
+        {
+          "testo": "Art. 6 del d.P.R. 62/2013 (comunicazione degli interessi finanziari), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art6!vig="
+        },
+        {
+          "testo": "Art. 16 del d.lgs. 31 marzo 2023, n. 36 (conflitto di interessi negli appalti), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art16!vig="
+        },
+        {
+          "testo": "Art. 35-bis del d.lgs. 30 marzo 2001, n. 165 (commissioni di concorso), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art35bis!vig="
+        },
+        {
+          "testo": "Consiglio di Stato, sez. VII, 18 marzo 2025, n. 2236: astensione dei commissari e casi dell'art. 51 c.p.c. — LentePubblica",
+          "url": "https://lentepubblica.it/concorsi-pubblici/il-consiglio-di-stato-sullastensione-nelle-commissioni-dei-concorsi/"
+        },
+        {
+          "testo": "Consiglio di Stato, sez. V, 8 maggio 2026, n. 3606: il conflitto va provato in concreto — EIUS",
+          "url": "https://www.eius.it/giurisprudenza/2026/2865185"
+        }
+      ]
     }
   ]
 }
