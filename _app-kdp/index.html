@@ -57,7 +57,7 @@ dialog{border:0;border-radius:6px;background:var(--bg);color:var(--ink);width:mi
 @media(max-width:600px){nav{flex-basis:100%;order:3;flex-wrap:nowrap;justify-content:space-between;gap:14px;font-size:15px;overflow-x:auto;scrollbar-width:none}nav a{flex:none}header b{flex:1}claude-header{gap:4px 8px}header button{padding:8px 12px}.kpi strong{font-size:23px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}.panel{padding:14px}.bar label{max-width:none}}
 </style></head><body>
 <header><claude-header><b>Netto KDP</b>
-<nav aria-label="Sezioni"><a href="#dashboard">Dashboard</a><a href="#movimenti">Movimenti</a><a href="#abbonamenti">Abbonamenti</a><a href="#tasse">Tasse</a><a href="#amazon">Amazon</a></nav>
+<nav aria-label="Sezioni"><a href="#dashboard">Dashboard</a><a href="#movimenti">Movimenti</a><a href="#abbonamenti">Abbonamenti</a><a href="#tasse">Tasse</a><a href="#amazon">Collegamenti</a></nav>
 <button id="bImp">Importa</button><button class="pri" id="bAdd">Aggiungi</button></claude-header></header>
 <main>
 <div class="note" id="msg" hidden role="status"><span id="msgT"></span><button id="msgB">Esci dall’esempio</button></div>
@@ -131,9 +131,12 @@ dialog{border:0;border-radius:6px;background:var(--bg);color:var(--ink);width:mi
 <p><b>Agente.</b> L’agente incassa, paga le spese, trattiene la commissione e ti versa il resto come diritto d’autore. Le tasse si calcolano solo su quello che ricevi.</p>
 <p class="mute">Per un mese o un periodo breve, la tassa è la quota di quella dell’intero anno, in proporzione agli incassi. Non sono compresi bonus per dipendenti, familiari a carico, acconti e IVA trimestrale. I contributi si considerano pagati nell’anno.</p></div></section>
 
-<section data-v="amazon"><h1>Collega Amazon</h1>
-<div class="panel"><h2>Stato</h2><div id="sync"></div></div>
-<div class="panel"><h2>Come si attiva</h2>
+<section data-v="amazon"><h1>Collegamenti</h1>
+<div class="panel"><h2>Stato</h2><div id="sync"></div>
+<label id="lBB" style="max-width:340px;margin-top:12px" hidden>Quanto paghi BookBounty al mese, €<input id="bb" inputmode="decimal" autocomplete="off" placeholder="es. 29,00"></label>
+<p class="mute" id="pBB" hidden>Le email di BookBounty dicono quando si rinnova l’abbonamento, non quanto costa. Lo trovi nell’estratto conto della carta.</p></div>
+<div class="panel"><h2>Recensioni e software</h2><p>Claude legge una volta al giorno le ricevute di BookReverb, BookBounty e Claude nella tua Gmail e le registra tra le spese. Funziona anche a computer spento. Per BookReverb la spesa è la ricarica del saldo, convertita in euro con il cambio del giorno: la tua banca può averti addebitato una cifra un po’ diversa.</p></div>
+<div class="panel"><h2>Come si attiva Amazon</h2>
 <p>Amazon non offre un collegamento ufficiale per le royalties KDP. I dati li legge Claude dal tuo Chrome, dove sei già entrato in KDP e Amazon Ads, e li scrive qui. Non servono password.</p>
 <p>1. Premi il pulsante e copia il testo.<br>2. Apri una nuova chat di Claude che può usare il tuo Chrome, con il computer acceso.<br>3. Incolla e invia. Claude fa la prima lettura e poi programma quelle successive.</p>
 <div class="bar" style="margin-bottom:10px"><button class="pri" id="cp">Copia il testo per Claude</button></div>
@@ -197,7 +200,7 @@ function contributi(g,r,P,rid){
 }
 // Costo reale di una spesa nel regime: chi non recupera l'IVA la paga, gli altri no
 const senzaIva=(reg,c)=>reg==='ord'||(reg==='age'&&c.paga);
-const costo=(s,reg,c)=>s.iva==='inc'?(senzaIva(reg,c)?s.eur/1.22:s.eur):s.iva==='esc'?(senzaIva(reg,c)?s.eur:s.eur*1.22):s.eur;
+const costo=(s,reg,c)=>s.iva==='inc'?(senzaIva(reg,c)?s.eur/1.22:s.eur):s.iva==='esc'?(senzaIva(reg,c)?s.eur:s.eur*1.22):s.iva==='ric'&&reg==='for'?s.eur*1.22:s.eur; // ric: ricevuta estera già pagata per intero, l'IVA si aggiunge solo col forfettario
 // Voci annue da togliere, oltre alle spese
 function tasse(reg,y,R,spese,c){
   const P=par(y),S=spese.reduce((a,s)=>a+costo(s,reg,c),0),q=c.u35?.6:.75,v=[],fis=c['x'+reg]||0;
@@ -298,16 +301,20 @@ function rinnovi(a){const r=[],f=a.al&&a.al<=oggiR?a.al:null;for(let k=0;k<1200;
 let T=[];
 
 // ---------- dati letti da Amazon (raccolta sync): diventano movimenti solo in memoria, niente doppioni
-let S={manca:new Set(),kdp:{},ads:{}};
+let S={manca:new Set(),kdp:{},ads:{},spe:new Set(),bb:0};
 const okN=x=>typeof x==='number'&&Number.isFinite(x),okM=x=>/^20\d\d-(0[1-9]|1[0-2])$/.test(x),okD=x=>typeof x==='string'&&/^20\d\d-\d\d-\d\d$/.test(x);
 function daAmazon(){
-  S={manca:new Set(),kdp:{},ads:{},pag:new Set(),pagM:new Set()};const out=[],paga=[];
+  S={manca:new Set(),kdp:{},ads:{},pag:new Set(),pagM:new Set(),spe:new Set(),bb:0};const out=[],paga=[];
   const inE=(x,v,c)=>{const k=v==='EUR'?1:c?.[v];if(!(k>0)){S.manca.add(String(v));return null}return x*k};
   const righe=d=>Array.isArray(d.righe)?d.righe:[];
   for(const[id,d]of Y){const m=id.slice(4);if(!okM(m))continue;
     if(id.startsWith('kdp-'))S.kdp[m]=righe(d).filter(r=>okN(r.royalty)).map(r=>({l:String(r.libro||'').trim(),v:r.valuta||'EUR',e:inE(r.royalty,r.valuta||'EUR',d.cambi)})).filter(r=>r.e!=null);
     if(id.startsWith('ads-')){S.ads[m]=0;const G=new Map();for(const r of righe(d)){if(!okN(r.spesa))continue;const e=inE(r.spesa,r.valuta||'EUR',d.cambi);if(e==null)continue;const l=String(r.libro||'').trim();G.set(l,(G.get(l)||0)+e);S.ads[m]+=e}
       const f=fine(+m.slice(0,4),m.slice(5)-1);for(const[l,e]of G)if(e)out.push({id:'#a'+m+l,auto:1,tipo:'s',data:f<oggiR?f:oggiR,eur:e,cat:'ads',forn:'Amazon Ads',iva:'esc',libro:l,nota:'Automatico'})}
+    // ricevute lette dalla posta; un rinnovo senza importo usa il prezzo scritto dall'utente
+    if(id.startsWith('spe-'))for(const r of righe(d)){if(!okD(r.data)||r.data>oggiR||!r.forn)continue;const f=String(r.forn),v=r.valuta||'EUR',n=okN(r.importo);let e;
+      if(okN(r.eur))e=r.eur;else if(n)e=inE(r.importo,v,d.cambi);else{S.bb++;e=C.bb>0?C.bb:null}
+      S.spe.add(m+f.toLowerCase());if(e)out.push({id:'#s'+(r.id||r.data+f),auto:1,tipo:'s',data:r.data,eur:e,cat:CAT[r.cat]?r.cat:'alt',forn:f,iva:['inc','esc','no','ric'].includes(r.iva)?r.iva:'ric',nota:'Automatico'+(n&&v!=='EUR'?', '+r.importo.toLocaleString('it-IT',{minimumFractionDigits:2})+' '+v:'')})}
     if(id.startsWith('pag-')){S.pag.add(m);for(const r of righe(d))if(okD(r.data)&&r.data<=oggiR){const e=okN(r.eur)?r.eur:okN(r.importo)?inE(r.importo,r.valuta||'EUR',d.cambi):null;if(e!=null)paga.push({...r,e,v:r.valuta||'EUR'})}}
   }
   // ogni pagamento si divide tra i libri venduti in quel mese e in quella valuta
@@ -321,12 +328,15 @@ function daAmazon(){
 const doppio=(id,m)=>{const t=id.slice(4,7),k=id.slice(8,15);if(!id.startsWith('imp-'))return false;return t==='ads'?k in S.ads:t==='pag'?S.pag.has(k):t==='mat'&&(m.stato==='incassata'?S.pagM.has(k):k in S.kdp)};
 const quando=s=>{const d=new Date(s);if(isNaN(d))return'mai';const g=iso(d);return(g===oggiR?'oggi':dIt(g))+' alle '+pad(d.getHours())+':'+pad(d.getMinutes())};
 function amazon(){
-  const st=Y.get('stato')||{},F=[['kdp','Royalties KDP'],['ads','Amazon Ads']],vecchio=x=>!x?.letto||Date.now()-new Date(x.letto)>36*36e5;
+  const st={...Y.get('stato'),mail:Y.get('stato-mail')},F=[['kdp','Royalties KDP'],['ads','Amazon Ads'],['mail','BookReverb, BookBounty, Claude']],vecchio=x=>!x?.letto||Date.now()-new Date(x.letto)>36*36e5;
   $('sync').innerHTML=F.map(([k,n])=>{const x=st[k];return riga(n,x?.letto?(x.ok===false?'Ferma':vecchio(x)?'In ritardo':'Attiva'):'Non collegata',null,(x?.letto?'Ultima lettura: '+quando(x.letto)+'. ':'Nessuna lettura finora. ')+(x?.nota||''))}).join('')+(S.manca.size?`<p class="err">Manca il cambio per ${E([...S.manca].join(', '))}: quelle righe non sono nel conto.</p>`:'');
-  const m=oggiR.slice(0,7),K=S.kdp[m],a=S.ads[m],w=F.filter(([k])=>st[k]&&(st[k].ok===false||vecchio(st[k]))).map(f=>f[1]),man=T.some(t=>!t.auto&&!t.sub&&t.cat==='ads'&&/amazon ads/i.test(t.forn||'')&&t.data.slice(0,7)in S.ads);
+  const m=oggiR.slice(0,7),K=S.kdp[m],a=S.ads[m],w=F.filter(([k])=>st[k]&&(st[k].ok===false||vecchio(st[k]))).map(f=>f[1]),dop=new Set(T.filter(t=>!t.auto&&t.tipo==='s'&&S.spe.has(t.data.slice(0,7)+String(t.forn||'').trim().toLowerCase())).map(t=>t.forn)),man=T.some(t=>!t.auto&&!t.sub&&t.cat==='ads'&&/amazon ads/i.test(t.forn||'')&&t.data.slice(0,7)in S.ads);
   const t=[];if(K||a!=null)t.push(ML[+m.slice(5)-1][0].toUpperCase()+ML[+m.slice(5)-1].slice(1)+' finora: '+[K?'royalties maturate '+eur(K.reduce((z,r)=>z+r.e,0)):'',a!=null?'Amazon Ads '+eur(a):''].filter(Boolean).join(', ')+'.');
   if(st.kdp?.letto||st.ads?.letto)t.push('Letto da Amazon '+quando([st.kdp?.letto,st.ads?.letto].filter(Boolean).sort().at(-1))+'.');
-  if(w.length)t.push('Lettura ferma o in ritardo: '+w.join(' e ')+'. Vedi la scheda Amazon.');if(man)t.push('Attenzione: in un mese già letto da Amazon c’è anche una spesa Amazon Ads inserita a mano.');
+  if(w.length)t.push('Lettura ferma o in ritardo: '+w.join(' e ')+'. Vedi Collegamenti.');if(man)t.push('Attenzione: in un mese già letto da Amazon c’è anche una spesa Amazon Ads inserita a mano.');
+  if(dop.size)t.push('Attenzione: '+[...dop].join(' e ')+' arriva già dalle ricevute, ma c’è anche una spesa o un abbonamento inserito a mano negli stessi mesi. Eliminalo per non contarlo due volte.');
+  const nb=S.bb&&!(C.bb>0);if(nb)t.push('Manca il prezzo di BookBounty: scrivilo in Collegamenti.');
+  $('lBB').hidden=!S.bb;$('pBB').hidden=!nb;if(document.activeElement!==$('bb'))$('bb').value=C.bb>0?String(C.bb).replace('.',','):'';
   $('live').textContent=t.join(' ');$('live').hidden=!t.length}
 function tutti(){const au=daAmazon();T=[...M].filter(([id,m])=>!doppio(id,m)).map(([id,m])=>({...m,id})).concat(au);for(const[id,a]of A)for(const d of rinnovi(a))T.push({id:'~'+id,sub:id,tipo:'s',data:d,eur:a.eur,cat:a.cat,forn:a.nome,iva:a.iva});T.sort((x,y)=>x.data<y.data?1:x.data>y.data?-1:0)}
 const roy=m=>m.tipo==='r'&&m.stato!=='maturata',som=l=>l.reduce((a,m)=>a+m.eur,0);
@@ -507,7 +517,7 @@ const apriI=()=>{I=null;$('i_file').value='';$('iMap').hidden=true;$('iErr').tex
 const IST=`Collega la mia app «Netto KDP» ai miei account KDP e Amazon Ads: leggi i dati dal mio Chrome, scrivili nell'app e poi tienili aggiornati da solo.
 
 L'APP
-Artifact con slug 36cff1ee-aadb-487d-8146-522ee1bd1f8d. Si scrive con gli strumenti claude-artifacts (db_list, db_get, db_write), solo nella raccolta «sync». Non toccare le altre raccolte né il codice della pagina.
+Artifact con slug 36cff1ee-aadb-487d-8146-522ee1bd1f8d. Si scrive con gli strumenti claude-artifacts (db_list, db_get, db_write), solo nella raccolta «sync» e solo i documenti elencati sotto: quelli che iniziano con «spe-» e «stato-mail» li scrive un'altra attività. Non toccare le altre raccolte né il codice della pagina.
 
 REGOLE
 - Su Amazon solo lettura: mai salvare, creare, mettere in pausa o cambiare campagne, offerte, budget, prezzi o libri.
@@ -533,6 +543,7 @@ Leggi da gennaio dell'anno scorso a oggi (se i report arrivano fin lì), scrivi 
 
 POI
 Se la prima lettura è riuscita, crea un'attività programmata che usa questo computer, in una sessione nuova a ogni esecuzione: ogni giorno alle 7:41, 13:41 e 20:41, ora di Roma (CRON_TZ=Europe/Rome 41 7,13,20 * * *). Nome: «Netto KDP: dati Amazon». Nel testo dell'attività riporta per intero le regole, cosa leggere e cosa scrivere. A ogni esecuzione aggiorna il mese in corso, quello precedente e i pagamenti nuovi. Se il computer è spento, non riprovare. Avvisami solo se serve l'accesso ad Amazon o se una lettura fallisce due volte di fila.`;
+$('bb').onchange=e=>{const x=imp(e.target.value);setC({bb:x>0?x:0})};
 $('ist').textContent=IST;$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(IST);toast('Copiato. Incollalo in una nuova chat di Claude.')}catch{document.querySelector('[data-v=amazon] details').open=true;const g=getSelection();g.selectAllChildren($('ist'));toast('Testo selezionato: copialo a mano.')}};
 // ---------- comandi
 $('reg').innerHTML=$('c_regime').innerHTML=Object.entries(REG).map(([k,n])=>`<option value="${k}">${n}</option>`).join('');

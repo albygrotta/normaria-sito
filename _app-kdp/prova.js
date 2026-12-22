@@ -19,4 +19,5 @@ v=t('ord',20000,[{eur:6100,iva:'inc'}],{inps:'no',tipo:'dip',altri:60000,addiz:0
 v=t('age',20000,[{eur:5000,iva:'esc'}],{tipo:'dip',altri:60000,addiz:0,quota:400});ok(v['Commissione agente'],2400,'commissione');ok(v.IRPEF,12600*.75*.43,'agente');
 ok(t('age',120000,[],{quota:0})['Commissione agente'],7500,'scaglioni commissione');
 const s={eur:100,iva:'esc'};ok(costo(s,'for',DEF),122,'reverse charge');ok(costo(s,'ord',DEF),100,'IVA neutra');ok(costo({eur:122,iva:'inc'},'aut',DEF),122,'IVA già pagata');
+for(const[g,x]of[['aut',100],['for',122],['ord',100],['age',100]])ok(costo({eur:100,iva:'ric'},g,DEF),x,'ricevuta estera '+g);
 console.log('conti ok');
