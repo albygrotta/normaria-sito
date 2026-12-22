@@ -307,6 +307,41 @@
           "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
         }
       ]
+    },
+    {
+      "slug": "which-hesi-a2-sections-you-take",
+      "titolo": "Which HESI A2 sections will you actually take?",
+      "occhiello": "Exam preparation",
+      "sommario": "The exam comes in nine sections and the nursing program picks which ones. What each section holds, how two real programs differ, and why a per-section minimum and a cumulative one call for different study plans.",
+      "data": "2026-12-22",
+      "aggiornato": "2026-12-22",
+      "titolo_seo": "Which HESI A2 sections will you take?",
+      "descrizione_seo": "Nine sections, and the nursing program chooses. Item counts, recommended times, two real program requirements, and per-section versus cumulative minimums.",
+      "libri": [
+        "hesi-a2"
+      ],
+      "fonti": [
+        {
+          "testo": "HESI Admission Assessment overview: sections, items and recommended times — East Central University (Elsevier handout)",
+          "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
+        },
+        {
+          "testo": "HESI A2 exam flyer: scored and pilot items per section — Collin College",
+          "url": "https://collin.edu/dentalhygiene/documents/pdf/HESIflyer.pdf"
+        },
+        {
+          "testo": "Each nursing program specifies which subtests are needed — Oklahoma State University",
+          "url": "https://success.okstate.edu/support-for-students/pre-professional/pre-health-and-pre-vet/healthcare-fields/nursing/apply/exams/entrance-exams/hesi_a2"
+        },
+        {
+          "testo": "Required HESI A2 sub-exams and the 75 percent threshold — University of Nevada, Las Vegas School of Nursing",
+          "url": "https://unlv.edu/nursing/admissions/hesi"
+        },
+        {
+          "testo": "Required assessments, minimum scores and retake rules — Temple College",
+          "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
+        }
+      ]
     }
   ]
 }
