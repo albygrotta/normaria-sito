@@ -644,3 +644,28 @@ img, svg, video, iframe { max-width: 100%; }
   .schema svg { min-width: 480px; }
   .schema figcaption { min-width: 0; }
 }
+
+/* domande frequenti in fondo all'articolo */
+.faq { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); }
+.faq > h2 { font-size: 20px; margin: 0 0 6px; }
+.faq-voce { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.faq-voce:last-child { border-bottom: 0; }
+.faq-voce h3 {
+  font-family: "IBM Plex Sans", sans-serif; font-size: 16.5px; font-weight: 600;
+  color: var(--navy); margin: 0 0 6px; line-height: 1.35;
+}
+.faq-voce p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--grey); }
+
+/* striscia delle materie, in cima all'indice degli articoli */
+.materie-strip { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.materie-strip a {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  padding: 9px 14px; border: 1px solid var(--line); border-radius: 2px;
+  font-family: "IBM Plex Sans", sans-serif; font-size: 15px;
+  color: var(--navy); text-decoration: none; background: #fff;
+}
+.materie-strip a:hover { border-color: var(--red); color: var(--red); }
+.materie-strip .mono {
+  font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--grey);
+}
+.materie-strip a:hover .mono { color: var(--red); }
