@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 522" width="330" height="522"
+     role="img" aria-label="Le tre posizioni della legge 241/1990: l'unità organizzativa, il responsabile del procedimento e chi firma il provvedimento"
+     style="min-width:0;max-width:340px;margin:0 auto">
+  <style>
+    .bg   { fill:#F5F0E6; }
+    .card { fill:#ffffff; stroke:#D8D0BE; stroke-width:1; }
+    .head { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.6px; }
+    .e    { font-family:"IBM Plex Mono",monospace; font-size:9.5px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.1px; }
+    .t    { font-family:"IBM Plex Sans",sans-serif; font-size:13px; font-weight:600; fill:#111D30; }
+    .d    { font-family:"IBM Plex Sans",sans-serif; font-size:12px; fill:#4A5468; }
+    .s    { font-family:"IBM Plex Sans",sans-serif; font-size:10.5px; fill:#F5F0E6; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="330" height="522"/>
+  <text class="head" x="14" y="22">CHI FA CHE COSA, ARTT. 4-6</text>
+  <line x1="14" y1="32" x2="316" y2="32" stroke="#9E2B25" stroke-width="2"/>
+
+  <rect class="card" x="14" y="46" width="302" height="82" rx="2"/>
+  <text class="e" x="28" y="66">ART. 4</text>
+  <text class="t" x="28" y="87">L'unità organizzativa</text>
+  <text class="d" x="28" y="106">Ogni ente la individua in anticipo,</text>
+  <text class="d" x="28" y="121">per ciascun tipo di procedimento.</text>
+
+  <line x1="165" y1="128" x2="165" y2="146" stroke="#9E2B25" stroke-width="1.6"/>
+  <path d="M160 144 L165 152 L170 144 Z" fill="#9E2B25"/>
+
+  <rect class="card" x="14" y="158" width="302" height="108" rx="2"/>
+  <text class="e" x="28" y="178">ART. 5</text>
+  <text class="t" x="28" y="199">Il responsabile del procedimento</text>
+  <text class="d" x="28" y="218">Lo assegna il dirigente, a sé stesso</text>
+  <text class="d" x="28" y="233">o a un altro dipendente dell'unità.</text>
+  <rect x="15" y="240" width="300" height="25" fill="#111D30"/>
+  <text class="s" x="28" y="257">Se l&#8217;incarico non è assegnato, lo è il capo dell&#8217;ufficio.</text>
+
+  <line x1="165" y1="266" x2="165" y2="284" stroke="#9E2B25" stroke-width="1.6"/>
+  <path d="M160 282 L165 290 L170 282 Z" fill="#9E2B25"/>
+
+  <rect class="card" x="14" y="296" width="302" height="82" rx="2"/>
+  <text class="e" x="28" y="316">ART. 6, LETT. A-D</text>
+  <text class="t" x="28" y="337">L'istruttoria</text>
+  <text class="d" x="28" y="356">Verifica i presupposti, accerta i fatti,</text>
+  <text class="d" x="28" y="371">cura comunicazioni e notifiche.</text>
+
+  <line x1="165" y1="378" x2="165" y2="396" stroke="#9E2B25" stroke-width="1.6"/>
+  <path d="M160 394 L165 402 L170 394 Z" fill="#9E2B25"/>
+
+  <rect class="card" x="14" y="408" width="302" height="100" rx="2"/>
+  <text class="e" x="28" y="428">ART. 6, LETT. E</text>
+  <text class="t" x="28" y="449">Chi firma</text>
+  <text class="d" x="28" y="468">Il responsabile, se ne ha la competenza.</text>
+  <text class="d" x="28" y="483">Altrimenti l&#8217;organo competente, che si</text>
+  <text class="d" x="28" y="498">discosta dall&#8217;istruttoria solo motivando.</text>
+</svg>
