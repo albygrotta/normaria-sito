@@ -1,1257 +1,1297 @@
 {
-  "_come_si_usa": "Elenco degli articoli del sito. Per pubblicarne uno: (1) scrivi il testo in articoli/testi/<slug>.md, (2) aggiungi qui un blocco con gli stessi dati, (3) rilancia _tools/genera_articoli.py. Campi: slug (il nome del file, senza spazi né accenti), titolo, occhiello (il filone: 'Concorsi in corso' oppure 'Il diritto spiegato'), sommario (due righe: è anche il testo che Google mostra sotto il titolo), data e aggiornato in formato AAAA-MM-GG, manuali (gli id presi da catalogo.json, per i rimandi in fondo), fonti. Campi SEO facoltativi: titolo_seo (max 50 caratteri, diventa il titolo nella scheda del browser e su Google, seguito da «| Normaria») e descrizione_seo (max 155 caratteri, il testo sotto il titolo su Google). Se mancano si usano titolo e sommario.",
-  "articoli": [
+ "_come_si_usa": "Elenco degli articoli del sito. Per pubblicarne uno: (1) scrivi il testo in articoli/testi/<slug>.md, (2) aggiungi qui un blocco con gli stessi dati, (3) rilancia _tools/genera_articoli.py. Campi: slug (il nome del file, senza spazi né accenti), titolo, occhiello (il filone: 'Concorsi in corso' oppure 'Il diritto spiegato'), sommario (due righe: è anche il testo che Google mostra sotto il titolo), data e aggiornato in formato AAAA-MM-GG, manuali (gli id presi da catalogo.json, per i rimandi in fondo), fonti. Campi SEO facoltativi: titolo_seo (max 50 caratteri, diventa il titolo nella scheda del browser e su Google, seguito da «| Normaria») e descrizione_seo (max 155 caratteri, il testo sotto il titolo su Google). Se mancano si usano titolo e sommario.",
+ "articoli": [
+  {
+   "slug": "concorso-coesione-2026-882-posti",
+   "titolo": "Concorso Coesione 2026, 882 posti: la prova del 4 dicembre, sedi, orari e punteggio",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Domande chiuse, prova scritta venerdì 4 dicembre 2026 in sette sedi, con turni alle 9:30 e alle 14:30. Dove si va, che cosa portare, com'è fatta la prova da 40 quesiti in 60 minuti e quante risposte servono per arrivare a 21/30.",
+   "data": "2026-09-03",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "coesione-882",
+    "amministrativo",
+    "unione-europea"
+   ],
+   "fonti": [
     {
-      "slug": "concorso-coesione-2026-882-posti",
-      "titolo": "Concorso Coesione 2026, 882 posti: la prova del 4 dicembre, sedi, orari e punteggio",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Domande chiuse, prova scritta venerdì 4 dicembre 2026 in sette sedi, con turni alle 9:30 e alle 14:30. Dove si va, che cosa portare, com'è fatta la prova da 40 quesiti in 60 minuti e quante risposte servono per arrivare a 21/30.",
-      "data": "2026-09-03",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "coesione-882",
-        "amministrativo",
-        "unione-europea"
-      ],
-      "fonti": [
-        {
-          "testo": "Prova scritta del 4 dicembre 2026: sedi, orari e cosa portare — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/prova-concorso-ripam-coesione-882-dicembre-2026-sedi-orari/"
-        },
-        {
-          "testo": "Concorso RIPAM Coesione 2026: bando per 882 Specialisti tecnici — LeggiOggi",
-          "url": "https://www.leggioggi.it/concorso-ripam-coesione-2026/"
-        },
-        {
-          "testo": "Concorso RIPAM Coesione Sud 2026: bando, requisiti, domanda — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/concorso-ripam-coesione-sud-2026-specialisti-tecnici-bando/"
-        },
-        {
-          "testo": "Portale inPA — presentazione delle domande",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ],
-      "titolo_seo": "Concorso Coesione 882: prova del 4 dicembre, sedi",
-      "descrizione_seo": "Prova scritta del concorso RIPAM Coesione 882 il 4 dicembre 2026: sedi, turni delle 9:30 e 14:30, cosa portare, punteggio e soglia di 21/30."
+     "testo": "Prova scritta del 4 dicembre 2026: sedi, orari e cosa portare — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/prova-concorso-ripam-coesione-882-dicembre-2026-sedi-orari/"
     },
     {
-      "slug": "accesso-agli-atti-tre-forme",
-      "titolo": "Accesso agli atti: le tre forme, e come non confonderle all'esame",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Accesso documentale, civico semplice e civico generalizzato: tre porte diverse, due leggi diverse, uno degli errori più frequenti nei quesiti. Con la tabella di confronto e le tre trappole ricorrenti.",
-      "data": "2026-09-04",
-      "aggiornato": "2026-09-04",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
-        },
-        {
-          "testo": "D.lgs. 14 marzo 2013, n. 33 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33"
-        },
-        {
-          "testo": "Differenze fra accesso civico semplice, generalizzato e documentale — Università di Palermo",
-          "url": "https://www.unipa.it/Differenze-fra-accesso-civico-semplice-accesso-civico-generalizzato-FOIA-e-accesso-documentale/"
-        }
-      ],
-      "titolo_seo": "Accesso agli atti: le tre forme a confronto",
-      "descrizione_seo": "Accesso documentale, civico semplice e civico generalizzato: chi può chiedere che cosa, quale legge si applica e le trappole più frequenti nei quiz."
+     "testo": "Concorso RIPAM Coesione 2026: bando per 882 Specialisti tecnici — LeggiOggi",
+     "url": "https://www.leggioggi.it/concorso-ripam-coesione-2026/"
     },
     {
-      "slug": "concorso-asmel-2026-elenchi-idonei",
-      "titolo": "Concorso ASMEL 2026: cos'è un «elenco di idonei» e perché non è un concorso come gli altri",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Domande dal 15 al 30 settembre, 39 profili in oltre mille comuni, una prova da casa di 60 quesiti in 60 minuti. Cosa vuol dire davvero entrare in un elenco di idonei, e cosa succede dopo.",
-      "data": "2026-09-05",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso ASMEL 2026 — LeggiOggi",
-          "url": "https://www.leggioggi.it/concorso-asmel-2026/"
-        },
-        {
-          "testo": "Maxi avviso ASMEL 2026 per la formazione di 39 elenchi di idonei — portale inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=de84971ad8794b8ab62112c77c0f06ea"
-        },
-        {
-          "testo": "Art. 3-bis del D.L. 9 giugno 2021, n. 80 (conv. L. 113/2021) — Selezioni uniche per la formazione di elenchi di idonei negli enti locali",
-          "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=0&art.codiceRedazionale=21A04886&art.idArticolo=3&art.idSottoArticolo=2&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2021-08-07&art.progressivo=0"
-        },
-        {
-          "testo": "Concorso ASMEL 2026, domande dal 15 settembre: come candidarsi e prepararsi — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/concorso-asmel-2026-maxi-bando/"
-        },
-        {
-          "testo": "Maxi Concorso ASMEL 2026: 39 elenchi di idonei, prova da remoto — Ediltecnico",
-          "url": "https://ediltecnico.it/concorso-asmel-2026-profili-tecnici/"
-        },
-        {
-          "testo": "Portale ASMELab — presentazione delle candidature",
-          "url": "https://www.asmelab.it"
-        }
-      ],
-      "titolo_seo": "Concorso ASMEL 2026: come funziona l'elenco idonei",
-      "descrizione_seo": "Elenchi di idonei ASMEL 2026 per 39 profili in oltre mille comuni: come si entra, com'è fatta la prova da casa e che cosa succede dopo."
+     "testo": "Concorso RIPAM Coesione Sud 2026: bando, requisiti, domanda — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/concorso-ripam-coesione-sud-2026-specialisti-tecnici-bando/"
     },
     {
-      "slug": "silenzio-assenso-cosa-cambia-2026",
-      "titolo": "Silenzio-assenso: quando il silenzio della PA vale sì, e cosa è cambiato nel 2026",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'articolo 20 della legge 241 spiegato da zero: i tre presupposti, le materie in cui il silenzio non vale mai, e la novità della legge 50 del 2026 che trasforma il titolo silenzioso in un'attestazione scritta.",
-      "data": "2026-09-11",
-      "aggiornato": "2026-09-11",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
-        },
-        {
-          "testo": "Decreto legge 19 febbraio 2026, n. 19 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19"
-        },
-        {
-          "testo": "DL 19/2026: cosa cambia nella legge 241/1990 su conferenza di servizi, SCIA e silenzio assenso — LavoriPubblici",
-          "url": "https://www.lavoripubblici.it/news/dl-19-2026-modifiche-legge-241-1990-37530"
-        },
-        {
-          "testo": "Decreto PNRR 2026 convertito in legge n. 50 del 20 aprile 2026 — ANCE Catania",
-          "url": "https://www.ancecatania.it/2026/04/24/decreto-legge-pnrr-dl-19-2026-conv-in-legge-n-50-del-20-aprile-2026-disposizioni-di-interesse-in-materia-di-lavori-pubblici-ed-edilizia-privata/"
-        }
-      ],
-      "titolo_seo": "Silenzio-assenso, art. 20 l. 241/1990: novità 2026",
-      "descrizione_seo": "Quando il silenzio della PA vale come accoglimento: i presupposti dell'art. 20 l. 241/1990, le esclusioni e l'attestazione introdotta dalla legge 50/2026."
-    },
-    {
-      "slug": "concorso-napoli-2026-110-servizi-sociali",
-      "titolo": "Concorso Comune di Napoli, 110 posti: bando riaperto e soglia a 42/60, come si vince la prova",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Il bando per 110 funzionari dei servizi sociali è stato corretto e riaperto fino al 10 novembre: ora fissa la soglia a 42 su 60. I tre profili, il contratto a termine, la prova da 60 quesiti e il conto che dice quando conviene rispondere a caso.",
-      "data": "2026-09-17",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "previdenza",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Riaperto il concorso da 110 posti per funzionari al Comune di Napoli — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/riaperto-il-concorso-da-110-posti-per-funzionari-al-comune-di-napoli/"
-        },
-        {
-          "testo": "Concorso Comune di Napoli per 110 funzionari servizi sociali 2026 — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/concorso-comune-napoli-funzionari-servizi-sociali-2026/"
-        },
-        {
-          "testo": "Concorso Napoli 2026: 110 laureati nei servizi sociali — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/concorso-110-funzionari-comune-napoli/"
-        },
-        {
-          "testo": "Concorso al Comune di Napoli per 110 posti: domande fino al 12 ottobre — Fanpage",
-          "url": "https://www.fanpage.it/napoli/concorso-al-comune-di-napoli-per-110-posti-tra-assistenti-sociali-psicologi-ed-educatori-domande-fino-al-12-ottobre/"
-        },
-        {
-          "testo": "Portale del Reclutamento inPA",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ],
-      "titolo_seo": "Concorso Napoli 110 posti: soglia 42/60 e prova",
-      "descrizione_seo": "Concorso Comune di Napoli per 110 funzionari dei servizi sociali: bando riaperto, soglia a 42/60, prova da 60 quesiti in 60 minuti e penalità."
-    },
-    {
-      "slug": "concussione-induzione-corruzione",
-      "titolo": "Concussione o corruzione? La differenza sta in chi ha ancora una scelta",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Tre articoli del codice penale puniscono lo stesso scambio di denaro in tre modi diversi, e in uno solo chi paga è una vittima. Il criterio delle Sezioni Unite, le pene e le quattro trappole dei quesiti.",
-      "data": "2026-09-18",
-      "aggiornato": "2026-09-18",
-      "manuali": [
-        "penale"
-      ],
-      "fonti": [
-        {
-          "testo": "Codice penale, artt. 317-322 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398"
-        },
-        {
-          "testo": "Art. 319-quater c.p., Induzione indebita a dare o promettere utilità — Brocardi",
-          "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art319quater.html"
-        },
-        {
-          "testo": "Corruzione e concussione: la differenza (artt. 317-319 c.p.) — Diritto-Penale.it",
-          "url": "https://www.diritto-penale.it/corruzione-e-concussione-la-differenza.htm"
-        },
-        {
-          "testo": "I rapporti fra corruzione, concussione e induzione indebita fra dottrina e giurisprudenza — Ratio Iuris",
-          "url": "https://ratioiuris.it/i-rapporti-fra-corruzione-concussione-e-induzione-indebita-fra-dottrina-e-giurisprudenza/"
-        },
-        {
-          "testo": "Abuso d'ufficio: una partita ancora aperta — Questione Giustizia",
-          "url": "https://www.questionegiustizia.it/articolo/abuso-d-ufficio"
-        }
-      ],
-      "titolo_seo": "Concussione o corruzione? Le differenze spiegate",
-      "descrizione_seo": "Artt. 317, 319 e 319-quater c.p.: il criterio delle Sezioni Unite per distinguere concussione, induzione indebita e corruzione, con le pene."
-    },
-    {
-      "slug": "concorso-brescia-2026-27-posti",
-      "titolo": "Concorso Comune di Brescia, 27 posti: perché un 30 allo scritto non salva un 20 all'orale",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Tre bandi distinti, domande entro il 12 ottobre 2026 e un punteggio minimo di 21/30 in ciascuna prova. Chi può partecipare, cosa si vince e perché la media fra le prove non conta nulla.",
-      "data": "2026-09-21",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso Comune di Brescia 2026: 27 posti in tre profili, cosa sapere — LeggiOggi",
-          "url": "https://www.leggioggi.it/concorso-comune-di-brescia-2026-27-posti/"
-        },
-        {
-          "testo": "Concorsi Comune di Brescia: 27 posti per diplomati e laureati — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/concorsi-comune-brescia-diplomati-laureati-bandi-2026/"
-        },
-        {
-          "testo": "Concorso Comune di Brescia Funzionari e Collaboratori 2026 — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-comune-di-brescia-funzionari-e-collaboratori-2026/"
-        },
-        {
-          "testo": "Portale inPA — bandi e presentazione delle domande",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ],
-      "titolo_seo": "Concorso Comune di Brescia 2026: 27 posti",
-      "descrizione_seo": "Tre bandi del Comune di Brescia per 27 posti: chi può partecipare, il minimo di 21/30 in ogni prova e perché la media fra le prove non conta."
-    },
-    {
-      "slug": "annullamento-ufficio-revoca-sei-mesi",
-      "titolo": "La PA può tornare sui suoi passi? Annullamento d'ufficio e revoca, con il nuovo termine di sei mesi",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Dal 18 dicembre 2025 il termine per annullare un atto illegittimo è sceso da dodici a sei mesi. Le due strade dell'autotutela spiegate da zero: quando si annulla, quando si revoca, e chi paga.",
-      "data": "2026-09-22",
-      "aggiornato": "2026-09-22",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 21-nonies l. 7 agosto 1990, n. 241 (Annullamento d'ufficio), testo vigente",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21nonies.html"
-        },
-        {
-          "testo": "Art. 21-quinquies l. 7 agosto 1990, n. 241 (Revoca del provvedimento), testo vigente",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21quinquies.html"
-        },
-        {
-          "testo": "Legge 2 dicembre 2025, n. 182 — Normattiva",
-          "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2025-12-03&atto.codiceRedazionale=25G00190&atto.articolo.numero=0&atto.articolo.sottoArticolo=1"
-        },
-        {
-          "testo": "Legge di semplificazione 2025: le modifiche alla l. 241/1990 — Appalti e Contratti",
-          "url": "https://www.appaltiecontratti.it/legge-di-semplificazione-2025-le-modifiche-alla-l-241-1990/"
-        },
-        {
-          "testo": "Annullamento d'ufficio e silenzio assenso: in vigore le Semplificazioni 2025 — LavoriPubblici",
-          "url": "https://www.lavoripubblici.it/news/annullamento-ufficio-silenzio-assenso-permesso-costruire-semplificazioni-2025-37044"
-        }
-      ],
-      "titolo_seo": "Annullamento d'ufficio e revoca: termine di 6 mesi",
-      "descrizione_seo": "Autotutela spiegata da zero: quando la PA annulla e quando revoca un atto, il termine di sei mesi in vigore dal 18 dicembre 2025 e chi paga."
-    },
-    {
-      "slug": "concorso-laguna-venezia-2026-28-posti",
-      "titolo": "Concorso Autorità per la Laguna di Venezia, 28 posti: perché qui il curriculum vale punti",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Ventotto assunzioni a tempo indeterminato a Venezia, domande su inPA entro il 16 ottobre 2026 alle 18:00. È un concorso per titoli ed esami: gli anni di lavoro valgono fino a 10 punti, e la commissione li conta prima di correggere il tuo scritto.",
-      "data": "2026-09-29",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso Autorità per la Laguna di Venezia, 28 posti — EdiSES blog",
-          "url": "https://blog.edises.it/concorso-28-posti-vari-profili-autorita-laguna-venezia-110873"
-        },
-        {
-          "testo": "Avvisi e bandi di concorso — Autorità per la Laguna di Venezia (bando 28 posti, pubblicato il 14 settembre 2026)",
-          "url": "https://www.autoritalaguna.it/amministrazione-trasparente/avvisi-e-bandi-di-concorso/"
-        },
-        {
-          "testo": "Assistente di Vigilanza Lagunare (Istruttore) — scheda del bando su inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3510ea56c74a4d8881d20011cc3578f2"
-        },
-        {
-          "testo": "Autorità Laguna Venezia: concorso per 28 posti, diplomati e laureati — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/autorita-laguna-venezia-concorsi-diplomati-laureati/"
-        },
-        {
-          "testo": "Concorso Autorità Laguna Venezia Assistenti e Funzionari 2026 — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-autorita-laguna-venezia-assistenti-e-funzionari-2026/"
-        },
-        {
-          "testo": "D.P.R. 9 maggio 1994, n. 487, artt. 8 e 12 — testo sul sito del Ministero del Lavoro",
-          "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/Documents/Resources/Lavoro/Personale/1994_05_09_487.pdf"
-        }
-      ],
-      "titolo_seo": "Concorso Autorità Laguna di Venezia: 28 posti",
-      "descrizione_seo": "28 assunzioni a tempo indeterminato all'Autorità per la Laguna di Venezia: concorso per titoli ed esami, con fino a 10 punti per l'esperienza."
-    },
-    {
-      "slug": "danno-erariale-colpa-grave-legge-1-2026",
-      "titolo": "Quando un dipendente pubblico paga di tasca propria? Il danno erariale dopo la legge 1/2026",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Dal 22 gennaio 2026 la colpa grave ha una definizione scritta nella legge e la condanna ha un tetto: il minore fra il 30% del danno e il doppio della retribuzione annua. Due numeri nuovi che nei quesiti si invertono facilmente.",
-      "data": "2026-10-06",
-      "aggiornato": "2026-10-06",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Legge 7 gennaio 2026, n. 1 — in Gazzetta Ufficiale la riforma della Corte dei conti (ANCE)",
-          "url": "https://ance.it/2026/01/in-gazzetta-ufficiale-la-legge-di-riforma-della-corte-dei-conti/"
-        },
-        {
-          "testo": "Legge 1/2026: colpa grave tipizzata e tetti al danno erariale — Diritto.it",
-          "url": "https://www.diritto.it/legge-1-2026-colpa-grave-tetti-danno-erariale/"
-        },
-        {
-          "testo": "Responsabilità per danno erariale: cosa cambia con la l. n. 1/2026 — CMS",
-          "url": "https://cms.law/it/ita/publication/responsabilita-per-danno-erariale-cosa-cambia-con-la-l.-1-2026"
-        },
-        {
-          "testo": "La riforma della Corte dei conti e del danno erariale (l. n. 1/2026) — Ambrosio e Commodo",
-          "url": "https://ambrosioecommodo.it/approfondimenti/la-riforma-della-corte-dei-conti-e-del-danno-erariale-l-n-1-2026/"
-        },
-        {
-          "testo": "Legge 14 gennaio 1994, n. 20 — testo vigente su Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1994-01-14;20"
-        }
-      ],
-      "titolo_seo": "Danno erariale e colpa grave dopo la legge 1/2026",
-      "descrizione_seo": "Dal 22 gennaio 2026 la colpa grave ha una definizione di legge e la condanna un tetto: il 30% del danno o il doppio della retribuzione annua."
-    },
-    {
-      "slug": "concorso-viceispettori-penitenziaria-450-posti",
-      "titolo": "Concorso 450 vice ispettori penitenziari: quanti posti ci sono davvero per chi viene da fuori?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Domande entro il 29 ottobre 2026, nessuna preselettiva e due soglie diverse, 7/10 e 6/10. Ma dei 450 posti del titolo 107 sono riservati: ecco come si leggono le quote e che cosa cambia per la preparazione.",
-      "data": "2026-10-13",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "penale",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Allievi vice ispettori Polizia penitenziaria, 450 posti — scheda di sintesi, Ministero della Giustizia",
-          "url": "https://www.giustizia.it/giustizia/en/mg_1_6_1.page?contentId=SCE1521801"
-        },
-        {
-          "testo": "Polizia penitenziaria, concorso per 450 viceispettori: domande entro il 29 ottobre — Corriere dell'Universita'",
-          "url": "https://corriereuniv.it/concorso-polizia-penitenziaria-2026-450-posti/"
-        },
-        {
-          "testo": "Concorso Allievi Vice Ispettori Polizia Penitenziaria 2026: 450 posti, classi di laurea e prove — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-allievi-vice-ispettori-polizia-penitenziaria-2026/"
-        },
-        {
-          "testo": "Concorso Polizia Penitenziaria per 450 Allievi viceispettori: riserve, requisiti e materie — Cammino Diritto",
-          "url": "https://formazione.camminodiritto.it/eventi.asp?idpage=590"
-        },
-        {
-          "testo": "Riserva di posti nei concorsi pubblici: normativa e applicazioni — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/riserva-di-posti-nei-concorsi-pubblici/"
-        },
-        {
-          "testo": "Portale del reclutamento inPA",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ],
-      "titolo_seo": "Concorso 450 vice ispettori Polizia Penitenziaria",
-      "descrizione_seo": "Concorso per 450 vice ispettori della Polizia Penitenziaria: niente preselettiva, soglie di 7/10 e 6/10 e 107 posti riservati. Come leggere le quote."
-    },
-    {
-      "slug": "abuso-ufficio-abrogato-cosa-resta",
-      "titolo": "L'abuso d'ufficio non c'è più: di che cosa risponde il funzionario che favorisce qualcuno?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Abrogato nel 2024, salvato dalla Consulta nel 2025, rimesso in gioco dalla direttiva europea del 2026 con scadenza al 1° giugno 2028. Nel vuoto lasciato dall'art. 323 c.p. restano il peculato e il nuovo art. 314-bis: ecco dove passa il confine, e le quattro trappole nei quesiti.",
-      "data": "2026-10-20",
-      "aggiornato": "2026-10-20",
-      "manuali": [
-        "penale",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 314-bis codice penale — Indebita destinazione di denaro o cose mobili (testo e norma introduttiva) — Brocardi",
-          "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art314bis.html"
-        },
-        {
-          "testo": "Art. 314 codice penale — Peculato (testo e pene) — Brocardi",
-          "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art314.html"
-        },
-        {
-          "testo": "La Cassazione sul nuovo art. 314-bis c.p.: continuità normativa con l'abuso d'ufficio distrattivo (Cass. sez. VI n. 4520/2025) — Sistema Penale",
-          "url": "https://www.sistemapenale.it/it/scheda/la-cassazione-sul-nuovo-art-314-bis-cp-continuita-normativa-con-labuso-dufficio-distrattivo-e-nessuna-interferenza-con-il-peculato"
-        },
-        {
-          "testo": "L'abrogazione dell'abuso d'ufficio non è incostituzionale: Corte costituzionale n. 95 del 2025 — Diritto.it",
-          "url": "https://www.diritto.it/abrogazione-abuso-ufficio-non-e-incostituzionale/"
-        },
-        {
-          "testo": "Direttiva (UE) 2026/1021 sulla lotta contro la corruzione: contenuti e termini di recepimento — Diritto Bancario",
-          "url": "https://www.dirittobancario.it/art/la-direttiva-ue-2026-1021-su-anticorruzione/"
-        },
-        {
-          "testo": "Approvata la direttiva UE anticorruzione: i reati previsti e l'art. 7 sull'esercizio illecito di funzioni pubbliche — Edizioni Simone",
-          "url": "https://edizioni.simone.it/2026/06/08/direttiva-ue-anticorruzione/"
-        },
-        {
-          "testo": "Direttiva UE 2026/1021: ritorna l'abuso d'ufficio? — Altalex",
-          "url": "https://www.altalex.com/documents/news/2026/05/26/ritorna-l-abuso-d-ufficio"
-        },
-        {
-          "testo": "Il nuovo abuso d'ufficio dopo il decreto semplificazioni (d.l. n. 76/2020) — Segretari Comunali Vighenzi",
-          "url": "https://www.segretaricomunalivighenzi.it/29-09-2020-il-nuovo-abuso-dufficio-art-323-cp/"
-        }
-      ],
-      "titolo_seo": "Abuso d'ufficio abrogato: che cosa resta oggi",
-      "descrizione_seo": "Dopo l'abrogazione dell'art. 323 c.p.: il peculato, il nuovo art. 314-bis, la sentenza della Consulta del 2025 e la direttiva UE con scadenza nel 2028."
-    },
-    {
-      "slug": "difesa-1100-assistenti-riapertura-stranieri",
-      "titolo": "Concorso Difesa, 1.100 assistenti: perché le domande sono state riaperte solo per gli stranieri",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Il Tribunale di Milano ha dichiarato discriminatorio il requisito della cittadinanza italiana e il bando è stato riaperto fino al 5 dicembre. Chi può presentare domanda, con quali requisiti e a che data si misurano.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "inPA — Modifica parziale e riapertura del concorso per 1.100 assistenti del Ministero della difesa",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=068a4ba9d6554bbe9ac71d5f3b822094"
-        },
-        {
-          "testo": "Riaperto il concorso per 1.100 assistenti: domande fino al 5 dicembre 2026",
-          "url": "https://www.ticonsiglio.com/riaperto-concorso-ministero-difesa-1100-assistenti-stranieri/"
-        },
-        {
-          "testo": "Il Tribunale di Milano ha ordinato di riaprire il concorso: cosa cambia per chi ha già fatto domanda",
-          "url": "https://www.ticonsiglio.com/tribunale-milano-ha-ordinato-riaprire-concorso-difesa-assistenti-cosa-succede/"
-        },
-        {
-          "testo": "Concorso Difesa, domande riaperte dopo la sentenza: chi può candidarsi entro il 5 dicembre",
-          "url": "https://corriereuniv.it/mantenere-concorso-difesa-2026-prove-scritte/"
-        }
-      ],
-      "titolo_seo": "Concorso Difesa 1.100 assistenti: bando riaperto",
-      "descrizione_seo": "Il bando Difesa per 1.100 assistenti è riaperto fino al 5 dicembre dopo la sentenza del Tribunale di Milano: chi può fare domanda e con quali requisiti."
-    },
-    {
-      "slug": "preavviso-di-rigetto-art-10-bis",
-      "titolo": "Il preavviso di rigetto: la lettera che l'amministrazione deve mandare prima di dire no",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'art. 10-bis della legge 241/1990 obbliga l'ufficio ad anticipare i motivi del diniego e a dare dieci giorni per replicare. Che effetto ha sui termini, che cosa deve contenere il provvedimento finale e dove la regola non si applica.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Preavviso di rigetto ex art. 10-bis l. 241/1990: garanzie, deflazione e prospettiva sostanzialistica",
-          "url": "https://www.aequitasmagazine.it/ark:/56778/10533"
-        },
-        {
-          "testo": "ANUSCA — Preavviso di rigetto e termini: sospensione e non interruzione del procedimento",
-          "url": "https://www.anusca.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11757"
-        },
-        {
-          "testo": "Le novità in tema di preavviso di rigetto dopo il decreto semplificazioni",
-          "url": "https://journals.uniurb.it/index.php/pea/article/download/3762/3279/14856"
-        }
-      ],
-      "titolo_seo": "Preavviso di rigetto: art. 10-bis l. 241/1990",
-      "descrizione_seo": "Art. 10-bis l. 241/1990: quando la PA deve comunicare i motivi del diniego, i dieci giorni per le osservazioni, gli effetti sui termini e le eccezioni."
-    },
-    {
-      "slug": "concorsi-categorie-protette-legge-68-1999",
-      "titolo": "Concorsi per le categorie protette: perché il certificato di invalidità da solo non basta",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Due bandi del 2026 usano la stessa etichetta e ammettono persone diverse: i 622 posti dell'Agenzia delle Entrate e i 15 dell'ospedale Vanvitelli. Le tre condizioni che decidono l'ammissione, e la differenza fra l'art. 1 e l'art. 18 della legge 68/1999.",
-      "data": "2026-11-10",
-      "aggiornato": "2026-11-28",
-      "manuali": [
-        "lavoro",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Legge 12 marzo 1999, n. 68 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
-        },
-        {
-          "testo": "Ministero del Lavoro — Le assunzioni obbligatorie e le quote d'obbligo",
-          "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/DTL_LC/Assunzioniobbligatorie.pdf"
-        },
-        {
-          "testo": "Concorso Agenzia delle Entrate, 622 assistenti gestionali per le categorie protette — FiscoeTasse",
-          "url": "https://www.fiscoetasse.com/approfondimenti/17210-concorso-agenzia-entrate-2026-categorie-protette-622-assistenti.html"
-        },
-        {
-          "testo": "Riaperto il concorso da 622 posti dell'Agenzia delle Entrate — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/riaperto-concorso-categorie-protette-agenzia-entrate/"
-        },
-        {
-          "testo": "Concorso AOU Luigi Vanvitelli, 15 collaboratori amministrativi riservati alle categorie protette — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-aou-vanvitelli-collaboratori-amministrativi-laureati-2026/"
-        },
-        {
-          "testo": "Portale inPA — presentazione delle domande",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ],
-      "titolo_seo": "Concorsi per categorie protette: la legge 68/1999",
-      "descrizione_seo": "Art. 1 e art. 18 della legge 68/1999: le tre condizioni per accedere ai posti riservati nei concorsi e perché il certificato di invalidità non basta."
-    },
-    {
-      "slug": "eccesso-di-potere-figure-sintomatiche",
-      "titolo": "Eccesso di potere: come si riconosce il vizio che la legge non descrive",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'art. 21-octies della legge 241/1990 elenca tre vizi di legittimità e ne descrive zero. L'eccesso di potere si accerta per indizi: le sei figure sintomatiche che la giurisprudenza ha costruito, il confine con il merito amministrativo che il giudice non può attraversare, e i casi in cui il vizio c'è ma il provvedimento resta in piedi.",
-      "data": "2026-11-12",
-      "aggiornato": "2026-11-12",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
-        },
-        {
-          "testo": "Art. 21-octies l. 241/1990, Annullabilità del provvedimento — Brocardi",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21octies.html"
-        },
-        {
-          "testo": "L'eccesso di potere nel diritto amministrativo — Edizioni Simone",
-          "url": "https://edizioni.simone.it/2022/03/17/leccesso-di-potere-nel-diritto-amministrativo/"
-        },
-        {
-          "testo": "I vizi del provvedimento amministrativo — G. Gardini, Università di Ferrara",
-          "url": "https://docente.unife.it/gianluca.gardini/materiale-didattico-integrativo/diritto-amministrativo-2019-2020-ii-semestre/slide-lezioni/Lezione%2019%20-%20Unife.pdf/at_download/file"
-        },
-        {
-          "testo": "Art. 31, comma 4, codice del processo amministrativo — Brocardi",
-          "url": "https://brocardi.it/codice-del-processo-amministrativo/libro-primo/titolo-iii/capo-ii/art31.html"
-        }
-      ],
-      "titolo_seo": "Eccesso di potere: le figure sintomatiche",
-      "descrizione_seo": "Come si riconosce l'eccesso di potere: le sei figure sintomatiche costruite dalla giurisprudenza, il limite del merito e l'art. 21-octies l. 241/1990."
-    },
-    {
-      "slug": "concorso-ivass-2026-10-esperti-giuridici",
-      "titolo": "Concorso IVASS, 10 esperti giuridici: perché la preselezione si decide sul libretto universitario",
-      "occhiello": "Concorsi in corso",
-      "sommario": "L'IVASS cerca dieci laureati in discipline giuridiche, a tempo indeterminato a Roma, e accetta domande fino alle 12:00 del 30 novembre 2026. Il bando ha due filtri che altrove non si incontrano: il voto di laurea minimo di 105/110 e una preselezione che valuta i titoli invece di porre domande. Materie, soglie della prova scritta e la parte di programma che quasi nessuno prepara in tempo.",
-      "data": "2026-11-14",
-      "aggiornato": "2026-11-14",
-      "manuali": [
-        "amministrativo",
-        "unione-europea"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso IVASS, 10 laureati con orientamento giuridico — portale inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4959a7db084849fa928d2ffc7c71f83a"
-        },
-        {
-          "testo": "IVASS assume 10 laureati con orientamento giuridico — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/ivass-assume-laureati-orientamento-giuridico/"
-        },
-        {
-          "testo": "Concorso IVASS esperti giuridici 2026: requisiti e prove — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-ivass-esperti-giuridici-laureati-2026/"
-        },
-        {
-          "testo": "Concorso IVASS 2026, 10 esperti giuridici — Brain at Work",
-          "url": "https://www.brainatwork.it/concorsi-bandi/concorso-ivass-2026-10-esperti-giuridici/"
-        },
-        {
-          "testo": "Istituito l'IVASS — Banca d'Italia",
-          "url": "https://www.bancaditalia.it/media/notizia/istituito-l-ivass/"
-        },
-        {
-          "testo": "Codice delle assicurazioni private, d.lgs. 7 settembre 2005, n. 209 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209"
-        }
-      ],
-      "titolo_seo": "Concorso IVASS 2026: 10 esperti giuridici a Roma",
-      "descrizione_seo": "Concorso IVASS per 10 esperti giuridici: voto di laurea minimo 105/110, preselezione per titoli, materie e soglie della prova scritta."
-    },
-    {
-      "slug": "conferenza-di-servizi-come-funziona-2026",
-      "titolo": "Chi decide quando per un'opera servono dieci permessi? La conferenza di servizi dopo la riforma del 2026",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Quando la conclusione di un procedimento dipende dagli assensi di più amministrazioni, la legge impone di riunirle in un procedimento solo. Dal 20 febbraio 2026 i termini si sono accorciati — 30 giorni al posto di 45, 60 al posto di 90 — e il dissenso non porta più alla conferenza simultanea ma a una riunione telematica che chiude subito. Come funziona la forma semplificata, perché il silenzio di un ufficio vale sì e quali sono le sei trappole che tornano nei quesiti.",
-      "data": "2026-11-17",
-      "aggiornato": "2026-11-17",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 14-bis l. n. 241/1990, testo vigente — Brocardi",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14bis.html"
-        },
-        {
-          "testo": "Art. 14-ter l. n. 241/1990, testo vigente — Brocardi",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14ter.html"
-        },
-        {
-          "testo": "Art. 14-quinquies l. n. 241/1990, testo vigente — Brocardi",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14quinquies.html"
-        },
-        {
-          "testo": "DL 19/2026: cosa cambia nella legge 241/1990 su conferenza di servizi, SCIA e silenzio assenso — LavoriPubblici",
-          "url": "https://www.lavoripubblici.it/news/stampa/37530"
-        },
-        {
-          "testo": "Conferenza di servizi: dal 20 febbraio 2026 in vigore le novità, la Guida — BuildNews",
-          "url": "https://www.buildnews.it/articolo/conferenza-di-servizi-dal-20-febbraio-2026-in-vigore-novita-guida"
-        },
-        {
-          "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
-        }
-      ],
-      "titolo_seo": "Conferenza di servizi: come funziona dal 2026",
-      "descrizione_seo": "La conferenza di servizi dopo la riforma del 20 febbraio 2026: i nuovi termini di 30 e 60 giorni, il silenzio che vale assenso e le trappole dei quiz."
-    },
-    {
-      "slug": "polizia-1000-vice-ispettori-senza-scritto",
-      "titolo": "Concorso Polizia di Stato, 1.000 vice ispettori: se non c'è la prova scritta, che cosa decide la graduatoria?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Il Ministero dell'Interno assume 1.000 allievi vice ispettori con quattro concorsi distinti, uno per ciascuna specializzazione: informatica, economia, lingue e comunicazione. Le domande si chiudono il 17 dicembre 2026. Questi bandi non prevedono la prova scritta. La graduatoria si forma con l'orale, che vale 60 punti e si supera con 36, con i titoli dichiarati nella domanda, fino a 20 punti, e con il tempo nella corsa, fino a 2. Chi studia deve quindi sapere su che cosa si gioca davvero il concorso.",
-      "data": "2026-11-21",
-      "aggiornato": "2026-11-21",
-      "manuali": [
-        "amministrativo",
-        "penale",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso Polizia di Stato per 1.000 vice ispettori 2026: 4 bandi per laureati — Ti Consiglio",
-          "url": "https://www.ticonsiglio.com/concorso-polizia-stato-1000-vice-ispettori-bandi-laureati/"
-        },
-        {
-          "testo": "Il concorso per 1.000 posti in Polizia: le lauree, lo stipendio e le prove fisiche — Open",
-          "url": "https://www.open.online/2026/11/21/concorso-polizia-1000-posti-viceispettore-requisiti-dicembre-26/"
-        },
-        {
-          "testo": "Concorso Vice Ispettori Polizia di Stato 2026-2027: 1.000 posti in 4 bandi — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-vice-ispettori-polizia-stato-2026-2027/"
-        },
-        {
-          "testo": "Scheda ufficiale del bando per 300 allievi vice ispettori, competenze informatiche — portale inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=321aeec94ecd40b58088c73ac8acf1d8"
-        },
-        {
-          "testo": "Pubblicati i concorsi per 1.000 vice ispettori laureati — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/concorsi-1000-vice-ispettori-polizia/"
-        },
-        {
-          "testo": "Portale Concorsi online della Polizia di Stato",
-          "url": "https://concorsionline.poliziadistato.it"
-        }
-      ],
-      "titolo_seo": "Concorso 1.000 vice ispettori di Polizia",
-      "descrizione_seo": "Quattro concorsi per 1.000 allievi vice ispettori della Polizia di Stato senza prova scritta: orale da 60 punti, titoli fino a 20, domande entro il 17/12."
-    },
-    {
-      "slug": "a-quale-giudice-si-ricorre-pa",
-      "titolo": "Contro un atto della pubblica amministrazione, a quale giudice si ricorre?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "La scelta fra il giudice amministrativo e il giudice ordinario non dipende dal fatto che la controparte sia un'amministrazione pubblica, ma dalla posizione che il ricorrente fa valere: un interesse legittimo porta al TAR, un diritto soggettivo al giudice civile. A questa regola si aggiungono le materie di giurisdizione esclusiva dell'art. 133 del codice del processo amministrativo e la disciplina del pubblico impiego, dove le controversie vanno al giudice del lavoro salvo le procedure concorsuali. Cambia anche il tempo per agire: sessanta giorni di decadenza davanti al TAR, i termini di prescrizione davanti al giudice ordinario.",
-      "data": "2026-11-25",
-      "aggiornato": "2026-11-25",
-      "manuali": [
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Il riparto di giurisdizione tra giudice ordinario e amministrativo — Studio Cataldi",
-          "url": "https://www.studiocataldi.it/articoli/30485-il-riparto-di-giurisdizione-tra-giudice-ordinario-e-amministrativo.asp"
-        },
-        {
-          "testo": "Interesse legittimo: nozione, differenziazione e qualificazione — ilDiritto",
-          "url": "https://ildiritto.it/amministrativo/interesse-legittimo/"
-        },
-        {
-          "testo": "Art. 7 del codice del processo amministrativo, giurisdizione amministrativa — Brocardi",
-          "url": "https://www.brocardi.it/codice-del-processo-amministrativo/libro-primo/titolo-i/capo-iii/art7.html"
-        },
-        {
-          "testo": "Art. 133 del codice del processo amministrativo, materie di giurisdizione esclusiva — Brocardi",
-          "url": "https://www.brocardi.it/codice-del-processo-amministrativo/libro-quinto/art133.html"
-        },
-        {
-          "testo": "Art. 63 del d.lgs. 165/2001, controversie relative ai rapporti di lavoro — Brocardi",
-          "url": "https://www.brocardi.it/testo-unico-sul-pubblico-impiego/titolo-vi/art63.html"
-        },
-        {
-          "testo": "Testo integrale del codice del processo amministrativo (d.lgs. 104/2010) — Università di Palermo",
-          "url": "https://www.unipa.it/dipartimenti/di.gi./specializzazioni/professionilegali/.content/documenti/Codice-Processo-Amministrativo-d-lgs-104-del-2010.pdf"
-        }
-      ],
-      "titolo_seo": "Giudice amministrativo o ordinario: a chi ricorrere",
-      "descrizione_seo": "Interesse legittimo al TAR, diritto soggettivo al giudice civile: il riparto di giurisdizione, la giurisdizione esclusiva e i termini per fare ricorso."
-    },
-    {
-      "slug": "inl-300-ispettori-tecnici-una-regione",
-      "titolo": "Concorso INL, 300 ispettori tecnici: per quanti posti si concorre davvero?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "L'Ispettorato nazionale del lavoro ha bandito 300 posti di ispettore di vigilanza tecnica per la salute e la sicurezza, ma i concorsi sono otto, uno per regione, con graduatorie separate: si va dai 108 posti della Lombardia ai 5 della Valle d'Aosta, e la domanda vale per una sola procedura, a pena di esclusione. La selezione si decide su una sola prova scritta al computer, sei quesiti a risposta aperta in tre ore, soglia di idoneità a 21 su 30, senza preselezione e senza orale. Le candidature si chiudono il 19 dicembre 2026 sul portale inPA.",
-      "data": "2026-11-26",
-      "aggiornato": "2026-11-26",
-      "manuali": [
-        "lavoro",
-        "penale"
-      ],
-      "fonti": [
-        {
-          "testo": "Scheda ufficiale del concorso INL per 300 ispettori di vigilanza tecnica — Portale inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=48b728efb6f7489b8d7dc0445c51d027"
-        },
-        {
-          "testo": "Concorso Ispettorato del lavoro 2026, 300 ispettori tecnici: requisiti, prova e domanda entro il 19 dicembre — Money.it",
-          "url": "https://www.money.it/concorso-inl-2026-300-ispettori-tecnici-requisiti-prova-domanda"
-        },
-        {
-          "testo": "Concorso INL 300 ispettori vigilanza tecnica 2026 — ConcorsoPA",
-          "url": "https://www.concorsopa.it/blog/concorso-inl-300-ispettori-vigilanza-tecnica-2026"
-        },
-        {
-          "testo": "Concorso INL 2026: 300 ispettori tecnici, posti per ingegneri e architetti — Ingenio",
-          "url": "https://www.ingenio-web.it/articoli/concorso-inl-2026-300-ispettori-tecnici-ingegneri-architetti/"
-        },
-        {
-          "testo": "INL: concorso per 300 ispettori vigilanza tecnica salute e sicurezza — Dottrina Lavoro",
-          "url": "https://www.dottrinalavoro.it/notizie-c/inl-concorso-per-300-ispettori-vigilanza-tecnica-salute-e-sicurezza"
-        }
-      ],
-      "titolo_seo": "Concorso INL, 300 ispettori tecnici per regione",
-      "descrizione_seo": "Concorso INL per 300 ispettori di vigilanza tecnica: otto procedure regionali, una sola domanda e una prova scritta da sei quesiti. Domande entro il 19/12."
-    },
-    {
-      "slug": "concorso-senato-segretari-parlamentari-preliminare",
-      "titolo": "Concorso Senato, 30 segretari parlamentari: la preliminare in cui lasciare in bianco costa punti",
-      "sommario": "Cinquanta quesiti su Costituzione e Regolamento del Senato in cinquanta minuti, con una regola rara: la risposta non data vale meno 0,20. Il conto che dice perché conviene rispondere sempre, i cinque profili e che cosa studiare.",
-      "titolo_seo": "Concorso Senato 30 segretari: la prova preliminare",
-      "descrizione_seo": "Concorso Senato per 30 segretari parlamentari: preliminare da 50 quesiti su Costituzione e Regolamento, penalità sul bianco, profili e materie.",
-      "manuali": [
-        "senato",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso 30 Segretari parlamentari 2026: tutte le info sul nuovo bando — Diritto.it",
-          "url": "https://www.diritto.it/concorso-30-segretari-parlamentari-2026-tutte-info/"
-        }
-      ],
-      "occhiello": "Concorsi in corso",
-      "data": "2026-11-28",
-      "aggiornato": "2026-11-28"
-    },
-    {
-      "slug": "concorso-camera-commercio-roma-12-funzionari",
-      "titolo": "Concorso Camera di Commercio di Roma, 12 funzionari: preselezione, test di personalità e penalità sul bianco",
-      "sommario": "Dodici posti a tempo indeterminato, una preselezione che scatta oltre le 75 domande, un test attitudinale che può escludere prima dello scritto e una penalità anche per le risposte lasciate in bianco. Le prove una per una e che cosa studiare.",
-      "titolo_seo": "Concorso Camera di Commercio Roma: 12 funzionari",
-      "descrizione_seo": "Concorso CCIAA Roma per 12 funzionari amministrativi: preselezione oltre 75 domande, test Big Five, scritto e orale a 21/30, materie e punteggi.",
-      "manuali": [
-        "camera-commercio-roma",
-        "amministrativo",
-        "lavoro"
-      ],
-      "fonti": [
-        {
-          "testo": "Pubblicato concorso da 12 posti per funzionari alla Camera di Commercio di Roma — Simone Concorsi",
-          "url": "https://simoneconcorsi.it/concorso-funzionari-camera-commercio-roma/"
-        }
-      ],
-      "occhiello": "Concorsi in corso",
-      "data": "2026-11-28",
-      "aggiornato": "2026-11-28"
-    },
-    {
-      "slug": "concorso-inps-499-assistenti-informatici",
-      "titolo": "Concorso INPS, 499 assistenti informatici: 60 quesiti, 16 materie e la parte che non è informatica",
-      "sommario": "Un'unica prova scritta da 60 quesiti in 120 minuti, superata con 21 su 30. Delle sedici materie del bando cinque sono giuridiche: GDPR, Codice dell'amministrazione digitale, diritto amministrativo, lavoro pubblico, trasparenza. È lì che chi viene dall'informatica perde punti.",
-      "titolo_seo": "Concorso INPS 499 assistenti informatici: la prova",
-      "descrizione_seo": "Concorso INPS per 499 assistenti informatici con diploma: prova scritta da 60 quesiti in 120 minuti, soglia 21/30, le 16 materie e come studiarle.",
-      "manuali": [
-        "inps-499",
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Prova scritta Concorso Assistenti Informatici INPS — EdiSES blog",
-          "url": "https://blog.edises.it/prova-scritta-concorso-assistenti-informatici-inps-110180"
-        },
-        {
-          "testo": "Concorso INPS 499 Assistenti informatici diplomati 2026 — Ticonsiglio",
-          "url": "https://www.ticonsiglio.com/concorso-inps-499-assistenti-informatici-diplomati-2026/"
-        }
-      ],
-      "occhiello": "Concorsi in corso",
-      "data": "2026-11-28",
-      "aggiornato": "2026-11-28"
-    },
-    {
-      "slug": "concorso-inps-1695-pecs-dopo-prova-scritta",
-      "titolo": "Concorso INPS, 1.695 funzionari PECS: dopo lo scritto, come si forma la graduatoria",
-      "sommario": "La prova scritta si è svolta il 9 novembre. Per superarla servono 21 su 30 in ciascuna delle due sezioni, senza media. Poi i titoli, fino a 10 punti, e una graduatoria separata per ogni struttura: come funziona il passaggio dallo scritto all'assunzione.",
-      "titolo_seo": "Concorso INPS 1.695 PECS: titoli e graduatoria",
-      "descrizione_seo": "Concorso INPS per 1.695 funzionari PECS dopo la prova del 9 novembre: soglia 21/30 per sezione, titoli fino a 10 punti, graduatoria per struttura.",
-      "manuali": [
-        "inps-1695",
-        "lavoro",
-        "previdenza"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso INPS 2026, pubblicati gli esiti della preselettiva — Diritto.it",
-          "url": "https://www.diritto.it/concorso-inps-2026-esiti-preselettiva/"
-        }
-      ],
-      "occhiello": "Concorsi in corso",
-      "data": "2026-11-28",
-      "aggiornato": "2026-11-28"
-    },
-    {
-      "slug": "concorso-vigili-del-fuoco-400-prove-motorie",
-      "titolo": "Concorso Vigili del Fuoco, 400 posti: le prove motorie, la patente che vale punti e le riserve",
-      "sommario": "Dopo la preselettiva di ottobre restano 4.000 candidati. Tre prove fisiche da superare con 21 su 30, fino a 5 punti per la patente di guida e il 95% dei posti riservato a tre categorie: che cosa succede adesso e come si legge la graduatoria.",
-      "titolo_seo": "Vigili del Fuoco 400: prove motorie e titoli",
-      "descrizione_seo": "Concorso Vigili del Fuoco per 400 posti: le tre prove motorio-attitudinali, i minimi da superare, fino a 5 punti per la patente e le riserve.",
-      "manuali": [
-        "vigili-del-fuoco"
-      ],
-      "fonti": [
-        {
-          "testo": "Concorso Vigili del Fuoco 2026: 400 posti — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-vigili-del-fuoco-400-posti-2026/"
-        },
-        {
-          "testo": "Bando di concorso 400 vigili del fuoco — vigilfuoco.it",
-          "url": "https://www.vigilfuoco.it/servizi-ai-cittadini/concorsi-pubblici/bando-di-concorso-pubblico-titoli-ed-esami-400-posti-nella-qualifica-di-vigile-del-fuoco-del-corpo"
-        }
-      ],
-      "occhiello": "Concorsi in corso",
-      "data": "2026-11-28",
-      "aggiornato": "2026-11-28"
-    },
-    {
-      "slug": "motivazione-del-provvedimento-art-3",
-      "titolo": "Quanto deve essere motivato un provvedimento amministrativo?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'art. 3 della legge 241/1990 chiede presupposti di fatto, ragioni giuridiche e il legame con l'istruttoria. Quanta motivazione serva cambia con il margine di scelta dell'amministrazione, e il comma 2 esclude dall'obbligo una categoria di atti che nei quesiti viene regolarmente inclusa.",
-      "data": "2026-12-01",
-      "aggiornato": "2026-12-01",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 3 l. 241/1990, Motivazione del provvedimento — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art3"
-        },
-        {
-          "testo": "Art. 21-septies l. 241/1990, Nullità del provvedimento — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies"
-        },
-        {
-          "testo": "Art. 21-octies l. 241/1990, Annullabilità del provvedimento — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies"
-        },
-        {
-          "testo": "La motivazione del provvedimento amministrativo, scheda di diritto — Diritto.it",
-          "url": "https://www.diritto.it/la-motivazione-del-provvedimento-amministrativo-scheda-di-diritto/"
-        },
-        {
-          "testo": "La motivazione dell'atto amministrativo — Filodiritto",
-          "url": "https://www.filodiritto.com/la-motivazione-dellatto-amministrativo"
-        },
-        {
-          "testo": "La motivazione della p.a. nei concorsi pubblici — Diritto.it",
-          "url": "https://www.diritto.it/la-motivazione-della-p-a-nei-concorsi-pubblici/"
-        }
-      ],
-      "titolo_seo": "Motivazione del provvedimento: l'art. 3",
-      "descrizione_seo": "Che cosa deve contenere la motivazione di un provvedimento, quali atti ne sono esclusi, il rinvio ad altri atti e perché il vizio porta all'annullabilità."
-    },
-    {
-      "slug": "concorso-corte-dei-conti-32-elevate-professionalita",
-      "titolo": "Concorso Corte dei conti e Avvocatura, 32 posti: cos'è l'area delle elevate professionalità?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Il bando recluta nell'area più alta del personale non dirigente, e per entrarci dall'esterno la laurea magistrale non basta: servono tre anni di lavoro già svolto in una pubblica amministrazione. Otto codici, una sola domanda, preselezione sui titoli e domande aperte entro il 28 dicembre 2026.",
-      "data": "2026-12-03",
-      "aggiornato": "2026-12-03",
-      "manuali": [
-        "amministrativo",
-        "lavoro",
-        "previdenza"
-      ],
-      "fonti": [
-        {
-          "testo": "Scheda ufficiale del concorso e bando scaricabile — portale inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42e7b1922ea14be1ac7c4fb449570d27"
-        },
-        {
-          "testo": "CCNL comparto Funzioni centrali 2019-2021, art. 13 (classificazione) e art. 16 (incarichi nell'area EP) — testo ARAN",
-          "url": "https://www.inps.it/content/dam/inps-site/pdf/file-at/amministrazione-trasparente/documenti/personale/6971KEY-ccnl_funzioni_centrali_2019-2021.pdf"
-        },
-        {
-          "testo": "CCNL Funzioni centrali 2019-2021, Allegato A: declaratorie delle quattro aree e titoli di accesso",
-          "url": "https://www.consiglionazionaleforense.it/documents/20182/0/All.+2+-+Allegato+A+del+CCNL+Comparto+Funzioni+Centrali+2019-2021.pdf/2deb50ca-9a30-2bcc-bbf5-218749c5e22d?t=1669649429399"
-        },
-        {
-          "testo": "Concorso Corte dei conti e Avvocatura dello Stato 2026, 32 posti: codici, requisiti e prove — Ti Consiglio",
-          "url": "https://www.ticonsiglio.com/concorso-corte-conti-avvocatura-stato-bando-2026/"
-        },
-        {
-          "testo": "Concorso Corte dei conti e Avvocatura dello Stato, 32 posti per Elevate Professionalità — Studio Concorsi",
-          "url": "https://studioconcorsi.it/concorso-corte-conti-avvocatura-stato-32-posti-elevate-professionalita/"
-        },
-        {
-          "testo": "Concorso Esperti Corte dei conti 2026: riserve, prove e punteggi — Concorsando",
-          "url": "https://www.concorsando.it/blog/concorso-esperti-corte-dei-conti-2026/"
-        }
-      ],
-      "titolo_seo": "Corte dei conti, 32 posti: chi può fare domanda",
-      "descrizione_seo": "Area elevate professionalità: servono laurea magistrale e tre anni in una PA. Otto codici, preselezione sui titoli, scritto lungo. Scadenza 28 dicembre."
-    },
-    {
-      "slug": "termini-del-procedimento-art-2",
-      "titolo": "Entro quanto tempo la pubblica amministrazione deve rispondere?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "Trenta giorni sono la regola, ma solo per le amministrazioni statali e gli enti pubblici nazionali. Alla scadenza il potere di provvedere resta e il provvedimento tardivo è valido: quello che cambia sono le strade aperte a chi aspetta, fra potere sostitutivo, ricorso al giudice, indennizzo e risarcimento.",
-      "data": "2026-12-05",
-      "aggiornato": "2026-12-05",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 2 l. 241/1990, Conclusione del procedimento — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2"
-        },
-        {
-          "testo": "Art. 2-bis l. 241/1990, Conseguenze per il ritardo — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2bis"
-        },
-        {
-          "testo": "Art. 28 d.l. 69/2013, Indennizzo da ritardo — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-06-21;69~art28"
-        },
-        {
-          "testo": "Artt. 30 e 31 del codice del processo amministrativo — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104"
-        },
-        {
-          "testo": "Rassegna sul risarcimento del danno, 27 settembre 2025 — Giustizia amministrativa",
-          "url": "https://www.giustizia-amministrativa.it/documents/20142/77374442/Rassegna+risarcimento+del+danno+27+settembre+2025.pdf/a7b0d21e-2346-5b3b-89d0-616a5d45b482"
-        }
-      ],
-      "titolo_seo": "I termini del procedimento: l'art. 2",
-      "descrizione_seo": "Trenta, novanta e centottanta giorni, la sospensione, il potere sostitutivo, il ricorso entro un anno e l'indennizzo di 30 euro al giorno per il ritardo."
-    },
-    {
-      "slug": "regione-emilia-romagna-14-funzionari-fondi-europei",
-      "titolo": "Concorso Regione Emilia-Romagna, 14 funzionari sui fondi europei: conviene scegliere il profilo con più posti?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Quattordici posti divisi in tre profili, e si può concorrere a uno solo. Il profilo più grande ne ha otto, ma quattro sono riservati e la soglia della preselezione è il doppio di quella degli altri due: i numeri che contano prima di compilare la domanda, che si chiude alle 13:00 del 23 dicembre.",
-      "data": "2026-12-08",
-      "aggiornato": "2026-12-08",
-      "manuali": [
-        "amministrativo",
-        "unione-europea"
-      ],
-      "fonti": [
-        {
-          "testo": "Avviso di selezione CP-FUN-2026-1, testo integrale — Portale e-Recruiting della Regione Emilia-Romagna",
-          "url": "https://wwwservizi.regione.emilia-romagna.it/e-recruiting/ShowAllegato.aspx?IDAllegato=25901"
-        },
-        {
-          "testo": "Scheda della procedura CP-FUN-2026-1 — Portale unico del reclutamento inPA",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5035ab1125254db2b2aa0bce5b890632"
-        },
-        {
-          "testo": "Quattordici posti per funzionari esperti in fondi europei e nazionali, comunicato del 23 novembre 2026 — Regione Emilia-Romagna",
-          "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/lavoro-quattordici-posti-per-aspiranti-funzionari-esperti-in-fondi-europei-e-nazionali-al-via-un-nuovo-concorso-della-regione-per-tre-profili-professionali-riservati-a-persone-laureate"
-        },
-        {
-          "testo": "Lavorare in Regione, pagina delle selezioni — Regione Emilia-Romagna",
-          "url": "https://www.regione.emilia-romagna.it/lavorare-in-regione"
-        }
-      ],
-      "titolo_seo": "Concorso Regione Emilia-Romagna: 14 funzionari sui fondi europei",
-      "descrizione_seo": "Tre profili fra cui sceglierne uno solo, 8-4-2 posti, sette riserve, preselezione da 30 quesiti in 30 minuti e domande entro le 13:00 del 23 dicembre 2026."
-    },
-    {
-      "slug": "nullita-e-annullabilita-provvedimento",
-      "titolo": "Un provvedimento illegittimo è nullo o soltanto annullabile?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "La legge 241/1990 distingue tre esiti per un provvedimento viziato: la nullità dell'art. 21-septies, l'annullabilità dell'art. 21-octies, comma 1, e i vizi che il comma 2 rende irrilevanti. Cambiano gli effetti dell'atto e cambiano i termini: sessanta giorni per chiedere l'annullamento, centottanta per far dichiarare la nullità.",
-      "data": "2026-12-10",
-      "aggiornato": "2026-12-10",
-      "manuali": [
-        "amministrativo"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 21-septies della legge 241/1990, nullità del provvedimento, testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies!vig="
-        },
-        {
-          "testo": "Art. 21-octies della legge 241/1990, annullabilità del provvedimento, testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies!vig="
-        },
-        {
-          "testo": "Art. 21-nonies della legge 241/1990, annullamento d'ufficio, testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
-        },
-        {
-          "testo": "Codice del processo amministrativo (d.lgs. 104/2010), artt. 29, 31 e 114, testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104!vig="
-        },
-        {
-          "testo": "Nullità del provvedimento amministrativo: inquadramento e giurisprudenza sull'art. 21-septies — Brocardi",
-          "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21septies.html"
-        }
-      ],
-      "titolo_seo": "Nullità e annullabilità del provvedimento amministrativo",
-      "descrizione_seo": "Artt. 21-septies e 21-octies della legge 241/1990: quando il provvedimento è nullo, quando è annullabile, i vizi che non contano e i termini di 60 e 180 giorni."
-    },
-    {
-      "slug": "concorso-avvocatura-stato-2026-15-avvocati",
-      "titolo": "Concorso Avvocatura dello Stato, 15 posti: chi può presentare domanda?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Il bando per quindici posti di avvocato dello Stato è stato pubblicato in Gazzetta Ufficiale il 20 novembre 2026 e si chiude il 19 gennaio 2027. Non è un concorso per neolaureati: ammette nove categorie di giuristi già in carriera, dai procuratori dello Stato con due anni di servizio agli avvocati iscritti all'albo da sei. Chi parte dalla laurea passa invece dal concorso per procuratore.",
-      "data": "2026-12-12",
-      "aggiornato": "2026-12-12",
-      "manuali": [
-        "amministrativo",
-        "penale",
-        "tributario"
-      ],
-      "fonti": [
-        {
-          "testo": "Bando di concorso per quindici posti di avvocato dello Stato, decreto dell'Avvocato Generale n. 157 del 2026 — Avvocatura dello Stato",
-          "url": "https://www.avvocaturastato.it/sites/avvocaturastato.it/files/2026-11/DAG_2026_157_%20bando%20avvocato%28firmato%29.pdf"
-        },
-        {
-          "testo": "Avviso del concorso, Gazzetta Ufficiale 4ª serie speciale n. 90 del 20 novembre 2026",
-          "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06298"
-        },
-        {
-          "testo": "Concorsi avvocato e procuratore, pagina ufficiale dei bandi — Avvocatura dello Stato",
-          "url": "https://www.avvocaturastato.it/bandi-concorso/avvocato-e-procuratore"
-        },
-        {
-          "testo": "Come si diventa Avvocato dello Stato: requisiti e prove — Avvocatura dello Stato",
-          "url": "https://www.avvocaturastato.it/come-si-diventa-avvocato-dello-stato"
-        },
-        {
-          "testo": "Come si diventa Procuratore dello Stato: requisiti e prove — Avvocatura dello Stato",
-          "url": "https://www.avvocaturastato.it/come-si-diventa-procuratore-dello-stato"
-        }
-      ],
-      "titolo_seo": "Concorso avvocato dello Stato 2026: chi può fare domanda",
-      "descrizione_seo": "Quindici posti di avvocato dello Stato, domande entro il 19 gennaio 2027: le nove categorie ammesse, le quattro prove scritte da otto ore, le soglie di 8 e 7 e la via del concorso per procuratore."
-    },
-    {
-      "slug": "scia-termini-potere-inibitorio",
-      "titolo": "SCIA: per quanto tempo l'amministrazione può ancora fermare l'attività?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'attività parte il giorno della segnalazione e il controllo arriva dopo: sessanta giorni per il divieto, trenta in edilizia, poi l'autotutela. Dal 18 dicembre 2025 il tetto è di sei mesi, e si contano dalla presentazione.",
-      "data": "2026-12-15",
-      "aggiornato": "2026-12-15",
-      "titolo_seo": "SCIA: entro quando l'ufficio può intervenire",
-      "descrizione_seo": "Sessanta giorni per il divieto, trenta in edilizia, poi sei mesi di autotutela dalla presentazione: i termini dell'art. 19 della legge 241/1990.",
-      "manuali": [
-        "amministrativo",
-        "bibbia-camera-commercio"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 19 della legge 7 agosto 1990, n. 241 (SCIA), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art19!vig="
-        },
-        {
-          "testo": "Art. 21-nonies della legge 241/1990 (annullamento d'ufficio), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
-        },
-        {
-          "testo": "Legge 2 dicembre 2025, n. 182 (semplificazione 2025) — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-02;182"
-        },
-        {
-          "testo": "Decreto legge 19 febbraio 2026, n. 19, conv. l. 20 aprile 2026, n. 50 — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19"
-        },
-        {
-          "testo": "Consiglio di Stato 7 novembre 2025, n. 8680: termine perentorio e potere inibitorio sulla SCIA — LavoriPubblici",
-          "url": "https://www.lavoripubblici.it/news/scia-commerciale-potere-inibitorio-termini-affidamento-consiglio-stato-8680-2025-37183"
-        },
-        {
-          "testo": "TAR Veneto, sez. II, 3 marzo 2026, n. 508: decorrenza e natura decadenziale del termine — Rivista giuridica dei comuni",
-          "url": "https://www.rivistagiuridicadeicomuni.eu/2026/03/14/scia-potere-di-autotutela-e-decorrenza-del-termine/"
-        }
-      ]
-    },
-    {
-      "slug": "agenzia-entrate-400-funzionari-soglie-per-area",
-      "titolo": "Concorso Agenzia delle Entrate, 400 posti: basta arrivare a 70 su 100?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Una sola prova scritta, senza preselezione e senza orale. I cento punti sono però divisi in tre aree, ciascuna con un minimo da raggiungere: chi resta sotto in una sola area è escluso, anche con un totale alto. Domande fino al 18 gennaio 2027.",
-      "data": "2026-12-19",
-      "aggiornato": "2026-12-19",
-      "titolo_seo": "Concorso Agenzia Entrate 400 posti: le soglie per area",
-      "descrizione_seo": "400 funzionari giuridico-tributari in Lombardia, una sola prova scritta: 70 punti su 100 per l'idoneità e minimi di 35, 21 e 14 nelle tre aree. Domande entro il 18 gennaio 2027.",
-      "manuali": [
-        "tributario",
-        "amministrativo",
-        "penale"
-      ],
-      "fonti": [
-        {
-          "testo": "Agenzia delle Entrate, bando del 18 dicembre 2026: selezione pubblica per 400 unità, area dei funzionari, funzionario giuridico-tributario",
-          "url": "https://www.agenziaentrate.gov.it/portale/bando-del-18-dicembre-2026-selezione-pubblica-per-l-assunzione-a-tempo-indeterminato-di-400-unit%C3%A0"
-        },
-        {
-          "testo": "Scheda del concorso sul portale inPA: posti, sedi, termini di presentazione della domanda",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=62a78a7bc1724ff3b46fb5b0ab36c6e7"
-        },
-        {
-          "testo": "Legge 12 marzo 1999, n. 68 (diritto al lavoro delle persone con disabilità), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
-        }
-      ]
-    },
-    {
-      "slug": "obbligo-astensione-conflitto-interessi",
-      "titolo": "Quando un funzionario pubblico deve astenersi da una decisione?",
-      "occhiello": "Il diritto spiegato",
-      "sommario": "L'obbligo nasce dall'art. 6-bis della legge 241/1990 e riguarda anche chi scrive un parere. I casi stanno nel codice di comportamento, sull'astensione decide il responsabile dell'ufficio, e negli appalti la prova spetta a chi invoca il conflitto.",
-      "data": "2026-12-22",
-      "aggiornato": "2026-12-22",
-      "titolo_seo": "Conflitto di interessi: quando astenersi",
-      "descrizione_seo": "Art. 6-bis della legge 241/1990, art. 7 del codice di comportamento e art. 16 del codice appalti: chi si astiene, chi decide, cosa succede all'atto.",
-      "manuali": [
-        "amministrativo",
-        "bibbia-camera-commercio"
-      ],
-      "fonti": [
-        {
-          "testo": "Art. 6-bis della legge 7 agosto 1990, n. 241 (conflitto di interessi), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art6bis!vig="
-        },
-        {
-          "testo": "Art. 7 del d.P.R. 16 aprile 2013, n. 62 (obbligo di astensione), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art7!vig="
-        },
-        {
-          "testo": "Art. 6 del d.P.R. 62/2013 (comunicazione degli interessi finanziari), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art6!vig="
-        },
-        {
-          "testo": "Art. 16 del d.lgs. 31 marzo 2023, n. 36 (conflitto di interessi negli appalti), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art16!vig="
-        },
-        {
-          "testo": "Art. 35-bis del d.lgs. 30 marzo 2001, n. 165 (commissioni di concorso), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art35bis!vig="
-        },
-        {
-          "testo": "Consiglio di Stato, sez. VII, 18 marzo 2025, n. 2236: astensione dei commissari e casi dell'art. 51 c.p.c. — LentePubblica",
-          "url": "https://lentepubblica.it/concorsi-pubblici/il-consiglio-di-stato-sullastensione-nelle-commissioni-dei-concorsi/"
-        },
-        {
-          "testo": "Consiglio di Stato, sez. V, 8 maggio 2026, n. 3606: il conflitto va provato in concreto — EIUS",
-          "url": "https://www.eius.it/giurisprudenza/2026/2865185"
-        }
-      ]
-    },
-    {
-      "slug": "concorsi-citta-metropolitana-roma-27-posti",
-      "titolo": "Concorso Città metropolitana di Roma, 27 posti: l'inglese dà punti o soltanto l'idoneità?",
-      "occhiello": "Concorsi in corso",
-      "sommario": "Quattro bandi per 27 posti, domande entro il 20 gennaio 2027. La graduatoria si forma su 60 punti, la preselettiva non ne dà nessuno, e l'inglese e l'informatica si accertano nell'orale con un giudizio di idoneità che non aggiunge punti ma può escludere.",
-      "data": "2026-12-24",
-      "aggiornato": "2026-12-24",
-      "titolo_seo": "Concorso Città metropolitana Roma 2027: 27 posti",
-      "descrizione_seo": "Quattro bandi della Città metropolitana di Roma Capitale per 27 posti fra istruttori e funzionari: requisiti, riserve, prove, punteggi e scadenza del 20 gennaio 2027.",
-      "manuali": [
-        "amministrativo",
-        "penale"
-      ],
-      "fonti": [
-        {
-          "testo": "Bando di concorso per 16 istruttori amministrativi (cod. CMRC IA16) — Città metropolitana di Roma Capitale",
-          "url": "https://trasparenza.cittametropolitanaroma.it/media/CmRC/global_attachments/Bando%20di%20Concorso%20Istruttore%20Amministrativo.pdf"
-        },
-        {
-          "testo": "Bando di concorso per 5 funzionari amministrativi (cod. CMRC FA5) — Città metropolitana di Roma Capitale",
-          "url": "https://trasparenza.cittametropolitanaroma.it/media/CmRC/global_attachments/Bando%20di%20Concorso%20Funzionario%20Amministrativo.pdf"
-        },
-        {
-          "testo": "Avviso dell'ente: quattro concorsi pubblici per 27 assunzioni a tempo indeterminato — Città metropolitana di Roma Capitale",
-          "url": "https://www.cittametropolitanaroma.it/novita/citta-metropolitana-di-roma-capitale-quattro-concorsi-pubblici-27-assunzioni-tempo"
-        },
-        {
-          "testo": "Elenco dei bandi di concorso dell'ente — Amministrazione trasparente",
-          "url": "https://trasparenza.cittametropolitanaroma.it/page/712/consulta-i-bandi-di-concorso.html"
-        },
-        {
-          "testo": "Art. 37 del d.lgs. 30 marzo 2001, n. 165 (accertamento delle conoscenze informatiche e di lingue straniere), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art37!vig="
-        },
-        {
-          "testo": "Legge 7 aprile 2014, n. 56 (città metropolitane, province, unioni e fusioni di comuni), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-04-07;56!vig="
-        },
-        {
-          "testo": "Art. 8 della legge 12 marzo 1999, n. 68 (elenchi del collocamento mirato), testo vigente — Normattiva",
-          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68~art8!vig="
-        },
-        {
-          "testo": "Portale inPA, presentazione delle domande",
-          "url": "https://www.inpa.gov.it/"
-        }
-      ]
+     "testo": "Portale inPA — presentazione delle domande",
+     "url": "https://www.inpa.gov.it/"
     }
-  ]
+   ],
+   "titolo_seo": "Concorso Coesione 882: prova del 4 dicembre, sedi",
+   "descrizione_seo": "Prova scritta del concorso RIPAM Coesione 882 il 4 dicembre 2026: sedi, turni delle 9:30 e 14:30, cosa portare, punteggio e soglia di 21/30."
+  },
+  {
+   "slug": "accesso-agli-atti-tre-forme",
+   "titolo": "Accesso agli atti: le tre forme, e come non confonderle all'esame",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Accesso documentale, civico semplice e civico generalizzato: tre porte diverse, due leggi diverse, uno degli errori più frequenti nei quesiti. Con la tabella di confronto e le tre trappole ricorrenti.",
+   "data": "2026-09-04",
+   "aggiornato": "2026-09-04",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
+    },
+    {
+     "testo": "D.lgs. 14 marzo 2013, n. 33 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2013-03-14;33"
+    },
+    {
+     "testo": "Differenze fra accesso civico semplice, generalizzato e documentale — Università di Palermo",
+     "url": "https://www.unipa.it/Differenze-fra-accesso-civico-semplice-accesso-civico-generalizzato-FOIA-e-accesso-documentale/"
+    }
+   ],
+   "titolo_seo": "Accesso agli atti: le tre forme a confronto",
+   "descrizione_seo": "Accesso documentale, civico semplice e civico generalizzato: chi può chiedere che cosa, quale legge si applica e le trappole più frequenti nei quiz."
+  },
+  {
+   "slug": "concorso-asmel-2026-elenchi-idonei",
+   "titolo": "Concorso ASMEL 2026: cos'è un «elenco di idonei» e perché non è un concorso come gli altri",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Domande dal 15 al 30 settembre, 39 profili in oltre mille comuni, una prova da casa di 60 quesiti in 60 minuti. Cosa vuol dire davvero entrare in un elenco di idonei, e cosa succede dopo.",
+   "data": "2026-09-05",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso ASMEL 2026 — LeggiOggi",
+     "url": "https://www.leggioggi.it/concorso-asmel-2026/"
+    },
+    {
+     "testo": "Maxi avviso ASMEL 2026 per la formazione di 39 elenchi di idonei — portale inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=de84971ad8794b8ab62112c77c0f06ea"
+    },
+    {
+     "testo": "Art. 3-bis del D.L. 9 giugno 2021, n. 80 (conv. L. 113/2021) — Selezioni uniche per la formazione di elenchi di idonei negli enti locali",
+     "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=1&art.flagTipoArticolo=0&art.codiceRedazionale=21A04886&art.idArticolo=3&art.idSottoArticolo=2&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2021-08-07&art.progressivo=0"
+    },
+    {
+     "testo": "Concorso ASMEL 2026, domande dal 15 settembre: come candidarsi e prepararsi — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/concorso-asmel-2026-maxi-bando/"
+    },
+    {
+     "testo": "Maxi Concorso ASMEL 2026: 39 elenchi di idonei, prova da remoto — Ediltecnico",
+     "url": "https://ediltecnico.it/concorso-asmel-2026-profili-tecnici/"
+    },
+    {
+     "testo": "Portale ASMELab — presentazione delle candidature",
+     "url": "https://www.asmelab.it"
+    }
+   ],
+   "titolo_seo": "Concorso ASMEL 2026: come funziona l'elenco idonei",
+   "descrizione_seo": "Elenchi di idonei ASMEL 2026 per 39 profili in oltre mille comuni: come si entra, com'è fatta la prova da casa e che cosa succede dopo."
+  },
+  {
+   "slug": "silenzio-assenso-cosa-cambia-2026",
+   "titolo": "Silenzio-assenso: quando il silenzio della PA vale sì, e cosa è cambiato nel 2026",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'articolo 20 della legge 241 spiegato da zero: i tre presupposti, le materie in cui il silenzio non vale mai, e la novità della legge 50 del 2026 che trasforma il titolo silenzioso in un'attestazione scritta.",
+   "data": "2026-09-11",
+   "aggiornato": "2026-09-11",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
+    },
+    {
+     "testo": "Decreto legge 19 febbraio 2026, n. 19 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19"
+    },
+    {
+     "testo": "DL 19/2026: cosa cambia nella legge 241/1990 su conferenza di servizi, SCIA e silenzio assenso — LavoriPubblici",
+     "url": "https://www.lavoripubblici.it/news/dl-19-2026-modifiche-legge-241-1990-37530"
+    },
+    {
+     "testo": "Decreto PNRR 2026 convertito in legge n. 50 del 20 aprile 2026 — ANCE Catania",
+     "url": "https://www.ancecatania.it/2026/04/24/decreto-legge-pnrr-dl-19-2026-conv-in-legge-n-50-del-20-aprile-2026-disposizioni-di-interesse-in-materia-di-lavori-pubblici-ed-edilizia-privata/"
+    }
+   ],
+   "titolo_seo": "Silenzio-assenso, art. 20 l. 241/1990: novità 2026",
+   "descrizione_seo": "Quando il silenzio della PA vale come accoglimento: i presupposti dell'art. 20 l. 241/1990, le esclusioni e l'attestazione introdotta dalla legge 50/2026."
+  },
+  {
+   "slug": "concorso-napoli-2026-110-servizi-sociali",
+   "titolo": "Concorso Comune di Napoli, 110 posti: bando riaperto e soglia a 42/60, come si vince la prova",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Il bando per 110 funzionari dei servizi sociali è stato corretto e riaperto fino al 10 novembre: ora fissa la soglia a 42 su 60. I tre profili, il contratto a termine, la prova da 60 quesiti e il conto che dice quando conviene rispondere a caso.",
+   "data": "2026-09-17",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "previdenza",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Riaperto il concorso da 110 posti per funzionari al Comune di Napoli — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/riaperto-il-concorso-da-110-posti-per-funzionari-al-comune-di-napoli/"
+    },
+    {
+     "testo": "Concorso Comune di Napoli per 110 funzionari servizi sociali 2026 — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/concorso-comune-napoli-funzionari-servizi-sociali-2026/"
+    },
+    {
+     "testo": "Concorso Napoli 2026: 110 laureati nei servizi sociali — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/concorso-110-funzionari-comune-napoli/"
+    },
+    {
+     "testo": "Concorso al Comune di Napoli per 110 posti: domande fino al 12 ottobre — Fanpage",
+     "url": "https://www.fanpage.it/napoli/concorso-al-comune-di-napoli-per-110-posti-tra-assistenti-sociali-psicologi-ed-educatori-domande-fino-al-12-ottobre/"
+    },
+    {
+     "testo": "Portale del Reclutamento inPA",
+     "url": "https://www.inpa.gov.it/"
+    }
+   ],
+   "titolo_seo": "Concorso Napoli 110 posti: soglia 42/60 e prova",
+   "descrizione_seo": "Concorso Comune di Napoli per 110 funzionari dei servizi sociali: bando riaperto, soglia a 42/60, prova da 60 quesiti in 60 minuti e penalità."
+  },
+  {
+   "slug": "concussione-induzione-corruzione",
+   "titolo": "Concussione o corruzione? La differenza sta in chi ha ancora una scelta",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Tre articoli del codice penale puniscono lo stesso scambio di denaro in tre modi diversi, e in uno solo chi paga è una vittima. Il criterio delle Sezioni Unite, le pene e le quattro trappole dei quesiti.",
+   "data": "2026-09-18",
+   "aggiornato": "2026-09-18",
+   "manuali": [
+    "penale"
+   ],
+   "fonti": [
+    {
+     "testo": "Codice penale, artt. 317-322 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398"
+    },
+    {
+     "testo": "Art. 319-quater c.p., Induzione indebita a dare o promettere utilità — Brocardi",
+     "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art319quater.html"
+    },
+    {
+     "testo": "Corruzione e concussione: la differenza (artt. 317-319 c.p.) — Diritto-Penale.it",
+     "url": "https://www.diritto-penale.it/corruzione-e-concussione-la-differenza.htm"
+    },
+    {
+     "testo": "I rapporti fra corruzione, concussione e induzione indebita fra dottrina e giurisprudenza — Ratio Iuris",
+     "url": "https://ratioiuris.it/i-rapporti-fra-corruzione-concussione-e-induzione-indebita-fra-dottrina-e-giurisprudenza/"
+    },
+    {
+     "testo": "Abuso d'ufficio: una partita ancora aperta — Questione Giustizia",
+     "url": "https://www.questionegiustizia.it/articolo/abuso-d-ufficio"
+    }
+   ],
+   "titolo_seo": "Concussione o corruzione? Le differenze spiegate",
+   "descrizione_seo": "Artt. 317, 319 e 319-quater c.p.: il criterio delle Sezioni Unite per distinguere concussione, induzione indebita e corruzione, con le pene."
+  },
+  {
+   "slug": "concorso-brescia-2026-27-posti",
+   "titolo": "Concorso Comune di Brescia, 27 posti: perché un 30 allo scritto non salva un 20 all'orale",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Tre bandi distinti, domande entro il 12 ottobre 2026 e un punteggio minimo di 21/30 in ciascuna prova. Chi può partecipare, cosa si vince e perché la media fra le prove non conta nulla.",
+   "data": "2026-09-21",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso Comune di Brescia 2026: 27 posti in tre profili, cosa sapere — LeggiOggi",
+     "url": "https://www.leggioggi.it/concorso-comune-di-brescia-2026-27-posti/"
+    },
+    {
+     "testo": "Concorsi Comune di Brescia: 27 posti per diplomati e laureati — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/concorsi-comune-brescia-diplomati-laureati-bandi-2026/"
+    },
+    {
+     "testo": "Concorso Comune di Brescia Funzionari e Collaboratori 2026 — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-comune-di-brescia-funzionari-e-collaboratori-2026/"
+    },
+    {
+     "testo": "Portale inPA — bandi e presentazione delle domande",
+     "url": "https://www.inpa.gov.it/"
+    }
+   ],
+   "titolo_seo": "Concorso Comune di Brescia 2026: 27 posti",
+   "descrizione_seo": "Tre bandi del Comune di Brescia per 27 posti: chi può partecipare, il minimo di 21/30 in ogni prova e perché la media fra le prove non conta."
+  },
+  {
+   "slug": "annullamento-ufficio-revoca-sei-mesi",
+   "titolo": "La PA può tornare sui suoi passi? Annullamento d'ufficio e revoca, con il nuovo termine di sei mesi",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Dal 18 dicembre 2025 il termine per annullare un atto illegittimo è sceso da dodici a sei mesi. Le due strade dell'autotutela spiegate da zero: quando si annulla, quando si revoca, e chi paga.",
+   "data": "2026-09-22",
+   "aggiornato": "2026-09-22",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 21-nonies l. 7 agosto 1990, n. 241 (Annullamento d'ufficio), testo vigente",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21nonies.html"
+    },
+    {
+     "testo": "Art. 21-quinquies l. 7 agosto 1990, n. 241 (Revoca del provvedimento), testo vigente",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21quinquies.html"
+    },
+    {
+     "testo": "Legge 2 dicembre 2025, n. 182 — Normattiva",
+     "url": "https://www.normattiva.it/atto/caricaDettaglioAtto?atto.dataPubblicazioneGazzetta=2025-12-03&atto.codiceRedazionale=25G00190&atto.articolo.numero=0&atto.articolo.sottoArticolo=1"
+    },
+    {
+     "testo": "Legge di semplificazione 2025: le modifiche alla l. 241/1990 — Appalti e Contratti",
+     "url": "https://www.appaltiecontratti.it/legge-di-semplificazione-2025-le-modifiche-alla-l-241-1990/"
+    },
+    {
+     "testo": "Annullamento d'ufficio e silenzio assenso: in vigore le Semplificazioni 2025 — LavoriPubblici",
+     "url": "https://www.lavoripubblici.it/news/annullamento-ufficio-silenzio-assenso-permesso-costruire-semplificazioni-2025-37044"
+    }
+   ],
+   "titolo_seo": "Annullamento d'ufficio e revoca: termine di 6 mesi",
+   "descrizione_seo": "Autotutela spiegata da zero: quando la PA annulla e quando revoca un atto, il termine di sei mesi in vigore dal 18 dicembre 2025 e chi paga."
+  },
+  {
+   "slug": "concorso-laguna-venezia-2026-28-posti",
+   "titolo": "Concorso Autorità per la Laguna di Venezia, 28 posti: perché qui il curriculum vale punti",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Ventotto assunzioni a tempo indeterminato a Venezia, domande su inPA entro il 16 ottobre 2026 alle 18:00. È un concorso per titoli ed esami: gli anni di lavoro valgono fino a 10 punti, e la commissione li conta prima di correggere il tuo scritto.",
+   "data": "2026-09-29",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso Autorità per la Laguna di Venezia, 28 posti — EdiSES blog",
+     "url": "https://blog.edises.it/concorso-28-posti-vari-profili-autorita-laguna-venezia-110873"
+    },
+    {
+     "testo": "Avvisi e bandi di concorso — Autorità per la Laguna di Venezia (bando 28 posti, pubblicato il 14 settembre 2026)",
+     "url": "https://www.autoritalaguna.it/amministrazione-trasparente/avvisi-e-bandi-di-concorso/"
+    },
+    {
+     "testo": "Assistente di Vigilanza Lagunare (Istruttore) — scheda del bando su inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=3510ea56c74a4d8881d20011cc3578f2"
+    },
+    {
+     "testo": "Autorità Laguna Venezia: concorso per 28 posti, diplomati e laureati — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/autorita-laguna-venezia-concorsi-diplomati-laureati/"
+    },
+    {
+     "testo": "Concorso Autorità Laguna Venezia Assistenti e Funzionari 2026 — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-autorita-laguna-venezia-assistenti-e-funzionari-2026/"
+    },
+    {
+     "testo": "D.P.R. 9 maggio 1994, n. 487, artt. 8 e 12 — testo sul sito del Ministero del Lavoro",
+     "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/Documents/Resources/Lavoro/Personale/1994_05_09_487.pdf"
+    }
+   ],
+   "titolo_seo": "Concorso Autorità Laguna di Venezia: 28 posti",
+   "descrizione_seo": "28 assunzioni a tempo indeterminato all'Autorità per la Laguna di Venezia: concorso per titoli ed esami, con fino a 10 punti per l'esperienza."
+  },
+  {
+   "slug": "danno-erariale-colpa-grave-legge-1-2026",
+   "titolo": "Quando un dipendente pubblico paga di tasca propria? Il danno erariale dopo la legge 1/2026",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Dal 22 gennaio 2026 la colpa grave ha una definizione scritta nella legge e la condanna ha un tetto: il minore fra il 30% del danno e il doppio della retribuzione annua. Due numeri nuovi che nei quesiti si invertono facilmente.",
+   "data": "2026-10-06",
+   "aggiornato": "2026-10-06",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Legge 7 gennaio 2026, n. 1 — in Gazzetta Ufficiale la riforma della Corte dei conti (ANCE)",
+     "url": "https://ance.it/2026/01/in-gazzetta-ufficiale-la-legge-di-riforma-della-corte-dei-conti/"
+    },
+    {
+     "testo": "Legge 1/2026: colpa grave tipizzata e tetti al danno erariale — Diritto.it",
+     "url": "https://www.diritto.it/legge-1-2026-colpa-grave-tetti-danno-erariale/"
+    },
+    {
+     "testo": "Responsabilità per danno erariale: cosa cambia con la l. n. 1/2026 — CMS",
+     "url": "https://cms.law/it/ita/publication/responsabilita-per-danno-erariale-cosa-cambia-con-la-l.-1-2026"
+    },
+    {
+     "testo": "La riforma della Corte dei conti e del danno erariale (l. n. 1/2026) — Ambrosio e Commodo",
+     "url": "https://ambrosioecommodo.it/approfondimenti/la-riforma-della-corte-dei-conti-e-del-danno-erariale-l-n-1-2026/"
+    },
+    {
+     "testo": "Legge 14 gennaio 1994, n. 20 — testo vigente su Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1994-01-14;20"
+    }
+   ],
+   "titolo_seo": "Danno erariale e colpa grave dopo la legge 1/2026",
+   "descrizione_seo": "Dal 22 gennaio 2026 la colpa grave ha una definizione di legge e la condanna un tetto: il 30% del danno o il doppio della retribuzione annua."
+  },
+  {
+   "slug": "concorso-viceispettori-penitenziaria-450-posti",
+   "titolo": "Concorso 450 vice ispettori penitenziari: quanti posti ci sono davvero per chi viene da fuori?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Domande entro il 29 ottobre 2026, nessuna preselettiva e due soglie diverse, 7/10 e 6/10. Ma dei 450 posti del titolo 107 sono riservati: ecco come si leggono le quote e che cosa cambia per la preparazione.",
+   "data": "2026-10-13",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "penale",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Allievi vice ispettori Polizia penitenziaria, 450 posti — scheda di sintesi, Ministero della Giustizia",
+     "url": "https://www.giustizia.it/giustizia/en/mg_1_6_1.page?contentId=SCE1521801"
+    },
+    {
+     "testo": "Polizia penitenziaria, concorso per 450 viceispettori: domande entro il 29 ottobre — Corriere dell'Universita'",
+     "url": "https://corriereuniv.it/concorso-polizia-penitenziaria-2026-450-posti/"
+    },
+    {
+     "testo": "Concorso Allievi Vice Ispettori Polizia Penitenziaria 2026: 450 posti, classi di laurea e prove — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-allievi-vice-ispettori-polizia-penitenziaria-2026/"
+    },
+    {
+     "testo": "Concorso Polizia Penitenziaria per 450 Allievi viceispettori: riserve, requisiti e materie — Cammino Diritto",
+     "url": "https://formazione.camminodiritto.it/eventi.asp?idpage=590"
+    },
+    {
+     "testo": "Riserva di posti nei concorsi pubblici: normativa e applicazioni — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/riserva-di-posti-nei-concorsi-pubblici/"
+    },
+    {
+     "testo": "Portale del reclutamento inPA",
+     "url": "https://www.inpa.gov.it/"
+    }
+   ],
+   "titolo_seo": "Concorso 450 vice ispettori Polizia Penitenziaria",
+   "descrizione_seo": "Concorso per 450 vice ispettori della Polizia Penitenziaria: niente preselettiva, soglie di 7/10 e 6/10 e 107 posti riservati. Come leggere le quote."
+  },
+  {
+   "slug": "abuso-ufficio-abrogato-cosa-resta",
+   "titolo": "L'abuso d'ufficio non c'è più: di che cosa risponde il funzionario che favorisce qualcuno?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Abrogato nel 2024, salvato dalla Consulta nel 2025, rimesso in gioco dalla direttiva europea del 2026 con scadenza al 1° giugno 2028. Nel vuoto lasciato dall'art. 323 c.p. restano il peculato e il nuovo art. 314-bis: ecco dove passa il confine, e le quattro trappole nei quesiti.",
+   "data": "2026-10-20",
+   "aggiornato": "2026-10-20",
+   "manuali": [
+    "penale",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 314-bis codice penale — Indebita destinazione di denaro o cose mobili (testo e norma introduttiva) — Brocardi",
+     "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art314bis.html"
+    },
+    {
+     "testo": "Art. 314 codice penale — Peculato (testo e pene) — Brocardi",
+     "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-ii/capo-i/art314.html"
+    },
+    {
+     "testo": "La Cassazione sul nuovo art. 314-bis c.p.: continuità normativa con l'abuso d'ufficio distrattivo (Cass. sez. VI n. 4520/2025) — Sistema Penale",
+     "url": "https://www.sistemapenale.it/it/scheda/la-cassazione-sul-nuovo-art-314-bis-cp-continuita-normativa-con-labuso-dufficio-distrattivo-e-nessuna-interferenza-con-il-peculato"
+    },
+    {
+     "testo": "L'abrogazione dell'abuso d'ufficio non è incostituzionale: Corte costituzionale n. 95 del 2025 — Diritto.it",
+     "url": "https://www.diritto.it/abrogazione-abuso-ufficio-non-e-incostituzionale/"
+    },
+    {
+     "testo": "Direttiva (UE) 2026/1021 sulla lotta contro la corruzione: contenuti e termini di recepimento — Diritto Bancario",
+     "url": "https://www.dirittobancario.it/art/la-direttiva-ue-2026-1021-su-anticorruzione/"
+    },
+    {
+     "testo": "Approvata la direttiva UE anticorruzione: i reati previsti e l'art. 7 sull'esercizio illecito di funzioni pubbliche — Edizioni Simone",
+     "url": "https://edizioni.simone.it/2026/06/08/direttiva-ue-anticorruzione/"
+    },
+    {
+     "testo": "Direttiva UE 2026/1021: ritorna l'abuso d'ufficio? — Altalex",
+     "url": "https://www.altalex.com/documents/news/2026/05/26/ritorna-l-abuso-d-ufficio"
+    },
+    {
+     "testo": "Il nuovo abuso d'ufficio dopo il decreto semplificazioni (d.l. n. 76/2020) — Segretari Comunali Vighenzi",
+     "url": "https://www.segretaricomunalivighenzi.it/29-09-2020-il-nuovo-abuso-dufficio-art-323-cp/"
+    }
+   ],
+   "titolo_seo": "Abuso d'ufficio abrogato: che cosa resta oggi",
+   "descrizione_seo": "Dopo l'abrogazione dell'art. 323 c.p.: il peculato, il nuovo art. 314-bis, la sentenza della Consulta del 2025 e la direttiva UE con scadenza nel 2028."
+  },
+  {
+   "slug": "difesa-1100-assistenti-riapertura-stranieri",
+   "titolo": "Concorso Difesa, 1.100 assistenti: perché le domande sono state riaperte solo per gli stranieri",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Il Tribunale di Milano ha dichiarato discriminatorio il requisito della cittadinanza italiana e il bando è stato riaperto fino al 5 dicembre. Chi può presentare domanda, con quali requisiti e a che data si misurano.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "inPA — Modifica parziale e riapertura del concorso per 1.100 assistenti del Ministero della difesa",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=068a4ba9d6554bbe9ac71d5f3b822094"
+    },
+    {
+     "testo": "Riaperto il concorso per 1.100 assistenti: domande fino al 5 dicembre 2026",
+     "url": "https://www.ticonsiglio.com/riaperto-concorso-ministero-difesa-1100-assistenti-stranieri/"
+    },
+    {
+     "testo": "Il Tribunale di Milano ha ordinato di riaprire il concorso: cosa cambia per chi ha già fatto domanda",
+     "url": "https://www.ticonsiglio.com/tribunale-milano-ha-ordinato-riaprire-concorso-difesa-assistenti-cosa-succede/"
+    },
+    {
+     "testo": "Concorso Difesa, domande riaperte dopo la sentenza: chi può candidarsi entro il 5 dicembre",
+     "url": "https://corriereuniv.it/mantenere-concorso-difesa-2026-prove-scritte/"
+    }
+   ],
+   "titolo_seo": "Concorso Difesa 1.100 assistenti: bando riaperto",
+   "descrizione_seo": "Il bando Difesa per 1.100 assistenti è riaperto fino al 5 dicembre dopo la sentenza del Tribunale di Milano: chi può fare domanda e con quali requisiti."
+  },
+  {
+   "slug": "preavviso-di-rigetto-art-10-bis",
+   "titolo": "Il preavviso di rigetto: la lettera che l'amministrazione deve mandare prima di dire no",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'art. 10-bis della legge 241/1990 obbliga l'ufficio ad anticipare i motivi del diniego e a dare dieci giorni per replicare. Che effetto ha sui termini, che cosa deve contenere il provvedimento finale e dove la regola non si applica.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Preavviso di rigetto ex art. 10-bis l. 241/1990: garanzie, deflazione e prospettiva sostanzialistica",
+     "url": "https://www.aequitasmagazine.it/ark:/56778/10533"
+    },
+    {
+     "testo": "ANUSCA — Preavviso di rigetto e termini: sospensione e non interruzione del procedimento",
+     "url": "https://www.anusca.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11757"
+    },
+    {
+     "testo": "Le novità in tema di preavviso di rigetto dopo il decreto semplificazioni",
+     "url": "https://journals.uniurb.it/index.php/pea/article/download/3762/3279/14856"
+    }
+   ],
+   "titolo_seo": "Preavviso di rigetto: art. 10-bis l. 241/1990",
+   "descrizione_seo": "Art. 10-bis l. 241/1990: quando la PA deve comunicare i motivi del diniego, i dieci giorni per le osservazioni, gli effetti sui termini e le eccezioni."
+  },
+  {
+   "slug": "concorsi-categorie-protette-legge-68-1999",
+   "titolo": "Concorsi per le categorie protette: perché il certificato di invalidità da solo non basta",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Due bandi del 2026 usano la stessa etichetta e ammettono persone diverse: i 622 posti dell'Agenzia delle Entrate e i 15 dell'ospedale Vanvitelli. Le tre condizioni che decidono l'ammissione, e la differenza fra l'art. 1 e l'art. 18 della legge 68/1999.",
+   "data": "2026-11-10",
+   "aggiornato": "2026-11-28",
+   "manuali": [
+    "lavoro",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Legge 12 marzo 1999, n. 68 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
+    },
+    {
+     "testo": "Ministero del Lavoro — Le assunzioni obbligatorie e le quote d'obbligo",
+     "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/DTL_LC/Assunzioniobbligatorie.pdf"
+    },
+    {
+     "testo": "Concorso Agenzia delle Entrate, 622 assistenti gestionali per le categorie protette — FiscoeTasse",
+     "url": "https://www.fiscoetasse.com/approfondimenti/17210-concorso-agenzia-entrate-2026-categorie-protette-622-assistenti.html"
+    },
+    {
+     "testo": "Riaperto il concorso da 622 posti dell'Agenzia delle Entrate — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/riaperto-concorso-categorie-protette-agenzia-entrate/"
+    },
+    {
+     "testo": "Concorso AOU Luigi Vanvitelli, 15 collaboratori amministrativi riservati alle categorie protette — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-aou-vanvitelli-collaboratori-amministrativi-laureati-2026/"
+    },
+    {
+     "testo": "Portale inPA — presentazione delle domande",
+     "url": "https://www.inpa.gov.it/"
+    }
+   ],
+   "titolo_seo": "Concorsi per categorie protette: la legge 68/1999",
+   "descrizione_seo": "Art. 1 e art. 18 della legge 68/1999: le tre condizioni per accedere ai posti riservati nei concorsi e perché il certificato di invalidità non basta."
+  },
+  {
+   "slug": "eccesso-di-potere-figure-sintomatiche",
+   "titolo": "Eccesso di potere: come si riconosce il vizio che la legge non descrive",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'art. 21-octies della legge 241/1990 elenca tre vizi di legittimità e ne descrive zero. L'eccesso di potere si accerta per indizi: le sei figure sintomatiche che la giurisprudenza ha costruito, il confine con il merito amministrativo che il giudice non può attraversare, e i casi in cui il vizio c'è ma il provvedimento resta in piedi.",
+   "data": "2026-11-12",
+   "aggiornato": "2026-11-12",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
+    },
+    {
+     "testo": "Art. 21-octies l. 241/1990, Annullabilità del provvedimento — Brocardi",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21octies.html"
+    },
+    {
+     "testo": "L'eccesso di potere nel diritto amministrativo — Edizioni Simone",
+     "url": "https://edizioni.simone.it/2022/03/17/leccesso-di-potere-nel-diritto-amministrativo/"
+    },
+    {
+     "testo": "I vizi del provvedimento amministrativo — G. Gardini, Università di Ferrara",
+     "url": "https://docente.unife.it/gianluca.gardini/materiale-didattico-integrativo/diritto-amministrativo-2019-2020-ii-semestre/slide-lezioni/Lezione%2019%20-%20Unife.pdf/at_download/file"
+    },
+    {
+     "testo": "Art. 31, comma 4, codice del processo amministrativo — Brocardi",
+     "url": "https://brocardi.it/codice-del-processo-amministrativo/libro-primo/titolo-iii/capo-ii/art31.html"
+    }
+   ],
+   "titolo_seo": "Eccesso di potere: le figure sintomatiche",
+   "descrizione_seo": "Come si riconosce l'eccesso di potere: le sei figure sintomatiche costruite dalla giurisprudenza, il limite del merito e l'art. 21-octies l. 241/1990."
+  },
+  {
+   "slug": "concorso-ivass-2026-10-esperti-giuridici",
+   "titolo": "Concorso IVASS, 10 esperti giuridici: perché la preselezione si decide sul libretto universitario",
+   "occhiello": "Concorsi in corso",
+   "sommario": "L'IVASS cerca dieci laureati in discipline giuridiche, a tempo indeterminato a Roma, e accetta domande fino alle 12:00 del 30 novembre 2026. Il bando ha due filtri che altrove non si incontrano: il voto di laurea minimo di 105/110 e una preselezione che valuta i titoli invece di porre domande. Materie, soglie della prova scritta e la parte di programma che quasi nessuno prepara in tempo.",
+   "data": "2026-11-14",
+   "aggiornato": "2026-11-14",
+   "manuali": [
+    "amministrativo",
+    "unione-europea"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso IVASS, 10 laureati con orientamento giuridico — portale inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=4959a7db084849fa928d2ffc7c71f83a"
+    },
+    {
+     "testo": "IVASS assume 10 laureati con orientamento giuridico — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/ivass-assume-laureati-orientamento-giuridico/"
+    },
+    {
+     "testo": "Concorso IVASS esperti giuridici 2026: requisiti e prove — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-ivass-esperti-giuridici-laureati-2026/"
+    },
+    {
+     "testo": "Concorso IVASS 2026, 10 esperti giuridici — Brain at Work",
+     "url": "https://www.brainatwork.it/concorsi-bandi/concorso-ivass-2026-10-esperti-giuridici/"
+    },
+    {
+     "testo": "Istituito l'IVASS — Banca d'Italia",
+     "url": "https://www.bancaditalia.it/media/notizia/istituito-l-ivass/"
+    },
+    {
+     "testo": "Codice delle assicurazioni private, d.lgs. 7 settembre 2005, n. 209 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209"
+    }
+   ],
+   "titolo_seo": "Concorso IVASS 2026: 10 esperti giuridici a Roma",
+   "descrizione_seo": "Concorso IVASS per 10 esperti giuridici: voto di laurea minimo 105/110, preselezione per titoli, materie e soglie della prova scritta."
+  },
+  {
+   "slug": "conferenza-di-servizi-come-funziona-2026",
+   "titolo": "Chi decide quando per un'opera servono dieci permessi? La conferenza di servizi dopo la riforma del 2026",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Quando la conclusione di un procedimento dipende dagli assensi di più amministrazioni, la legge impone di riunirle in un procedimento solo. Dal 20 febbraio 2026 i termini si sono accorciati — 30 giorni al posto di 45, 60 al posto di 90 — e il dissenso non porta più alla conferenza simultanea ma a una riunione telematica che chiude subito. Come funziona la forma semplificata, perché il silenzio di un ufficio vale sì e quali sono le sei trappole che tornano nei quesiti.",
+   "data": "2026-11-17",
+   "aggiornato": "2026-11-17",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 14-bis l. n. 241/1990, testo vigente — Brocardi",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14bis.html"
+    },
+    {
+     "testo": "Art. 14-ter l. n. 241/1990, testo vigente — Brocardi",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14ter.html"
+    },
+    {
+     "testo": "Art. 14-quinquies l. n. 241/1990, testo vigente — Brocardi",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv/art14quinquies.html"
+    },
+    {
+     "testo": "DL 19/2026: cosa cambia nella legge 241/1990 su conferenza di servizi, SCIA e silenzio assenso — LavoriPubblici",
+     "url": "https://www.lavoripubblici.it/news/stampa/37530"
+    },
+    {
+     "testo": "Conferenza di servizi: dal 20 febbraio 2026 in vigore le novità, la Guida — BuildNews",
+     "url": "https://www.buildnews.it/articolo/conferenza-di-servizi-dal-20-febbraio-2026-in-vigore-novita-guida"
+    },
+    {
+     "testo": "Legge 7 agosto 1990, n. 241 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241"
+    }
+   ],
+   "titolo_seo": "Conferenza di servizi: come funziona dal 2026",
+   "descrizione_seo": "La conferenza di servizi dopo la riforma del 20 febbraio 2026: i nuovi termini di 30 e 60 giorni, il silenzio che vale assenso e le trappole dei quiz."
+  },
+  {
+   "slug": "polizia-1000-vice-ispettori-senza-scritto",
+   "titolo": "Concorso Polizia di Stato, 1.000 vice ispettori: se non c'è la prova scritta, che cosa decide la graduatoria?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Il Ministero dell'Interno assume 1.000 allievi vice ispettori con quattro concorsi distinti, uno per ciascuna specializzazione: informatica, economia, lingue e comunicazione. Le domande si chiudono il 17 dicembre 2026. Questi bandi non prevedono la prova scritta. La graduatoria si forma con l'orale, che vale 60 punti e si supera con 36, con i titoli dichiarati nella domanda, fino a 20 punti, e con il tempo nella corsa, fino a 2. Chi studia deve quindi sapere su che cosa si gioca davvero il concorso.",
+   "data": "2026-11-21",
+   "aggiornato": "2026-11-21",
+   "manuali": [
+    "amministrativo",
+    "penale",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso Polizia di Stato per 1.000 vice ispettori 2026: 4 bandi per laureati — Ti Consiglio",
+     "url": "https://www.ticonsiglio.com/concorso-polizia-stato-1000-vice-ispettori-bandi-laureati/"
+    },
+    {
+     "testo": "Il concorso per 1.000 posti in Polizia: le lauree, lo stipendio e le prove fisiche — Open",
+     "url": "https://www.open.online/2026/11/21/concorso-polizia-1000-posti-viceispettore-requisiti-dicembre-26/"
+    },
+    {
+     "testo": "Concorso Vice Ispettori Polizia di Stato 2026-2027: 1.000 posti in 4 bandi — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-vice-ispettori-polizia-stato-2026-2027/"
+    },
+    {
+     "testo": "Scheda ufficiale del bando per 300 allievi vice ispettori, competenze informatiche — portale inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=321aeec94ecd40b58088c73ac8acf1d8"
+    },
+    {
+     "testo": "Pubblicati i concorsi per 1.000 vice ispettori laureati — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/concorsi-1000-vice-ispettori-polizia/"
+    },
+    {
+     "testo": "Portale Concorsi online della Polizia di Stato",
+     "url": "https://concorsionline.poliziadistato.it"
+    }
+   ],
+   "titolo_seo": "Concorso 1.000 vice ispettori di Polizia",
+   "descrizione_seo": "Quattro concorsi per 1.000 allievi vice ispettori della Polizia di Stato senza prova scritta: orale da 60 punti, titoli fino a 20, domande entro il 17/12."
+  },
+  {
+   "slug": "a-quale-giudice-si-ricorre-pa",
+   "titolo": "Contro un atto della pubblica amministrazione, a quale giudice si ricorre?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "La scelta fra il giudice amministrativo e il giudice ordinario non dipende dal fatto che la controparte sia un'amministrazione pubblica, ma dalla posizione che il ricorrente fa valere: un interesse legittimo porta al TAR, un diritto soggettivo al giudice civile. A questa regola si aggiungono le materie di giurisdizione esclusiva dell'art. 133 del codice del processo amministrativo e la disciplina del pubblico impiego, dove le controversie vanno al giudice del lavoro salvo le procedure concorsuali. Cambia anche il tempo per agire: sessanta giorni di decadenza davanti al TAR, i termini di prescrizione davanti al giudice ordinario.",
+   "data": "2026-11-25",
+   "aggiornato": "2026-11-25",
+   "manuali": [
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Il riparto di giurisdizione tra giudice ordinario e amministrativo — Studio Cataldi",
+     "url": "https://www.studiocataldi.it/articoli/30485-il-riparto-di-giurisdizione-tra-giudice-ordinario-e-amministrativo.asp"
+    },
+    {
+     "testo": "Interesse legittimo: nozione, differenziazione e qualificazione — ilDiritto",
+     "url": "https://ildiritto.it/amministrativo/interesse-legittimo/"
+    },
+    {
+     "testo": "Art. 7 del codice del processo amministrativo, giurisdizione amministrativa — Brocardi",
+     "url": "https://www.brocardi.it/codice-del-processo-amministrativo/libro-primo/titolo-i/capo-iii/art7.html"
+    },
+    {
+     "testo": "Art. 133 del codice del processo amministrativo, materie di giurisdizione esclusiva — Brocardi",
+     "url": "https://www.brocardi.it/codice-del-processo-amministrativo/libro-quinto/art133.html"
+    },
+    {
+     "testo": "Art. 63 del d.lgs. 165/2001, controversie relative ai rapporti di lavoro — Brocardi",
+     "url": "https://www.brocardi.it/testo-unico-sul-pubblico-impiego/titolo-vi/art63.html"
+    },
+    {
+     "testo": "Testo integrale del codice del processo amministrativo (d.lgs. 104/2010) — Università di Palermo",
+     "url": "https://www.unipa.it/dipartimenti/di.gi./specializzazioni/professionilegali/.content/documenti/Codice-Processo-Amministrativo-d-lgs-104-del-2010.pdf"
+    }
+   ],
+   "titolo_seo": "Giudice amministrativo o ordinario: a chi ricorrere",
+   "descrizione_seo": "Interesse legittimo al TAR, diritto soggettivo al giudice civile: il riparto di giurisdizione, la giurisdizione esclusiva e i termini per fare ricorso."
+  },
+  {
+   "slug": "inl-300-ispettori-tecnici-una-regione",
+   "titolo": "Concorso INL, 300 ispettori tecnici: per quanti posti si concorre davvero?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "L'Ispettorato nazionale del lavoro ha bandito 300 posti di ispettore di vigilanza tecnica per la salute e la sicurezza, ma i concorsi sono otto, uno per regione, con graduatorie separate: si va dai 108 posti della Lombardia ai 5 della Valle d'Aosta, e la domanda vale per una sola procedura, a pena di esclusione. La selezione si decide su una sola prova scritta al computer, sei quesiti a risposta aperta in tre ore, soglia di idoneità a 21 su 30, senza preselezione e senza orale. Le candidature si chiudono il 19 dicembre 2026 sul portale inPA.",
+   "data": "2026-11-26",
+   "aggiornato": "2026-11-26",
+   "manuali": [
+    "lavoro",
+    "penale"
+   ],
+   "fonti": [
+    {
+     "testo": "Scheda ufficiale del concorso INL per 300 ispettori di vigilanza tecnica — Portale inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=48b728efb6f7489b8d7dc0445c51d027"
+    },
+    {
+     "testo": "Concorso Ispettorato del lavoro 2026, 300 ispettori tecnici: requisiti, prova e domanda entro il 19 dicembre — Money.it",
+     "url": "https://www.money.it/concorso-inl-2026-300-ispettori-tecnici-requisiti-prova-domanda"
+    },
+    {
+     "testo": "Concorso INL 300 ispettori vigilanza tecnica 2026 — ConcorsoPA",
+     "url": "https://www.concorsopa.it/blog/concorso-inl-300-ispettori-vigilanza-tecnica-2026"
+    },
+    {
+     "testo": "Concorso INL 2026: 300 ispettori tecnici, posti per ingegneri e architetti — Ingenio",
+     "url": "https://www.ingenio-web.it/articoli/concorso-inl-2026-300-ispettori-tecnici-ingegneri-architetti/"
+    },
+    {
+     "testo": "INL: concorso per 300 ispettori vigilanza tecnica salute e sicurezza — Dottrina Lavoro",
+     "url": "https://www.dottrinalavoro.it/notizie-c/inl-concorso-per-300-ispettori-vigilanza-tecnica-salute-e-sicurezza"
+    }
+   ],
+   "titolo_seo": "Concorso INL, 300 ispettori tecnici per regione",
+   "descrizione_seo": "Concorso INL per 300 ispettori di vigilanza tecnica: otto procedure regionali, una sola domanda e una prova scritta da sei quesiti. Domande entro il 19/12."
+  },
+  {
+   "slug": "concorso-senato-segretari-parlamentari-preliminare",
+   "titolo": "Concorso Senato, 30 segretari parlamentari: la preliminare in cui lasciare in bianco costa punti",
+   "sommario": "Cinquanta quesiti su Costituzione e Regolamento del Senato in cinquanta minuti, con una regola rara: la risposta non data vale meno 0,20. Il conto che dice perché conviene rispondere sempre, i cinque profili e che cosa studiare.",
+   "titolo_seo": "Concorso Senato 30 segretari: la prova preliminare",
+   "descrizione_seo": "Concorso Senato per 30 segretari parlamentari: preliminare da 50 quesiti su Costituzione e Regolamento, penalità sul bianco, profili e materie.",
+   "manuali": [
+    "senato",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso 30 Segretari parlamentari 2026: tutte le info sul nuovo bando — Diritto.it",
+     "url": "https://www.diritto.it/concorso-30-segretari-parlamentari-2026-tutte-info/"
+    }
+   ],
+   "occhiello": "Concorsi in corso",
+   "data": "2026-11-28",
+   "aggiornato": "2026-11-28"
+  },
+  {
+   "slug": "concorso-camera-commercio-roma-12-funzionari",
+   "titolo": "Concorso Camera di Commercio di Roma, 12 funzionari: preselezione, test di personalità e penalità sul bianco",
+   "sommario": "Dodici posti a tempo indeterminato, una preselezione che scatta oltre le 75 domande, un test attitudinale che può escludere prima dello scritto e una penalità anche per le risposte lasciate in bianco. Le prove una per una e che cosa studiare.",
+   "titolo_seo": "Concorso Camera di Commercio Roma: 12 funzionari",
+   "descrizione_seo": "Concorso CCIAA Roma per 12 funzionari amministrativi: preselezione oltre 75 domande, test Big Five, scritto e orale a 21/30, materie e punteggi.",
+   "manuali": [
+    "camera-commercio-roma",
+    "amministrativo",
+    "lavoro"
+   ],
+   "fonti": [
+    {
+     "testo": "Pubblicato concorso da 12 posti per funzionari alla Camera di Commercio di Roma — Simone Concorsi",
+     "url": "https://simoneconcorsi.it/concorso-funzionari-camera-commercio-roma/"
+    }
+   ],
+   "occhiello": "Concorsi in corso",
+   "data": "2026-11-28",
+   "aggiornato": "2026-11-28"
+  },
+  {
+   "slug": "concorso-inps-499-assistenti-informatici",
+   "titolo": "Concorso INPS, 499 assistenti informatici: 60 quesiti, 16 materie e la parte che non è informatica",
+   "sommario": "Un'unica prova scritta da 60 quesiti in 120 minuti, superata con 21 su 30. Delle sedici materie del bando cinque sono giuridiche: GDPR, Codice dell'amministrazione digitale, diritto amministrativo, lavoro pubblico, trasparenza. È lì che chi viene dall'informatica perde punti.",
+   "titolo_seo": "Concorso INPS 499 assistenti informatici: la prova",
+   "descrizione_seo": "Concorso INPS per 499 assistenti informatici con diploma: prova scritta da 60 quesiti in 120 minuti, soglia 21/30, le 16 materie e come studiarle.",
+   "manuali": [
+    "inps-499",
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Prova scritta Concorso Assistenti Informatici INPS — EdiSES blog",
+     "url": "https://blog.edises.it/prova-scritta-concorso-assistenti-informatici-inps-110180"
+    },
+    {
+     "testo": "Concorso INPS 499 Assistenti informatici diplomati 2026 — Ticonsiglio",
+     "url": "https://www.ticonsiglio.com/concorso-inps-499-assistenti-informatici-diplomati-2026/"
+    }
+   ],
+   "occhiello": "Concorsi in corso",
+   "data": "2026-11-28",
+   "aggiornato": "2026-11-28"
+  },
+  {
+   "slug": "concorso-inps-1695-pecs-dopo-prova-scritta",
+   "titolo": "Concorso INPS, 1.695 funzionari PECS: dopo lo scritto, come si forma la graduatoria",
+   "sommario": "La prova scritta si è svolta il 9 novembre. Per superarla servono 21 su 30 in ciascuna delle due sezioni, senza media. Poi i titoli, fino a 10 punti, e una graduatoria separata per ogni struttura: come funziona il passaggio dallo scritto all'assunzione.",
+   "titolo_seo": "Concorso INPS 1.695 PECS: titoli e graduatoria",
+   "descrizione_seo": "Concorso INPS per 1.695 funzionari PECS dopo la prova del 9 novembre: soglia 21/30 per sezione, titoli fino a 10 punti, graduatoria per struttura.",
+   "manuali": [
+    "inps-1695",
+    "lavoro",
+    "previdenza"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso INPS 2026, pubblicati gli esiti della preselettiva — Diritto.it",
+     "url": "https://www.diritto.it/concorso-inps-2026-esiti-preselettiva/"
+    }
+   ],
+   "occhiello": "Concorsi in corso",
+   "data": "2026-11-28",
+   "aggiornato": "2026-11-28"
+  },
+  {
+   "slug": "concorso-vigili-del-fuoco-400-prove-motorie",
+   "titolo": "Concorso Vigili del Fuoco, 400 posti: le prove motorie, la patente che vale punti e le riserve",
+   "sommario": "Dopo la preselettiva di ottobre restano 4.000 candidati. Tre prove fisiche da superare con 21 su 30, fino a 5 punti per la patente di guida e il 95% dei posti riservato a tre categorie: che cosa succede adesso e come si legge la graduatoria.",
+   "titolo_seo": "Vigili del Fuoco 400: prove motorie e titoli",
+   "descrizione_seo": "Concorso Vigili del Fuoco per 400 posti: le tre prove motorio-attitudinali, i minimi da superare, fino a 5 punti per la patente e le riserve.",
+   "manuali": [
+    "vigili-del-fuoco"
+   ],
+   "fonti": [
+    {
+     "testo": "Concorso Vigili del Fuoco 2026: 400 posti — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-vigili-del-fuoco-400-posti-2026/"
+    },
+    {
+     "testo": "Bando di concorso 400 vigili del fuoco — vigilfuoco.it",
+     "url": "https://www.vigilfuoco.it/servizi-ai-cittadini/concorsi-pubblici/bando-di-concorso-pubblico-titoli-ed-esami-400-posti-nella-qualifica-di-vigile-del-fuoco-del-corpo"
+    }
+   ],
+   "occhiello": "Concorsi in corso",
+   "data": "2026-11-28",
+   "aggiornato": "2026-11-28"
+  },
+  {
+   "slug": "motivazione-del-provvedimento-art-3",
+   "titolo": "Quanto deve essere motivato un provvedimento amministrativo?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'art. 3 della legge 241/1990 chiede presupposti di fatto, ragioni giuridiche e il legame con l'istruttoria. Quanta motivazione serva cambia con il margine di scelta dell'amministrazione, e il comma 2 esclude dall'obbligo una categoria di atti che nei quesiti viene regolarmente inclusa.",
+   "data": "2026-12-01",
+   "aggiornato": "2026-12-01",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 3 l. 241/1990, Motivazione del provvedimento — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art3"
+    },
+    {
+     "testo": "Art. 21-septies l. 241/1990, Nullità del provvedimento — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies"
+    },
+    {
+     "testo": "Art. 21-octies l. 241/1990, Annullabilità del provvedimento — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies"
+    },
+    {
+     "testo": "La motivazione del provvedimento amministrativo, scheda di diritto — Diritto.it",
+     "url": "https://www.diritto.it/la-motivazione-del-provvedimento-amministrativo-scheda-di-diritto/"
+    },
+    {
+     "testo": "La motivazione dell'atto amministrativo — Filodiritto",
+     "url": "https://www.filodiritto.com/la-motivazione-dellatto-amministrativo"
+    },
+    {
+     "testo": "La motivazione della p.a. nei concorsi pubblici — Diritto.it",
+     "url": "https://www.diritto.it/la-motivazione-della-p-a-nei-concorsi-pubblici/"
+    }
+   ],
+   "titolo_seo": "Motivazione del provvedimento: l'art. 3",
+   "descrizione_seo": "Che cosa deve contenere la motivazione di un provvedimento, quali atti ne sono esclusi, il rinvio ad altri atti e perché il vizio porta all'annullabilità."
+  },
+  {
+   "slug": "concorso-corte-dei-conti-32-elevate-professionalita",
+   "titolo": "Concorso Corte dei conti e Avvocatura, 32 posti: cos'è l'area delle elevate professionalità?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Il bando recluta nell'area più alta del personale non dirigente, e per entrarci dall'esterno la laurea magistrale non basta: servono tre anni di lavoro già svolto in una pubblica amministrazione. Otto codici, una sola domanda, preselezione sui titoli e domande aperte entro il 28 dicembre 2026.",
+   "data": "2026-12-03",
+   "aggiornato": "2026-12-03",
+   "manuali": [
+    "amministrativo",
+    "lavoro",
+    "previdenza"
+   ],
+   "fonti": [
+    {
+     "testo": "Scheda ufficiale del concorso e bando scaricabile — portale inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=42e7b1922ea14be1ac7c4fb449570d27"
+    },
+    {
+     "testo": "CCNL comparto Funzioni centrali 2019-2021, art. 13 (classificazione) e art. 16 (incarichi nell'area EP) — testo ARAN",
+     "url": "https://www.inps.it/content/dam/inps-site/pdf/file-at/amministrazione-trasparente/documenti/personale/6971KEY-ccnl_funzioni_centrali_2019-2021.pdf"
+    },
+    {
+     "testo": "CCNL Funzioni centrali 2019-2021, Allegato A: declaratorie delle quattro aree e titoli di accesso",
+     "url": "https://www.consiglionazionaleforense.it/documents/20182/0/All.+2+-+Allegato+A+del+CCNL+Comparto+Funzioni+Centrali+2019-2021.pdf/2deb50ca-9a30-2bcc-bbf5-218749c5e22d?t=1669649429399"
+    },
+    {
+     "testo": "Concorso Corte dei conti e Avvocatura dello Stato 2026, 32 posti: codici, requisiti e prove — Ti Consiglio",
+     "url": "https://www.ticonsiglio.com/concorso-corte-conti-avvocatura-stato-bando-2026/"
+    },
+    {
+     "testo": "Concorso Corte dei conti e Avvocatura dello Stato, 32 posti per Elevate Professionalità — Studio Concorsi",
+     "url": "https://studioconcorsi.it/concorso-corte-conti-avvocatura-stato-32-posti-elevate-professionalita/"
+    },
+    {
+     "testo": "Concorso Esperti Corte dei conti 2026: riserve, prove e punteggi — Concorsando",
+     "url": "https://www.concorsando.it/blog/concorso-esperti-corte-dei-conti-2026/"
+    }
+   ],
+   "titolo_seo": "Corte dei conti, 32 posti: chi può fare domanda",
+   "descrizione_seo": "Area elevate professionalità: servono laurea magistrale e tre anni in una PA. Otto codici, preselezione sui titoli, scritto lungo. Scadenza 28 dicembre."
+  },
+  {
+   "slug": "termini-del-procedimento-art-2",
+   "titolo": "Entro quanto tempo la pubblica amministrazione deve rispondere?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "Trenta giorni sono la regola, ma solo per le amministrazioni statali e gli enti pubblici nazionali. Alla scadenza il potere di provvedere resta e il provvedimento tardivo è valido: quello che cambia sono le strade aperte a chi aspetta, fra potere sostitutivo, ricorso al giudice, indennizzo e risarcimento.",
+   "data": "2026-12-05",
+   "aggiornato": "2026-12-05",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 2 l. 241/1990, Conclusione del procedimento — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2"
+    },
+    {
+     "testo": "Art. 2-bis l. 241/1990, Conseguenze per il ritardo — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art2bis"
+    },
+    {
+     "testo": "Art. 28 d.l. 69/2013, Indennizzo da ritardo — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-06-21;69~art28"
+    },
+    {
+     "testo": "Artt. 30 e 31 del codice del processo amministrativo — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104"
+    },
+    {
+     "testo": "Rassegna sul risarcimento del danno, 27 settembre 2025 — Giustizia amministrativa",
+     "url": "https://www.giustizia-amministrativa.it/documents/20142/77374442/Rassegna+risarcimento+del+danno+27+settembre+2025.pdf/a7b0d21e-2346-5b3b-89d0-616a5d45b482"
+    }
+   ],
+   "titolo_seo": "I termini del procedimento: l'art. 2",
+   "descrizione_seo": "Trenta, novanta e centottanta giorni, la sospensione, il potere sostitutivo, il ricorso entro un anno e l'indennizzo di 30 euro al giorno per il ritardo."
+  },
+  {
+   "slug": "regione-emilia-romagna-14-funzionari-fondi-europei",
+   "titolo": "Concorso Regione Emilia-Romagna, 14 funzionari sui fondi europei: conviene scegliere il profilo con più posti?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Quattordici posti divisi in tre profili, e si può concorrere a uno solo. Il profilo più grande ne ha otto, ma quattro sono riservati e la soglia della preselezione è il doppio di quella degli altri due: i numeri che contano prima di compilare la domanda, che si chiude alle 13:00 del 23 dicembre.",
+   "data": "2026-12-08",
+   "aggiornato": "2026-12-08",
+   "manuali": [
+    "amministrativo",
+    "unione-europea"
+   ],
+   "fonti": [
+    {
+     "testo": "Avviso di selezione CP-FUN-2026-1, testo integrale — Portale e-Recruiting della Regione Emilia-Romagna",
+     "url": "https://wwwservizi.regione.emilia-romagna.it/e-recruiting/ShowAllegato.aspx?IDAllegato=25901"
+    },
+    {
+     "testo": "Scheda della procedura CP-FUN-2026-1 — Portale unico del reclutamento inPA",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5035ab1125254db2b2aa0bce5b890632"
+    },
+    {
+     "testo": "Quattordici posti per funzionari esperti in fondi europei e nazionali, comunicato del 23 novembre 2026 — Regione Emilia-Romagna",
+     "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/lavoro-quattordici-posti-per-aspiranti-funzionari-esperti-in-fondi-europei-e-nazionali-al-via-un-nuovo-concorso-della-regione-per-tre-profili-professionali-riservati-a-persone-laureate"
+    },
+    {
+     "testo": "Lavorare in Regione, pagina delle selezioni — Regione Emilia-Romagna",
+     "url": "https://www.regione.emilia-romagna.it/lavorare-in-regione"
+    }
+   ],
+   "titolo_seo": "Concorso Regione Emilia-Romagna: 14 funzionari sui fondi europei",
+   "descrizione_seo": "Tre profili fra cui sceglierne uno solo, 8-4-2 posti, sette riserve, preselezione da 30 quesiti in 30 minuti e domande entro le 13:00 del 23 dicembre 2026."
+  },
+  {
+   "slug": "nullita-e-annullabilita-provvedimento",
+   "titolo": "Un provvedimento illegittimo è nullo o soltanto annullabile?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "La legge 241/1990 distingue tre esiti per un provvedimento viziato: la nullità dell'art. 21-septies, l'annullabilità dell'art. 21-octies, comma 1, e i vizi che il comma 2 rende irrilevanti. Cambiano gli effetti dell'atto e cambiano i termini: sessanta giorni per chiedere l'annullamento, centottanta per far dichiarare la nullità.",
+   "data": "2026-12-10",
+   "aggiornato": "2026-12-10",
+   "manuali": [
+    "amministrativo"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 21-septies della legge 241/1990, nullità del provvedimento, testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21septies!vig="
+    },
+    {
+     "testo": "Art. 21-octies della legge 241/1990, annullabilità del provvedimento, testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21octies!vig="
+    },
+    {
+     "testo": "Art. 21-nonies della legge 241/1990, annullamento d'ufficio, testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
+    },
+    {
+     "testo": "Codice del processo amministrativo (d.lgs. 104/2010), artt. 29, 31 e 114, testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-07-02;104!vig="
+    },
+    {
+     "testo": "Nullità del provvedimento amministrativo: inquadramento e giurisprudenza sull'art. 21-septies — Brocardi",
+     "url": "https://www.brocardi.it/legge-sul-procedimento-amministrativo/capo-iv-bis/art21septies.html"
+    }
+   ],
+   "titolo_seo": "Nullità e annullabilità del provvedimento amministrativo",
+   "descrizione_seo": "Artt. 21-septies e 21-octies della legge 241/1990: quando il provvedimento è nullo, quando è annullabile, i vizi che non contano e i termini di 60 e 180 giorni."
+  },
+  {
+   "slug": "concorso-avvocatura-stato-2026-15-avvocati",
+   "titolo": "Concorso Avvocatura dello Stato, 15 posti: chi può presentare domanda?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Il bando per quindici posti di avvocato dello Stato è stato pubblicato in Gazzetta Ufficiale il 20 novembre 2026 e si chiude il 19 gennaio 2027. Non è un concorso per neolaureati: ammette nove categorie di giuristi già in carriera, dai procuratori dello Stato con due anni di servizio agli avvocati iscritti all'albo da sei. Chi parte dalla laurea passa invece dal concorso per procuratore.",
+   "data": "2026-12-12",
+   "aggiornato": "2026-12-12",
+   "manuali": [
+    "amministrativo",
+    "penale",
+    "tributario"
+   ],
+   "fonti": [
+    {
+     "testo": "Bando di concorso per quindici posti di avvocato dello Stato, decreto dell'Avvocato Generale n. 157 del 2026 — Avvocatura dello Stato",
+     "url": "https://www.avvocaturastato.it/sites/avvocaturastato.it/files/2026-11/DAG_2026_157_%20bando%20avvocato%28firmato%29.pdf"
+    },
+    {
+     "testo": "Avviso del concorso, Gazzetta Ufficiale 4ª serie speciale n. 90 del 20 novembre 2026",
+     "url": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06298"
+    },
+    {
+     "testo": "Concorsi avvocato e procuratore, pagina ufficiale dei bandi — Avvocatura dello Stato",
+     "url": "https://www.avvocaturastato.it/bandi-concorso/avvocato-e-procuratore"
+    },
+    {
+     "testo": "Come si diventa Avvocato dello Stato: requisiti e prove — Avvocatura dello Stato",
+     "url": "https://www.avvocaturastato.it/come-si-diventa-avvocato-dello-stato"
+    },
+    {
+     "testo": "Come si diventa Procuratore dello Stato: requisiti e prove — Avvocatura dello Stato",
+     "url": "https://www.avvocaturastato.it/come-si-diventa-procuratore-dello-stato"
+    }
+   ],
+   "titolo_seo": "Concorso avvocato dello Stato 2026: chi può fare domanda",
+   "descrizione_seo": "Quindici posti di avvocato dello Stato, domande entro il 19 gennaio 2027: le nove categorie ammesse, le quattro prove scritte da otto ore, le soglie di 8 e 7 e la via del concorso per procuratore."
+  },
+  {
+   "slug": "scia-termini-potere-inibitorio",
+   "titolo": "SCIA: per quanto tempo l'amministrazione può ancora fermare l'attività?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'attività parte il giorno della segnalazione e il controllo arriva dopo: sessanta giorni per il divieto, trenta in edilizia, poi l'autotutela. Dal 18 dicembre 2025 il tetto è di sei mesi, e si contano dalla presentazione.",
+   "data": "2026-12-15",
+   "aggiornato": "2026-12-15",
+   "titolo_seo": "SCIA: entro quando l'ufficio può intervenire",
+   "descrizione_seo": "Sessanta giorni per il divieto, trenta in edilizia, poi sei mesi di autotutela dalla presentazione: i termini dell'art. 19 della legge 241/1990.",
+   "manuali": [
+    "amministrativo",
+    "bibbia-camera-commercio"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 19 della legge 7 agosto 1990, n. 241 (SCIA), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art19!vig="
+    },
+    {
+     "testo": "Art. 21-nonies della legge 241/1990 (annullamento d'ufficio), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art21nonies!vig="
+    },
+    {
+     "testo": "Legge 2 dicembre 2025, n. 182 (semplificazione 2025) — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-02;182"
+    },
+    {
+     "testo": "Decreto legge 19 febbraio 2026, n. 19, conv. l. 20 aprile 2026, n. 50 — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-02-19;19"
+    },
+    {
+     "testo": "Consiglio di Stato 7 novembre 2025, n. 8680: termine perentorio e potere inibitorio sulla SCIA — LavoriPubblici",
+     "url": "https://www.lavoripubblici.it/news/scia-commerciale-potere-inibitorio-termini-affidamento-consiglio-stato-8680-2025-37183"
+    },
+    {
+     "testo": "TAR Veneto, sez. II, 3 marzo 2026, n. 508: decorrenza e natura decadenziale del termine — Rivista giuridica dei comuni",
+     "url": "https://www.rivistagiuridicadeicomuni.eu/2026/03/14/scia-potere-di-autotutela-e-decorrenza-del-termine/"
+    }
+   ]
+  },
+  {
+   "slug": "agenzia-entrate-400-funzionari-soglie-per-area",
+   "titolo": "Concorso Agenzia delle Entrate, 400 posti: basta arrivare a 70 su 100?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Una sola prova scritta, senza preselezione e senza orale. I cento punti sono però divisi in tre aree, ciascuna con un minimo da raggiungere: chi resta sotto in una sola area è escluso, anche con un totale alto. Domande fino al 18 gennaio 2027.",
+   "data": "2026-12-19",
+   "aggiornato": "2026-12-19",
+   "titolo_seo": "Concorso Agenzia Entrate 400 posti: le soglie per area",
+   "descrizione_seo": "400 funzionari giuridico-tributari in Lombardia, una sola prova scritta: 70 punti su 100 per l'idoneità e minimi di 35, 21 e 14 nelle tre aree. Domande entro il 18 gennaio 2027.",
+   "manuali": [
+    "tributario",
+    "amministrativo",
+    "penale"
+   ],
+   "fonti": [
+    {
+     "testo": "Agenzia delle Entrate, bando del 18 dicembre 2026: selezione pubblica per 400 unità, area dei funzionari, funzionario giuridico-tributario",
+     "url": "https://www.agenziaentrate.gov.it/portale/bando-del-18-dicembre-2026-selezione-pubblica-per-l-assunzione-a-tempo-indeterminato-di-400-unit%C3%A0"
+    },
+    {
+     "testo": "Scheda del concorso sul portale inPA: posti, sedi, termini di presentazione della domanda",
+     "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=62a78a7bc1724ff3b46fb5b0ab36c6e7"
+    },
+    {
+     "testo": "Legge 12 marzo 1999, n. 68 (diritto al lavoro delle persone con disabilità), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
+    }
+   ]
+  },
+  {
+   "slug": "obbligo-astensione-conflitto-interessi",
+   "titolo": "Quando un funzionario pubblico deve astenersi da una decisione?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "L'obbligo nasce dall'art. 6-bis della legge 241/1990 e riguarda anche chi scrive un parere. I casi stanno nel codice di comportamento, sull'astensione decide il responsabile dell'ufficio, e negli appalti la prova spetta a chi invoca il conflitto.",
+   "data": "2026-12-22",
+   "aggiornato": "2026-12-22",
+   "titolo_seo": "Conflitto di interessi: quando astenersi",
+   "descrizione_seo": "Art. 6-bis della legge 241/1990, art. 7 del codice di comportamento e art. 16 del codice appalti: chi si astiene, chi decide, cosa succede all'atto.",
+   "manuali": [
+    "amministrativo",
+    "bibbia-camera-commercio"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 6-bis della legge 7 agosto 1990, n. 241 (conflitto di interessi), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art6bis!vig="
+    },
+    {
+     "testo": "Art. 7 del d.P.R. 16 aprile 2013, n. 62 (obbligo di astensione), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art7!vig="
+    },
+    {
+     "testo": "Art. 6 del d.P.R. 62/2013 (comunicazione degli interessi finanziari), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2013-04-16;62~art6!vig="
+    },
+    {
+     "testo": "Art. 16 del d.lgs. 31 marzo 2023, n. 36 (conflitto di interessi negli appalti), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art16!vig="
+    },
+    {
+     "testo": "Art. 35-bis del d.lgs. 30 marzo 2001, n. 165 (commissioni di concorso), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art35bis!vig="
+    },
+    {
+     "testo": "Consiglio di Stato, sez. VII, 18 marzo 2025, n. 2236: astensione dei commissari e casi dell'art. 51 c.p.c. — LentePubblica",
+     "url": "https://lentepubblica.it/concorsi-pubblici/il-consiglio-di-stato-sullastensione-nelle-commissioni-dei-concorsi/"
+    },
+    {
+     "testo": "Consiglio di Stato, sez. V, 8 maggio 2026, n. 3606: il conflitto va provato in concreto — EIUS",
+     "url": "https://www.eius.it/giurisprudenza/2026/2865185"
+    }
+   ]
+  },
+  {
+   "slug": "concorsi-citta-metropolitana-roma-27-posti",
+   "titolo": "Concorso Città metropolitana di Roma, 27 posti: l'inglese dà punti o soltanto l'idoneità?",
+   "occhiello": "Concorsi in corso",
+   "sommario": "Quattro bandi per 27 posti, domande entro il 20 gennaio 2027. La graduatoria si forma su 60 punti, la preselettiva non ne dà nessuno, e l'inglese e l'informatica si accertano nell'orale con un giudizio di idoneità che non aggiunge punti ma può escludere.",
+   "data": "2026-12-24",
+   "aggiornato": "2026-12-24",
+   "titolo_seo": "Concorso Città metropolitana Roma 2027: 27 posti",
+   "descrizione_seo": "Quattro bandi della Città metropolitana di Roma Capitale per 27 posti fra istruttori e funzionari: requisiti, riserve, prove, punteggi e scadenza del 20 gennaio 2027.",
+   "manuali": [
+    "amministrativo",
+    "penale"
+   ],
+   "fonti": [
+    {
+     "testo": "Bando di concorso per 16 istruttori amministrativi (cod. CMRC IA16) — Città metropolitana di Roma Capitale",
+     "url": "https://trasparenza.cittametropolitanaroma.it/media/CmRC/global_attachments/Bando%20di%20Concorso%20Istruttore%20Amministrativo.pdf"
+    },
+    {
+     "testo": "Bando di concorso per 5 funzionari amministrativi (cod. CMRC FA5) — Città metropolitana di Roma Capitale",
+     "url": "https://trasparenza.cittametropolitanaroma.it/media/CmRC/global_attachments/Bando%20di%20Concorso%20Funzionario%20Amministrativo.pdf"
+    },
+    {
+     "testo": "Avviso dell'ente: quattro concorsi pubblici per 27 assunzioni a tempo indeterminato — Città metropolitana di Roma Capitale",
+     "url": "https://www.cittametropolitanaroma.it/novita/citta-metropolitana-di-roma-capitale-quattro-concorsi-pubblici-27-assunzioni-tempo"
+    },
+    {
+     "testo": "Elenco dei bandi di concorso dell'ente — Amministrazione trasparente",
+     "url": "https://trasparenza.cittametropolitanaroma.it/page/712/consulta-i-bandi-di-concorso.html"
+    },
+    {
+     "testo": "Art. 37 del d.lgs. 30 marzo 2001, n. 165 (accertamento delle conoscenze informatiche e di lingue straniere), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art37!vig="
+    },
+    {
+     "testo": "Legge 7 aprile 2014, n. 56 (città metropolitane, province, unioni e fusioni di comuni), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-04-07;56!vig="
+    },
+    {
+     "testo": "Art. 8 della legge 12 marzo 1999, n. 68 (elenchi del collocamento mirato), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68~art8!vig="
+    },
+    {
+     "testo": "Portale inPA, presentazione delle domande",
+     "url": "https://www.inpa.gov.it/"
+    }
+   ]
+  },
+  {
+   "slug": "responsabile-del-procedimento-chi-e",
+   "titolo": "Chi è il responsabile del procedimento, e cosa può decidere?",
+   "occhiello": "Il diritto spiegato",
+   "sommario": "La legge 241/1990 tiene distinti l'ufficio competente, la persona che segue la pratica e l'organo che firma. Chi assegna l'incarico, cosa succede se nessuno lo assegna, e perché chi decide non può ignorare l'istruttoria.",
+   "data": "2026-12-26",
+   "aggiornato": "2026-12-26",
+   "titolo_seo": "Responsabile del procedimento: chi è",
+   "descrizione_seo": "Artt. 4, 5 e 6 della legge 241/1990: chi assegna l'incarico, chi è responsabile se la nomina manca, quali compiti ha e quando può firmare il provvedimento.",
+   "manuali": [
+    "amministrativo",
+    "bibbia-camera-commercio"
+   ],
+   "fonti": [
+    {
+     "testo": "Art. 4 della legge 7 agosto 1990, n. 241 (unità organizzativa responsabile), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art4!vig="
+    },
+    {
+     "testo": "Art. 5 della legge 7 agosto 1990, n. 241 (responsabile del procedimento), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art5!vig="
+    },
+    {
+     "testo": "Art. 6 della legge 7 agosto 1990, n. 241 (compiti del responsabile del procedimento), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art6!vig="
+    },
+    {
+     "testo": "Art. 6-bis della legge 7 agosto 1990, n. 241 (conflitto di interessi), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art6bis!vig="
+    },
+    {
+     "testo": "Art. 10-bis della legge 7 agosto 1990, n. 241 (preavviso di rigetto), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1990-08-07;241~art10bis!vig="
+    },
+    {
+     "testo": "Art. 15 del d.lgs. 31 marzo 2023, n. 36 (responsabile unico del progetto), testo vigente — Normattiva",
+     "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art15!vig="
+    }
+   ]
+  }
+ ]
 }
