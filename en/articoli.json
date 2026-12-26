@@ -1,347 +1,382 @@
 {
-  "_come_si_usa": "Elenco degli articoli in inglese. Campi: slug (nome del file), titolo, occhiello (il filone), sommario, data (AAAA-MM-GG), aggiornato, libri (gli id presi da en/catalogo.json), fonti. Campi SEO facoltativi: titolo_seo (max 50 caratteri, diventa il titolo nella scheda del browser e su Google, seguito da «| Normaria») e descrizione_seo (max 155 caratteri, il testo sotto il titolo su Google). Se mancano si usano titolo e sommario.",
-  "articoli": [
+ "_come_si_usa": "Elenco degli articoli in inglese. Campi: slug (nome del file), titolo, occhiello (il filone), sommario, data (AAAA-MM-GG), aggiornato, libri (gli id presi da en/catalogo.json), fonti. Campi SEO facoltativi: titolo_seo (max 50 caratteri, diventa il titolo nella scheda del browser e su Google, seguito da «| Normaria») e descrizione_seo (max 155 caratteri, il testo sotto il titolo su Google). Se mancano si usano titolo e sommario.",
+ "articoli": [
+  {
+   "slug": "the-65-20-rule",
+   "titolo": "The 65/20 rule: who studies 20 civics questions instead of 128",
+   "occhiello": "The test explained",
+   "sommario": "Applicants aged 65 or over with 20 years as permanent residents take a shorter civics test in their own language. What the rule gives, what it leaves in place, and which twenty questions apply.",
+   "data": "2026-11-08",
+   "aggiornato": "2026-11-08",
+   "libri": [
+    "us-citizenship-seniors",
+    "us-citizenship-128"
+   ],
+   "fonti": [
     {
-      "slug": "the-65-20-rule",
-      "titolo": "The 65/20 rule: who studies 20 civics questions instead of 128",
-      "occhiello": "The test explained",
-      "sommario": "Applicants aged 65 or over with 20 years as permanent residents take a shorter civics test in their own language. What the rule gives, what it leaves in place, and which twenty questions apply.",
-      "data": "2026-11-08",
-      "aggiornato": "2026-11-08",
-      "libri": [
-        "us-citizenship-seniors",
-        "us-citizenship-128"
-      ],
-      "fonti": [
-        {
-          "testo": "USCIS — Civics Questions and Answers for the 65/20 Special Consideration",
-          "url": "https://www.uscis.gov/archive/civics-questions-and-answers-for-the-6520-special-consideration"
-        },
-        {
-          "testo": "USCIS — M-1781, Civics Questions and Answers for the 65/20 Special Consideration (PDF)",
-          "url": "https://www.uscis.gov/sites/default/files/document/crc/M_1781.pdf"
-        },
-        {
-          "testo": "The naturalization interview and test: 2008 and 2025 versions compared",
-          "url": "https://www.sglegalgroup.com/updates/uscis-update-the-naturalization-interview-and-test-2008-vs-2025-versions"
-        },
-        {
-          "testo": "Citizenship test exemptions: 50/20, 55/15, 65/20",
-          "url": "https://citizenryapp.com/blog/citizenship-test-exemptions.html"
-        }
-      ],
-      "titolo_seo": "The 65/20 Rule for the US Citizenship Civics Test",
-      "descrizione_seo": "Applicants aged 65 or over with 20 years as permanent residents take a shorter civics test in their own language. What the rule changes, and the 20 questions."
+     "testo": "USCIS — Civics Questions and Answers for the 65/20 Special Consideration",
+     "url": "https://www.uscis.gov/archive/civics-questions-and-answers-for-the-6520-special-consideration"
     },
     {
-      "slug": "the-2025-civics-test",
-      "titolo": "The 2025 civics test: what changed, and which version applies",
-      "occhiello": "The test explained",
-      "sommario": "Since 20 October 2025 two civics tests have been in use at the same time. The filing date on Form N-400 decides which one an applicant sits, and the two differ in bank size, questions asked and answers needed.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "libri": [
-        "us-citizenship-128",
-        "us-citizenship-seniors"
-      ],
-      "fonti": [
-        {
-          "testo": "USCIS — Study for the test",
-          "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
-        },
-        {
-          "testo": "The naturalization interview and test: 2008 and 2025 versions compared",
-          "url": "https://www.sglegalgroup.com/updates/uscis-update-the-naturalization-interview-and-test-2008-vs-2025-versions"
-        },
-        {
-          "testo": "American Civics Test — the 2008, 2020 and 2025 versions",
-          "url": "https://en.wikipedia.org/wiki/American_Civics_Test"
-        }
-      ],
-      "titolo_seo": "2025 Civics Test: What Changed, Which One You Take",
-      "descrizione_seo": "Two US civics tests have been in use since 20 October 2025. The N-400 filing date decides which one you take, and they differ in questions and answers."
+     "testo": "USCIS — M-1781, Civics Questions and Answers for the 65/20 Special Consideration (PDF)",
+     "url": "https://www.uscis.gov/sites/default/files/document/crc/M_1781.pdf"
     },
     {
-      "slug": "the-naturalization-interview",
-      "titolo": "The naturalization interview, in the order it happens",
-      "occhiello": "The test explained",
-      "sommario": "The appointment follows the same sequence almost every time: the N-400 review, then speaking, reading and writing, then civics. What each part asks for, and what happens when one of them goes wrong.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "libri": [
-        "us-citizenship-128",
-        "us-citizenship-seniors"
-      ],
-      "fonti": [
-        {
-          "testo": "USCIS — Preparing for the naturalization test: a pocket study guide (M-1122)",
-          "url": "https://www.uscis.gov/sites/default/files/document/guides/M-1122.pdf"
-        },
-        {
-          "testo": "Guide to the USCIS naturalization test and interview",
-          "url": "https://usahello.org/citizenship/prepare/interview/"
-        },
-        {
-          "testo": "What happens at the U.S. citizenship interview",
-          "url": "https://herrerafirm.com/what-happens-at-the-u-s-citizenship-interview/"
-        }
-      ],
-      "titolo_seo": "The Naturalization Interview, Step by Step",
-      "descrizione_seo": "What happens at the USCIS naturalization interview, in order: the N-400 review, speaking, reading and writing, then civics, and what if a part goes wrong."
+     "testo": "The naturalization interview and test: 2008 and 2025 versions compared",
+     "url": "https://www.sglegalgroup.com/updates/uscis-update-the-naturalization-interview-and-test-2008-vs-2025-versions"
     },
     {
-      "slug": "hesi-a2-score-explained",
-      "titolo": "Your HESI A2 score: why there is no passing mark",
-      "occhiello": "Exam preparation",
-      "sommario": "The HESI A2 reports a percentage for each section and leaves the threshold to the nursing program. Which sections count, how schools combine them, and what that means for how a candidate should study.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "libri": [
-        "hesi-a2"
-      ],
-      "fonti": [
-        {
-          "testo": "Nurse.org — What the HESI exam is and how to prepare for it",
-          "url": "https://nurse.org/resources/hesi-exam-guide/"
-        },
-        {
-          "testo": "What is the HESI A2 exam? Sections, scoring and what to expect",
-          "url": "https://allhealthcarecareers.com/what-is-the-hesi-a2-exam/"
-        }
-      ],
-      "titolo_seo": "HESI A2 Passing Score: How Your Score Works",
-      "descrizione_seo": "There is no official HESI A2 passing score: each nursing program sets its own. Which sections count, how schools combine them and how to study for it."
-    },
-    {
-      "slug": "hearsay-in-plain-words",
-      "titolo": "Hearsay in plain words: the two conditions, and why so much of it comes in",
-      "occhiello": "Law, rule by rule",
-      "sommario": "Rule 801 makes a statement hearsay only when two conditions are met together. Identifying the purpose of the offer settles most arguments, and Rule 801(d) removes two whole groups from the definition.",
-      "data": "2026-11-09",
-      "aggiornato": "2026-11-09",
-      "libri": [
-        "federal-rules-evidence"
-      ],
-      "fonti": [
-        {
-          "testo": "Federal Rules of Evidence, Rule 801 — Definitions and exclusions",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_801"
-        },
-        {
-          "testo": "Federal Rules of Evidence, Rule 802 — The rule against hearsay",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_802"
-        },
-        {
-          "testo": "Federal Rules of Evidence, Rule 803 — Exceptions",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_803"
-        }
-      ],
-      "titolo_seo": "What Is Hearsay? FRE Rule 801 in Plain Words",
-      "descrizione_seo": "Under Federal Rule of Evidence 801 a statement is hearsay only when two conditions meet. How to spot it, and the two groups Rule 801(d) excludes."
-    },
-    {
-      "slug": "failing-part-of-the-naturalization-test",
-      "titolo": "If you fail part of the naturalization test, what happens next?",
-      "occhiello": "The test explained",
-      "sommario": "A failed portion at the first examination is not a denial. 8 CFR 312.5(a) gives a second opportunity within 90 days of the first examination, and USCIS ordinarily retests only the part that was failed. A missed second appointment counts as a failure. After a second failure the application is denied, and a hearing before a different officer can be requested within 30 days of receiving the notice. Permanent resident status is a separate matter and is not affected.",
-      "data": "2026-11-25",
-      "aggiornato": "2026-11-25",
-      "libri": [
-        "us-citizenship-128",
-        "us-citizenship-seniors"
-      ],
-      "fonti": [
-        {
-          "testo": "8 CFR 312.5 — Failure to meet educational and literacy requirements",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
-        },
-        {
-          "testo": "8 CFR 312.1 — Literacy requirements, and the exemptions by age and residence",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.1"
-        },
-        {
-          "testo": "8 CFR 312.2 — Knowledge of the history and government of the United States",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.2"
-        },
-        {
-          "testo": "8 CFR 336.1 — Denial after the examination",
-          "url": "https://www.law.cornell.edu/cfr/text/8/336.1"
-        },
-        {
-          "testo": "8 CFR 336.2 — Hearing before an immigration officer",
-          "url": "https://www.law.cornell.edu/cfr/text/8/336.2"
-        },
-        {
-          "testo": "USCIS — Study for the test: speaking, reading, writing and civics",
-          "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
-        }
-      ],
-      "titolo_seo": "Failed the Citizenship Test? What Happens Next",
-      "descrizione_seo": "Failing part of the naturalization test is not a denial: USCIS retests the failed part within 90 days. What a second failure means and how to ask for a hearing."
-    },
-    {
-      "slug": "rule-404b-other-acts",
-      "titolo": "When can a jury hear about a defendant's past crimes?",
-      "occhiello": "Law, rule by rule",
-      "sommario": "Rule 404 blocks the step from character to conduct, then lets the same evidence in for motive, knowledge, identity and other purposes. What decides an objection is the chain of reasoning behind the offer, and the written notice the prosecutor now owes before trial.",
-      "data": "2026-12-01",
-      "aggiornato": "2026-12-01",
-      "libri": [
-        "federal-rules-evidence"
-      ],
-      "fonti": [
-        {
-          "testo": "Federal Rule of Evidence 404 — Cornell Legal Information Institute",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_404"
-        },
-        {
-          "testo": "Federal Rule of Evidence 405 — Cornell Legal Information Institute",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_405"
-        },
-        {
-          "testo": "Federal Rule of Evidence 403 — Cornell Legal Information Institute",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_403"
-        }
-      ],
-      "titolo_seo": "Rule 404(b): other crimes and acts",
-      "descrizione_seo": "How Rule 404(b) blocks propensity reasoning, which purposes let other-act evidence in, and what the 2020 notice requirement asks of the prosecutor."
-    },
-    {
-      "slug": "hesi-a2-math-section",
-      "titolo": "HESI A2 math: 55 questions, 50 minutes, and five that do not count",
-      "occhiello": "Exam preparation",
-      "sommario": "The published outline gives the math section 55 items and 50 minutes, and Elsevier's own totals show that five of those items are unscored pilot questions. What the section asks is mostly conversion: fractions to percentages, metric to household units, the clock to military time.",
-      "data": "2026-12-05",
-      "aggiornato": "2026-12-05",
-      "libri": [
-        "hesi-a2"
-      ],
-      "fonti": [
-        {
-          "testo": "HESI Admission Assessment exam overview, item counts and times (Elsevier document) — East Central University",
-          "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
-        },
-        {
-          "testo": "Admission Assessment Exam Review, 6th edition, subject areas — Elsevier",
-          "url": "https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0"
-        },
-        {
-          "testo": "HESI A2 requirements and frequently asked questions — Temple College",
-          "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
-        },
-        {
-          "testo": "HESI A2 nursing entrance exam preparation guide — Germanna Community College",
-          "url": "https://germanna.edu/sites/default/files/2025-07/HESI-A2-Nursing-Entrance-Exam-Preparation-Guide.pdf"
-        },
-        {
-          "testo": "About the nursing entrance exam, calculator policy — Denver College of Nursing",
-          "url": "https://www.denvercollegeofnursing.edu/content/denver/en/admissions/about-the-entrance-exam.html"
-        }
-      ],
-      "titolo_seo": "HESI A2 math section, question by question",
-      "descrizione_seo": "The math section has 55 items in 50 minutes, five of them unscored. What it covers, the on-screen calculator, and why conversion decides the result."
-    },
-    {
-      "slug": "authenticating-text-messages-rule-901",
-      "titolo": "What does it take to get a text message in front of a jury?",
-      "occhiello": "Law, rule by rule",
-      "sommario": "Rule 901 asks for evidence sufficient to support a finding that the item is what the proponent says it is. The judge does not decide the screenshot is genuine, only that a jury could find it so. The four methods that carry most cases, the notice trap in Rule 902, and why clearing authentication settles nothing about hearsay.",
-      "data": "2026-12-10",
-      "aggiornato": "2026-12-10",
-      "libri": [
-        "federal-rules-evidence"
-      ],
-      "fonti": [
-        {
-          "testo": "Rule 901, Authenticating or Identifying Evidence, with advisory committee notes — Legal Information Institute, Cornell Law School",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_901"
-        },
-        {
-          "testo": "Rule 902, Evidence That Is Self-Authenticating, including the 2017 additions (13) and (14) — Legal Information Institute, Cornell Law School",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_902"
-        },
-        {
-          "testo": "Rule 104, Preliminary Questions, on conditional relevance — Legal Information Institute, Cornell Law School",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_104"
-        },
-        {
-          "testo": "Rule 403, Excluding Relevant Evidence for Prejudice, Confusion, Waste of Time — Legal Information Institute, Cornell Law School",
-          "url": "https://www.law.cornell.edu/rules/fre/rule_403"
-        }
-      ],
-      "titolo_seo": "Authenticating text messages under Rule 901",
-      "descrizione_seo": "What Rule 901 requires, the four methods that carry most cases, the Rule 902 certificates for digital records, and the notice requirement that defeats them."
-    },
-    {
-      "slug": "the-english-test-what-counts-as-passing",
-      "titolo": "The English test: who takes it, and what counts as passing",
-      "occhiello": "The test explained",
-      "sommario": "Speaking is judged from the interview itself, while reading and writing each ask for one correct sentence out of three. What fails a sentence, who is exempt by age and length of residence, and why the 65/20 rule belongs to the civics side.",
-      "data": "2026-12-15",
-      "aggiornato": "2026-12-15",
-      "titolo_seo": "The English test: what counts as passing",
-      "descrizione_seo": "One sentence out of three for reading and for writing, speaking judged during the N-400 interview, and the 50/20 and 55/15 exemptions explained.",
-      "libri": [
-        "us-citizenship-128",
-        "us-citizenship-seniors"
-      ],
-      "fonti": [
-        {
-          "testo": "8 CFR 312.1 — English literacy requirement and exceptions, Cornell LII",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.1"
-        },
-        {
-          "testo": "8 CFR 312.2 — Knowledge of history and government, Cornell LII",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.2"
-        },
-        {
-          "testo": "The Naturalization Interview and Test — USCIS",
-          "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test"
-        },
-        {
-          "testo": "USCIS Policy Manual, Volume 12, Part E, Chapter 2: English and Civics Testing",
-          "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
-        },
-        {
-          "testo": "8 CFR 312.5 — Failure to meet the requirements, Cornell LII",
-          "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
-        }
-      ]
-    },
-    {
-      "slug": "which-hesi-a2-sections-you-take",
-      "titolo": "Which HESI A2 sections will you actually take?",
-      "occhiello": "Exam preparation",
-      "sommario": "The exam comes in nine sections and the nursing program picks which ones. What each section holds, how two real programs differ, and why a per-section minimum and a cumulative one call for different study plans.",
-      "data": "2026-12-22",
-      "aggiornato": "2026-12-22",
-      "titolo_seo": "Which HESI A2 sections will you take?",
-      "descrizione_seo": "Nine sections, and the nursing program chooses. Item counts, recommended times, two real program requirements, and per-section versus cumulative minimums.",
-      "libri": [
-        "hesi-a2"
-      ],
-      "fonti": [
-        {
-          "testo": "HESI Admission Assessment overview: sections, items and recommended times — East Central University (Elsevier handout)",
-          "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
-        },
-        {
-          "testo": "HESI A2 exam flyer: scored and pilot items per section — Collin College",
-          "url": "https://collin.edu/dentalhygiene/documents/pdf/HESIflyer.pdf"
-        },
-        {
-          "testo": "Each nursing program specifies which subtests are needed — Oklahoma State University",
-          "url": "https://success.okstate.edu/support-for-students/pre-professional/pre-health-and-pre-vet/healthcare-fields/nursing/apply/exams/entrance-exams/hesi_a2"
-        },
-        {
-          "testo": "Required HESI A2 sub-exams and the 75 percent threshold — University of Nevada, Las Vegas School of Nursing",
-          "url": "https://unlv.edu/nursing/admissions/hesi"
-        },
-        {
-          "testo": "Required assessments, minimum scores and retake rules — Temple College",
-          "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
-        }
-      ]
+     "testo": "Citizenship test exemptions: 50/20, 55/15, 65/20",
+     "url": "https://citizenryapp.com/blog/citizenship-test-exemptions.html"
     }
-  ]
+   ],
+   "titolo_seo": "The 65/20 Rule for the US Citizenship Civics Test",
+   "descrizione_seo": "Applicants aged 65 or over with 20 years as permanent residents take a shorter civics test in their own language. What the rule changes, and the 20 questions."
+  },
+  {
+   "slug": "the-2025-civics-test",
+   "titolo": "The 2025 civics test: what changed, and which version applies",
+   "occhiello": "The test explained",
+   "sommario": "Since 20 October 2025 two civics tests have been in use at the same time. The filing date on Form N-400 decides which one an applicant sits, and the two differ in bank size, questions asked and answers needed.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "libri": [
+    "us-citizenship-128",
+    "us-citizenship-seniors"
+   ],
+   "fonti": [
+    {
+     "testo": "USCIS — Study for the test",
+     "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
+    },
+    {
+     "testo": "The naturalization interview and test: 2008 and 2025 versions compared",
+     "url": "https://www.sglegalgroup.com/updates/uscis-update-the-naturalization-interview-and-test-2008-vs-2025-versions"
+    },
+    {
+     "testo": "American Civics Test — the 2008, 2020 and 2025 versions",
+     "url": "https://en.wikipedia.org/wiki/American_Civics_Test"
+    }
+   ],
+   "titolo_seo": "2025 Civics Test: What Changed, Which One You Take",
+   "descrizione_seo": "Two US civics tests have been in use since 20 October 2025. The N-400 filing date decides which one you take, and they differ in questions and answers."
+  },
+  {
+   "slug": "the-naturalization-interview",
+   "titolo": "The naturalization interview, in the order it happens",
+   "occhiello": "The test explained",
+   "sommario": "The appointment follows the same sequence almost every time: the N-400 review, then speaking, reading and writing, then civics. What each part asks for, and what happens when one of them goes wrong.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "libri": [
+    "us-citizenship-128",
+    "us-citizenship-seniors"
+   ],
+   "fonti": [
+    {
+     "testo": "USCIS — Preparing for the naturalization test: a pocket study guide (M-1122)",
+     "url": "https://www.uscis.gov/sites/default/files/document/guides/M-1122.pdf"
+    },
+    {
+     "testo": "Guide to the USCIS naturalization test and interview",
+     "url": "https://usahello.org/citizenship/prepare/interview/"
+    },
+    {
+     "testo": "What happens at the U.S. citizenship interview",
+     "url": "https://herrerafirm.com/what-happens-at-the-u-s-citizenship-interview/"
+    }
+   ],
+   "titolo_seo": "The Naturalization Interview, Step by Step",
+   "descrizione_seo": "What happens at the USCIS naturalization interview, in order: the N-400 review, speaking, reading and writing, then civics, and what if a part goes wrong."
+  },
+  {
+   "slug": "hesi-a2-score-explained",
+   "titolo": "Your HESI A2 score: why there is no passing mark",
+   "occhiello": "Exam preparation",
+   "sommario": "The HESI A2 reports a percentage for each section and leaves the threshold to the nursing program. Which sections count, how schools combine them, and what that means for how a candidate should study.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "libri": [
+    "hesi-a2"
+   ],
+   "fonti": [
+    {
+     "testo": "Nurse.org — What the HESI exam is and how to prepare for it",
+     "url": "https://nurse.org/resources/hesi-exam-guide/"
+    },
+    {
+     "testo": "What is the HESI A2 exam? Sections, scoring and what to expect",
+     "url": "https://allhealthcarecareers.com/what-is-the-hesi-a2-exam/"
+    }
+   ],
+   "titolo_seo": "HESI A2 Passing Score: How Your Score Works",
+   "descrizione_seo": "There is no official HESI A2 passing score: each nursing program sets its own. Which sections count, how schools combine them and how to study for it."
+  },
+  {
+   "slug": "hearsay-in-plain-words",
+   "titolo": "Hearsay in plain words: the two conditions, and why so much of it comes in",
+   "occhiello": "Law, rule by rule",
+   "sommario": "Rule 801 makes a statement hearsay only when two conditions are met together. Identifying the purpose of the offer settles most arguments, and Rule 801(d) removes two whole groups from the definition.",
+   "data": "2026-11-09",
+   "aggiornato": "2026-11-09",
+   "libri": [
+    "federal-rules-evidence"
+   ],
+   "fonti": [
+    {
+     "testo": "Federal Rules of Evidence, Rule 801 — Definitions and exclusions",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_801"
+    },
+    {
+     "testo": "Federal Rules of Evidence, Rule 802 — The rule against hearsay",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_802"
+    },
+    {
+     "testo": "Federal Rules of Evidence, Rule 803 — Exceptions",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_803"
+    }
+   ],
+   "titolo_seo": "What Is Hearsay? FRE Rule 801 in Plain Words",
+   "descrizione_seo": "Under Federal Rule of Evidence 801 a statement is hearsay only when two conditions meet. How to spot it, and the two groups Rule 801(d) excludes."
+  },
+  {
+   "slug": "failing-part-of-the-naturalization-test",
+   "titolo": "If you fail part of the naturalization test, what happens next?",
+   "occhiello": "The test explained",
+   "sommario": "A failed portion at the first examination is not a denial. 8 CFR 312.5(a) gives a second opportunity within 90 days of the first examination, and USCIS ordinarily retests only the part that was failed. A missed second appointment counts as a failure. After a second failure the application is denied, and a hearing before a different officer can be requested within 30 days of receiving the notice. Permanent resident status is a separate matter and is not affected.",
+   "data": "2026-11-25",
+   "aggiornato": "2026-11-25",
+   "libri": [
+    "us-citizenship-128",
+    "us-citizenship-seniors"
+   ],
+   "fonti": [
+    {
+     "testo": "8 CFR 312.5 — Failure to meet educational and literacy requirements",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
+    },
+    {
+     "testo": "8 CFR 312.1 — Literacy requirements, and the exemptions by age and residence",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.1"
+    },
+    {
+     "testo": "8 CFR 312.2 — Knowledge of the history and government of the United States",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.2"
+    },
+    {
+     "testo": "8 CFR 336.1 — Denial after the examination",
+     "url": "https://www.law.cornell.edu/cfr/text/8/336.1"
+    },
+    {
+     "testo": "8 CFR 336.2 — Hearing before an immigration officer",
+     "url": "https://www.law.cornell.edu/cfr/text/8/336.2"
+    },
+    {
+     "testo": "USCIS — Study for the test: speaking, reading, writing and civics",
+     "url": "https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test"
+    }
+   ],
+   "titolo_seo": "Failed the Citizenship Test? What Happens Next",
+   "descrizione_seo": "Failing part of the naturalization test is not a denial: USCIS retests the failed part within 90 days. What a second failure means and how to ask for a hearing."
+  },
+  {
+   "slug": "rule-404b-other-acts",
+   "titolo": "When can a jury hear about a defendant's past crimes?",
+   "occhiello": "Law, rule by rule",
+   "sommario": "Rule 404 blocks the step from character to conduct, then lets the same evidence in for motive, knowledge, identity and other purposes. What decides an objection is the chain of reasoning behind the offer, and the written notice the prosecutor now owes before trial.",
+   "data": "2026-12-01",
+   "aggiornato": "2026-12-01",
+   "libri": [
+    "federal-rules-evidence"
+   ],
+   "fonti": [
+    {
+     "testo": "Federal Rule of Evidence 404 — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_404"
+    },
+    {
+     "testo": "Federal Rule of Evidence 405 — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_405"
+    },
+    {
+     "testo": "Federal Rule of Evidence 403 — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+    }
+   ],
+   "titolo_seo": "Rule 404(b): other crimes and acts",
+   "descrizione_seo": "How Rule 404(b) blocks propensity reasoning, which purposes let other-act evidence in, and what the 2020 notice requirement asks of the prosecutor."
+  },
+  {
+   "slug": "hesi-a2-math-section",
+   "titolo": "HESI A2 math: 55 questions, 50 minutes, and five that do not count",
+   "occhiello": "Exam preparation",
+   "sommario": "The published outline gives the math section 55 items and 50 minutes, and Elsevier's own totals show that five of those items are unscored pilot questions. What the section asks is mostly conversion: fractions to percentages, metric to household units, the clock to military time.",
+   "data": "2026-12-05",
+   "aggiornato": "2026-12-05",
+   "libri": [
+    "hesi-a2"
+   ],
+   "fonti": [
+    {
+     "testo": "HESI Admission Assessment exam overview, item counts and times (Elsevier document) — East Central University",
+     "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
+    },
+    {
+     "testo": "Admission Assessment Exam Review, 6th edition, subject areas — Elsevier",
+     "url": "https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0"
+    },
+    {
+     "testo": "HESI A2 requirements and frequently asked questions — Temple College",
+     "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
+    },
+    {
+     "testo": "HESI A2 nursing entrance exam preparation guide — Germanna Community College",
+     "url": "https://germanna.edu/sites/default/files/2025-07/HESI-A2-Nursing-Entrance-Exam-Preparation-Guide.pdf"
+    },
+    {
+     "testo": "About the nursing entrance exam, calculator policy — Denver College of Nursing",
+     "url": "https://www.denvercollegeofnursing.edu/content/denver/en/admissions/about-the-entrance-exam.html"
+    }
+   ],
+   "titolo_seo": "HESI A2 math section, question by question",
+   "descrizione_seo": "The math section has 55 items in 50 minutes, five of them unscored. What it covers, the on-screen calculator, and why conversion decides the result."
+  },
+  {
+   "slug": "authenticating-text-messages-rule-901",
+   "titolo": "What does it take to get a text message in front of a jury?",
+   "occhiello": "Law, rule by rule",
+   "sommario": "Rule 901 asks for evidence sufficient to support a finding that the item is what the proponent says it is. The judge does not decide the screenshot is genuine, only that a jury could find it so. The four methods that carry most cases, the notice trap in Rule 902, and why clearing authentication settles nothing about hearsay.",
+   "data": "2026-12-10",
+   "aggiornato": "2026-12-10",
+   "libri": [
+    "federal-rules-evidence"
+   ],
+   "fonti": [
+    {
+     "testo": "Rule 901, Authenticating or Identifying Evidence, with advisory committee notes — Legal Information Institute, Cornell Law School",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_901"
+    },
+    {
+     "testo": "Rule 902, Evidence That Is Self-Authenticating, including the 2017 additions (13) and (14) — Legal Information Institute, Cornell Law School",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_902"
+    },
+    {
+     "testo": "Rule 104, Preliminary Questions, on conditional relevance — Legal Information Institute, Cornell Law School",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_104"
+    },
+    {
+     "testo": "Rule 403, Excluding Relevant Evidence for Prejudice, Confusion, Waste of Time — Legal Information Institute, Cornell Law School",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+    }
+   ],
+   "titolo_seo": "Authenticating text messages under Rule 901",
+   "descrizione_seo": "What Rule 901 requires, the four methods that carry most cases, the Rule 902 certificates for digital records, and the notice requirement that defeats them."
+  },
+  {
+   "slug": "the-english-test-what-counts-as-passing",
+   "titolo": "The English test: who takes it, and what counts as passing",
+   "occhiello": "The test explained",
+   "sommario": "Speaking is judged from the interview itself, while reading and writing each ask for one correct sentence out of three. What fails a sentence, who is exempt by age and length of residence, and why the 65/20 rule belongs to the civics side.",
+   "data": "2026-12-15",
+   "aggiornato": "2026-12-15",
+   "titolo_seo": "The English test: what counts as passing",
+   "descrizione_seo": "One sentence out of three for reading and for writing, speaking judged during the N-400 interview, and the 50/20 and 55/15 exemptions explained.",
+   "libri": [
+    "us-citizenship-128",
+    "us-citizenship-seniors"
+   ],
+   "fonti": [
+    {
+     "testo": "8 CFR 312.1 — English literacy requirement and exceptions, Cornell LII",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.1"
+    },
+    {
+     "testo": "8 CFR 312.2 — Knowledge of history and government, Cornell LII",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.2"
+    },
+    {
+     "testo": "The Naturalization Interview and Test — USCIS",
+     "url": "https://www.uscis.gov/citizenship/learn-about-citizenship/the-naturalization-interview-and-test"
+    },
+    {
+     "testo": "USCIS Policy Manual, Volume 12, Part E, Chapter 2: English and Civics Testing",
+     "url": "https://www.uscis.gov/policy-manual/volume-12-part-e-chapter-2"
+    },
+    {
+     "testo": "8 CFR 312.5 — Failure to meet the requirements, Cornell LII",
+     "url": "https://www.law.cornell.edu/cfr/text/8/312.5"
+    }
+   ]
+  },
+  {
+   "slug": "which-hesi-a2-sections-you-take",
+   "titolo": "Which HESI A2 sections will you actually take?",
+   "occhiello": "Exam preparation",
+   "sommario": "The exam comes in nine sections and the nursing program picks which ones. What each section holds, how two real programs differ, and why a per-section minimum and a cumulative one call for different study plans.",
+   "data": "2026-12-22",
+   "aggiornato": "2026-12-22",
+   "titolo_seo": "Which HESI A2 sections will you take?",
+   "descrizione_seo": "Nine sections, and the nursing program chooses. Item counts, recommended times, two real program requirements, and per-section versus cumulative minimums.",
+   "libri": [
+    "hesi-a2"
+   ],
+   "fonti": [
+    {
+     "testo": "HESI Admission Assessment overview: sections, items and recommended times — East Central University (Elsevier handout)",
+     "url": "https://www.ecok.edu/sites/default/files/website_files/WelnessCenter/8%20The%20HESI%20Admission%20Assessment%20Overview.pdf"
+    },
+    {
+     "testo": "HESI A2 exam flyer: scored and pilot items per section — Collin College",
+     "url": "https://collin.edu/dentalhygiene/documents/pdf/HESIflyer.pdf"
+    },
+    {
+     "testo": "Each nursing program specifies which subtests are needed — Oklahoma State University",
+     "url": "https://success.okstate.edu/support-for-students/pre-professional/pre-health-and-pre-vet/healthcare-fields/nursing/apply/exams/entrance-exams/hesi_a2"
+    },
+    {
+     "testo": "Required HESI A2 sub-exams and the 75 percent threshold — University of Nevada, Las Vegas School of Nursing",
+     "url": "https://unlv.edu/nursing/admissions/hesi"
+    },
+    {
+     "testo": "Required assessments, minimum scores and retake rules — Temple College",
+     "url": "https://www.templecollege.edu/_docs/programs-docs/health-professions-docs/nursing-docs/hesi-a2-requirements-and-faq.html"
+    }
+   ]
+  },
+  {
+   "slug": "relevant-but-excluded-rule-403",
+   "titolo": "If evidence is relevant, why would a judge keep it out?",
+   "occhiello": "Law, rule by rule",
+   "sommario": "Rule 401 sets a low bar and Rule 402 admits what clears it. Rule 403 is where relevant evidence is lost, on six named grounds and one demanding standard, with a limiting instruction as the middle option.",
+   "data": "2026-12-26",
+   "aggiornato": "2026-12-26",
+   "titolo_seo": "Rule 403: relevant but excluded",
+   "descrizione_seo": "Rules 401, 402 and 403 in order: the low bar for relevance, the default of admission, the six dangers, and when a limiting instruction solves the problem.",
+   "libri": [
+    "federal-rules-evidence"
+   ],
+   "fonti": [
+    {
+     "testo": "Rule 401, Federal Rules of Evidence (test for relevant evidence) — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_401"
+    },
+    {
+     "testo": "Rule 402, Federal Rules of Evidence (general admissibility of relevant evidence) — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_402"
+    },
+    {
+     "testo": "Rule 403, Federal Rules of Evidence (excluding relevant evidence) — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_403"
+    },
+    {
+     "testo": "Rule 105, Federal Rules of Evidence (limiting evidence) and advisory committee note — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/rules/fre/rule_105"
+    },
+    {
+     "testo": "Bruton v. United States, 391 U.S. 123 (1968) — Cornell Legal Information Institute",
+     "url": "https://www.law.cornell.edu/supremecourt/text/391/123"
+    }
+   ]
+  }
+ ]
 }
