@@ -128,10 +128,13 @@ def corpo(testo):
 # ------------------------------------------------------------- costruzione
 
 def rimandi(a, per_id):
-    """Il blocco finale: i manuali collegati all'articolo."""
+    """Il blocco finale: i manuali collegati all'articolo e la pagina della materia."""
     scelti = [per_id[i] for i in a.get("manuali", []) if i in per_id]
     if not scelti:
         return ""
+    m_id = materia_di(a)
+    altro = (f'<a href="/materie/{m_id}.html">Tutti gli articoli di {MATERIE_NOTE[m_id].lower()}</a> · '
+             if m_id else "")
     voci = "\n".join(f"""        <li>
           <a href="{html.escape(m['link'], quote=True)}" target="_blank" rel="noopener">{html.escape(m['titolo'])}</a>
           <span>{html.escape(m['descrizione'])}</span>
@@ -143,7 +146,7 @@ def rimandi(a, per_id):
       <ul>
 {voci}
       </ul>
-      <p class="rimandi-piu"><a href="/#catalogo">Vedi tutto il catalogo</a></p>
+      <p class="rimandi-piu">{altro}<a href="/#catalogo">Vedi tutto il catalogo</a></p>
     </aside>"""
 
 
@@ -180,6 +183,40 @@ def invito():
     </aside>"""
 
 
+MATERIE_NOTE = {
+    "amministrativo": "Diritto amministrativo",
+    "penale": "Diritto penale",
+    "lavoro": "Diritto del lavoro",
+    "tributario": "Diritto tributario",
+    "unione-europea": "Diritto dell'Unione europea",
+    "previdenza": "Previdenza e legislazione sociale",
+}
+
+
+def materia_di(a):
+    """La materia a cui appartiene l'articolo, se una dei manuali collegati e' normativo."""
+    for i in a.get("manuali", []):
+        if i in MATERIE_NOTE:
+            return i
+    return None
+
+
+def domande(a):
+    """Le domande frequenti in fondo all'articolo, se l'articolo ne ha."""
+    voci = a.get("faq") or []
+    if not voci:
+        return ""
+    blocchi = "\n".join(f"""      <div class="faq-voce">
+        <h3>{in_linea(v["d"])}</h3>
+        <p>{in_linea(v["r"])}</p>
+      </div>""" for v in voci)
+    return f"""
+    <section class="faq">
+      <h2>Domande frequenti</h2>
+{blocchi}
+    </section>"""
+
+
 def dati_articolo(a, descrizione):
     blocco = {
         "@context": "https://schema.org",
@@ -193,8 +230,18 @@ def dati_articolo(a, descrizione):
         "publisher": {"@type": "Organization", "name": "Normaria Edizioni"},
         "mainEntityOfPage": f"{SITO}/articoli/{a['slug']}.html",
     }
-    corpo_json = json.dumps(blocco, ensure_ascii=False, indent=2)
-    return '  <script type="application/ld+json">\n' + corpo_json + "\n  </script>\n"
+    blocchi = [blocco]
+    if a.get("faq"):
+        blocchi.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": v["d"],
+                            "acceptedAnswer": {"@type": "Answer", "text": v["r"]}}
+                           for v in a["faq"]],
+        })
+    return "".join('  <script type="application/ld+json">\n'
+                   + json.dumps(b, ensure_ascii=False, indent=2) + "\n  </script>\n"
+                   for b in blocchi)
 
 
 def pagina_articolo(a, per_id, tutti=()):
@@ -220,6 +267,7 @@ def pagina_articolo(a, per_id, tutti=()):
     <p class="sommario">{html.escape(a['sommario'])}</p>
 
 {corpo(testo)}
+{domande(a)}
 {fonti}
 {correlati(a, tutti)}
 {rimandi(a, per_id)}
@@ -232,6 +280,17 @@ def pagina_articolo(a, per_id, tutti=()):
         descrizione=a.get("descrizione_seo") or a["sommario"],
         canonico=canonico, attiva="articoli", su="../", tipo="article",
         extra=dati_articolo(a, a.get("descrizione_seo") or a["sommario"]), corpo=corpo_pagina)
+
+
+def strisce_materie(articoli):
+    """I collegamenti alle pagine di materia, con quanti articoli ciascuna."""
+    voci = []
+    for i, nome in MATERIE_NOTE.items():
+        n = sum(1 for a in articoli if i in a.get("manuali", []))
+        if n:
+            voci.append(f'        <a href="/materie/{i}.html">{nome} '
+                        f'<span class="mono">{n}</span></a>')
+    return "\n".join(voci)
 
 
 def pagina_indice(articoli):
@@ -255,6 +314,7 @@ def pagina_indice(articoli):
     extra = ('  <script type="application/ld+json">\n'
              + json.dumps(elenco, ensure_ascii=False, indent=2) + "\n  </script>\n")
 
+    strisce = strisce_materie(articoli)
     corpo_pagina = f"""  <main id="contenuto">
   <section class="hero hero-stretto">
     <div class="wrap">
@@ -263,6 +323,16 @@ def pagina_indice(articoli):
         <h1>Una norma alla volta.</h1>
         <p class="lead">Il diritto spiegato a chi non è giurista, e i concorsi in corso raccontati per quello che sono: date, requisiti, prove.</p>
       </div>
+    </div>
+  </section>
+
+  <section id="materie">
+    <div class="wrap">
+      <h2 class="group-title">Per materia</h2>
+      <p>Gli articoli raccolti per disciplina, ciascuno accanto al manuale che la copre per intero.</p>
+      <p class="materie-strip">
+{strisce}
+      </p>
     </div>
   </section>
 
@@ -291,6 +361,10 @@ def mappa_sito(articoli):
             (f"{SITO}/articoli.html", "0.8", ultima), (f"{SITO}/video.html", "0.7", "")]
     voci += [(f"{SITO}/articoli/{a['slug']}.html", "0.7",
               a.get("aggiornato") or a["data"]) for a in articoli]
+    # le pagine di materia
+    voci += [(f"{SITO}/materie/{i}.html", "0.8", ultima)
+             for i in MATERIE_NOTE
+             if any(i in a.get("manuali", []) for a in articoli)]
     # la sezione inglese, se c'e'
     en = RADICE / "en" / "articoli.json"
     if en.exists():
