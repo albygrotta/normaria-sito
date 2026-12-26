@@ -1,6 +1,18 @@
 L'INPS assume **499 assistenti informatici** a tempo indeterminato. I posti erano 248 nel bando di dicembre 2025: il Consiglio di amministrazione li ha portati a 499 il 24 giugno 2026 e ha riaperto le domande fino al 27 luglio. Per partecipare bastava il diploma di scuola superiore di cinque anni.
 
-Le iscrizioni sono chiuse, e resta una sola prova scritta. Chi viene da una formazione tecnica tende a prepararla come un esame di informatica. È un errore: una parte importante delle materie è diritto.
+Le iscrizioni sono chiuse, e resta una sola prova scritta.
+
+## Quando si svolge la prova
+
+Alla fine di dicembre 2026 la data non è ancora stata pubblicata. Non è un ritardo anomalo: fra la chiusura delle domande e la prova passano spesso mesi, e l'INPS deve prima nominare la commissione.
+
+Quando la data arriverà, arriverà in due posti e in nessun altro:
+
+- il **portale inPA**, nella pagina del concorso, la stessa da cui si è presentata la domanda;
+- il **sito dell'INPS**, nella sezione «Avvisi, bandi e fatturazione», voce «Concorsi e mobilità».
+
+La pubblicazione su quei due canali vale come convocazione ufficiale, con almeno quindici giorni di preavviso. Nessuno riceve una lettera o una email personale: chi aspetta un avviso individuale rischia di accorgersene tardi. Conviene guardare una volta a settimana, e diffidare dei gruppi sui social, dove ogni anno circolano date inventate.
+ Chi viene da una formazione tecnica tende a prepararla come un esame di informatica. È un errore: una parte importante delle materie è diritto.
 
 ## La prova
 
@@ -10,7 +22,11 @@ Le iscrizioni sono chiuse, e resta una sola prova scritta. Chi viene da una form
 - **120 minuti**, cioè due minuti a domanda;
 - punteggio massimo **30**, prova superata con almeno **21/30**.
 
+Ventuno punti su trenta sono il 70% del punteggio disponibile. È una soglia alta per un concorso a quiz, e spiega perché conviene coprire tutte le materie invece di puntare su quelle che si conoscono già: con sessanta domande, una materia lasciata scoperta pesa più di quanto sembri.
+
 Due minuti a domanda sono molti, rispetto ai concorsi in cui si ha un minuto o meno. Il tempo in più serve ai quesiti che chiedono di ragionare: una query su un database, una configurazione di rete, il caso concreto di un trattamento di dati personali.
+
+> Attenzione a quello che si legge in giro. Diversi siti descrivono ancora il bando originario di dicembre 2025, con una preselezione sopra una certa soglia di domande e una prova orale. Le fonti aggiornate dopo la modifica di giugno 2026 parlano di una prova unica. In caso di dubbio fa fede il bando pubblicato su inPA, non il riassunto di un portale.
 
 ## Le sedici materie, divise in due gruppi
 
