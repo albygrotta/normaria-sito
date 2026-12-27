@@ -511,6 +511,8 @@ section { padding: 64px 0; }
   color: rgba(245,240,230,0.62);
 }
 .consenso a { color: #C98A85; }
+.consenso + .consenso { margin-top: 10px; }
+.consenso[hidden], .signup-riga[hidden] { display: none; }
 .esito {
   font-family: "IBM Plex Sans", sans-serif; font-size: 15px; line-height: 1.55;
   margin: 4px 0 0; padding: 14px 16px; border-left: 3px solid var(--red);

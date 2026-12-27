@@ -52,6 +52,13 @@ MODULO = ("https://7afa150f.sibforms.com/serve/"
           "MUIFABosbj4hT2Yvsj0W-kZ0voENwylTou3RlSRGPmx-CRmm-NXQyfma-gCysB2WYgqjTDdk8Yj9QktUwY8iBF2Jvp4zGc51-vW1M0_Hl1"
           "pcVZ4MA135X7Zv0vALkcWuTj3XOXZUmFqyLIVO2hv0wUM6wGn0SSHSZQYiZDmziZ9SyDg-RjenrLE1v56bJdmjJxRuJQoFamgJHIzK8Q==")
 
+# Modulo gemello: stessa iscrizione, ma aggiunge il contatto anche alla lista
+# «Estratto - consenso spiegazioni e manuali» (#10), da cui partono le tre
+# email successive. Si usa solo se il visitatore spunta la seconda casella.
+MODULO_SPIEGAZIONI = ("https://7afa150f.sibforms.com/serve/"
+          "MUIFAHEEC9pgHQGaEngoCtQuFBgee6m3aCpwz_TMAnkhaiyCb8Uc0P_F1pU-TY2doTTjsshfKi5zUtPira-d47FwyhVzs__1aG33uq5Rb50D"
+          "Xiopjc8mzXPhLHq_oj4_Z_380fTrvFkaVGY7CcMeY5tHaAO9UDmlSihEzOym-o9q_eCExal9W0HPrViU27MPALoWOVA7xeMwGr1Xjw==")
+
 ESTRATTO = "estratto/normaria-estratto-diritto-amministrativo-2026.pdf"
 
 
@@ -62,6 +69,7 @@ def modulo(su="", id_form="modulo-estratto"):
     sul sito: è il modo che Brevo accetta senza caricare suoi script.
     """
     return f"""      <form class="signup" id="{id_form}" method="POST" action="{MODULO}"
+            data-spiegazioni="{MODULO_SPIEGAZIONI}"
             target="brevo-{id_form}" accept-charset="utf-8">
         <div class="signup-riga">
           <input type="email" name="EMAIL" required autocomplete="email"
@@ -79,6 +87,11 @@ def modulo(su="", id_form="modulo-estratto"):
           l'<a href="{su}privacy.html">informativa sulla privacy</a> e so che posso
           disiscrivermi in qualsiasi momento.</span>
         </label>
+        <label class="consenso">
+          <input type="checkbox" class="consenso-spiegazioni">
+          <span>Voglio ricevere anche spiegazioni di diritto e informazioni sui
+          manuali Normaria. (Facoltativo)</span>
+        </label>
         <p class="esito" role="status" hidden></p>
       </form>
       <iframe name="brevo-{id_form}" class="trappola" title="invio del modulo" aria-hidden="true"></iframe>"""
@@ -90,8 +103,12 @@ SCRIPT_MODULO = """
     document.querySelectorAll('form.signup').forEach(function (f) {
       var inviato = false;
       var telaio = document.getElementsByName(f.target)[0];
+      var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
+        // che iscrive anche alle spiegazioni
+        if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
         f.querySelector('button[type=submit]').disabled = true;
       });
       if (telaio) {
@@ -99,7 +116,7 @@ SCRIPT_MODULO = """
           if (!inviato) return;
           var esito = f.querySelector('.esito');
           f.querySelector('.signup-riga').hidden = true;
-          f.querySelector('.consenso').hidden = true;
+          f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
           esito.textContent = 'Fatto. Ti abbiamo mandato una email con l\u2019estratto: controlla la posta, e anche la cartella spam se non la vedi.';
           esito.hidden = false;

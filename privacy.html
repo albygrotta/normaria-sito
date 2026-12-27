@@ -33,9 +33,9 @@
 
   <main class="wrap doc" id="contenuto">
     <h1>Informativa sulla privacy</h1>
-    <p class="updated">Ultimo aggiornamento: da compilare · Regolamento UE 2016/679 (GDPR)</p>
+    <p class="updated">Ultimo aggiornamento: 27 dicembre 2026 · Regolamento UE 2016/679 (GDPR)</p>
 
-    <p>La presente informativa descrive come Normaria Edizioni tratta i dati personali degli utenti che visitano <strong>normaria.net</strong> e che utilizzano il modulo per ricevere l'estratto gratuito e gli aggiornamenti.</p>
+    <p>La presente informativa descrive come Normaria Edizioni tratta i dati personali degli utenti che visitano <strong>normaria.net</strong> e che utilizzano il modulo per ricevere l'estratto gratuito e, se lo chiedono, le email con spiegazioni di diritto e informazioni sui manuali.</p>
 
     <h2>1. Titolare del trattamento</h2>
     <p>Il titolare del trattamento è Normaria Edizioni, marchio di autopubblicazione.
@@ -50,6 +50,7 @@
     <h2>3. Perché trattiamo i dati e su quale base giuridica</h2>
     <ul>
       <li><strong>Invio dell'estratto gratuito</strong> — base giuridica: il tuo consenso (art. 6.1.a GDPR), che puoi revocare in ogni momento.</li>
+      <li><strong>Invio di spiegazioni di diritto e di informazioni sui manuali Normaria</strong>, anche a carattere promozionale — base giuridica: il tuo consenso (art. 6.1.a GDPR), dato con una casella separata e facoltativa. Se non la spunti ricevi comunque l'estratto. Puoi revocare il consenso in ogni momento.</li>
       <li><strong>Funzionamento e sicurezza del sito</strong> — base giuridica: legittimo interesse del titolare (art. 6.1.f GDPR).</li>
     </ul>
 
@@ -140,8 +141,12 @@
     document.querySelectorAll('form.signup').forEach(function (f) {
       var inviato = false;
       var telaio = document.getElementsByName(f.target)[0];
+      var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
+        // che iscrive anche alle spiegazioni
+        if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
         f.querySelector('button[type=submit]').disabled = true;
       });
       if (telaio) {
@@ -149,7 +154,7 @@
           if (!inviato) return;
           var esito = f.querySelector('.esito');
           f.querySelector('.signup-riga').hidden = true;
-          f.querySelector('.consenso').hidden = true;
+          f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
           esito.textContent = 'Fatto. Ti abbiamo mandato una email con l’estratto: controlla la posta, e anche la cartella spam se non la vedi.';
           esito.hidden = false;

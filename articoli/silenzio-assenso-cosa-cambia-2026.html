@@ -158,6 +158,7 @@
       <p>Quindici pagine dal Manuale Normativo di Diritto Amministrativo: come si legge
          una scheda, l'indice completo e le prime venti norme. Te le mandiamo per email.</p>
       <form class="signup" id="modulo-articolo" method="POST" action="https://7afa150f.sibforms.com/serve/MUIFABosbj4hT2Yvsj0W-kZ0voENwylTou3RlSRGPmx-CRmm-NXQyfma-gCysB2WYgqjTDdk8Yj9QktUwY8iBF2Jvp4zGc51-vW1M0_Hl1pcVZ4MA135X7Zv0vALkcWuTj3XOXZUmFqyLIVO2hv0wUM6wGn0SSHSZQYiZDmziZ9SyDg-RjenrLE1v56bJdmjJxRuJQoFamgJHIzK8Q=="
+            data-spiegazioni="https://7afa150f.sibforms.com/serve/MUIFAHEEC9pgHQGaEngoCtQuFBgee6m3aCpwz_TMAnkhaiyCb8Uc0P_F1pU-TY2doTTjsshfKi5zUtPira-d47FwyhVzs__1aG33uq5Rb50DXiopjc8mzXPhLHq_oj4_Z_380fTrvFkaVGY7CcMeY5tHaAO9UDmlSihEzOym-o9q_eCExal9W0HPrViU27MPALoWOVA7xeMwGr1Xjw=="
             target="brevo-modulo-articolo" accept-charset="utf-8">
         <div class="signup-riga">
           <input type="email" name="EMAIL" required autocomplete="email"
@@ -174,6 +175,11 @@
           <span>Acconsento a ricevere l'estratto in PDF via email. Ho letto
           l'<a href="../privacy.html">informativa sulla privacy</a> e so che posso
           disiscrivermi in qualsiasi momento.</span>
+        </label>
+        <label class="consenso">
+          <input type="checkbox" class="consenso-spiegazioni">
+          <span>Voglio ricevere anche spiegazioni di diritto e informazioni sui
+          manuali Normaria. (Facoltativo)</span>
         </label>
         <p class="esito" role="status" hidden></p>
       </form>
@@ -239,8 +245,12 @@
     document.querySelectorAll('form.signup').forEach(function (f) {
       var inviato = false;
       var telaio = document.getElementsByName(f.target)[0];
+      var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
+        // che iscrive anche alle spiegazioni
+        if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
         f.querySelector('button[type=submit]').disabled = true;
       });
       if (telaio) {
@@ -248,7 +258,7 @@
           if (!inviato) return;
           var esito = f.querySelector('.esito');
           f.querySelector('.signup-riga').hidden = true;
-          f.querySelector('.consenso').hidden = true;
+          f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
           esito.textContent = 'Fatto. Ti abbiamo mandato una email con l’estratto: controlla la posta, e anche la cartella spam se non la vedi.';
           esito.hidden = false;
