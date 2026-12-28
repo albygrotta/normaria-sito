@@ -40,7 +40,7 @@
       "occhiello": "Il diritto spiegato",
       "sommario": "Accesso documentale, civico semplice e civico generalizzato: tre porte diverse, due leggi diverse, uno degli errori più frequenti nei quesiti. Con la tabella di confronto e le tre trappole ricorrenti.",
       "data": "2026-09-04",
-      "aggiornato": "2026-09-04",
+      "aggiornato": "2026-12-28",
       "manuali": [
         "amministrativo"
       ],
@@ -59,7 +59,21 @@
         }
       ],
       "titolo_seo": "Accesso agli atti: le tre forme a confronto",
-      "descrizione_seo": "Accesso documentale, civico semplice e civico generalizzato: chi può chiedere che cosa, quale legge si applica e le trappole più frequenti nei quiz."
+      "descrizione_seo": "Accesso documentale, civico semplice e civico generalizzato: chi può chiedere che cosa, quale legge si applica e le trappole più frequenti nei quiz.",
+      "faq": [
+        {
+          "d": "Quali sono le tipologie di accesso agli atti previste dalla normativa?",
+          "r": "Sono tre: l'accesso documentale della legge 241/1990, l'accesso civico semplice e l'accesso civico generalizzato, questi ultimi due introdotti dal d.lgs. 33/2013. Il quesito che ne elenca solo due è quasi sempre quello sbagliato, perché dimentica il generalizzato."
+        },
+        {
+          "d": "Che differenza c'è fra accesso agli atti e accesso civico?",
+          "r": "L'accesso agli atti, o documentale, spetta a chi ha un interesse diretto e concreto in un procedimento e va motivato. L'accesso civico spetta a chiunque, senza dover spiegare perché: quello semplice serve a ottenere ciò che andava pubblicato e non è stato pubblicato, quello generalizzato riguarda anche dati e documenti non soggetti a pubblicazione obbligatoria."
+        },
+        {
+          "d": "Chi può presentare la richiesta di accesso civico generalizzato?",
+          "r": "Chiunque, senza dimostrare un interesse e senza motivare la domanda. È il motivo per cui viene chiamato il FOIA all'italiana, e la differenza più importante rispetto all'accesso documentale."
+        }
+      ]
     },
     {
       "slug": "concorso-asmel-2026-elenchi-idonei",
@@ -107,7 +121,7 @@
       "occhiello": "Il diritto spiegato",
       "sommario": "L'articolo 20 della legge 241 spiegato da zero: i tre presupposti, le materie in cui il silenzio non vale mai, e la novità della legge 50 del 2026 che trasforma il titolo silenzioso in un'attestazione scritta.",
       "data": "2026-09-11",
-      "aggiornato": "2026-09-11",
+      "aggiornato": "2026-12-28",
       "manuali": [
         "amministrativo"
       ],
@@ -130,7 +144,17 @@
         }
       ],
       "titolo_seo": "Silenzio-assenso, art. 20 l. 241/1990: novità 2026",
-      "descrizione_seo": "Quando il silenzio della PA vale come accoglimento: i presupposti dell'art. 20 l. 241/1990, le esclusioni e l'attestazione introdotta dalla legge 50/2026."
+      "descrizione_seo": "Quando il silenzio della PA vale come accoglimento: i presupposti dell'art. 20 l. 241/1990, le esclusioni e l'attestazione introdotta dalla legge 50/2026.",
+      "faq": [
+        {
+          "d": "In quali casi il silenzio-assenso non si forma?",
+          "r": "Non si forma quando manca uno dei presupposti: la domanda non è stata ricevuta dall'amministrazione competente, oppure è priva degli elementi essenziali per individuare oggetto e ragioni, e in quel caso il termine non inizia nemmeno a decorrere. Non si forma mai, inoltre, nelle materie escluse dalla legge."
+        },
+        {
+          "d": "Qual è il termine ordinario perché si formi il silenzio-assenso?",
+          "r": "Di regola trenta giorni, salvo che una norma specifica ne fissi uno diverso per quel procedimento. Il termine decorre da quando la domanda completa arriva all'ufficio competente, non da quando viene spedita."
+        }
+      ]
     },
     {
       "slug": "concorso-napoli-2026-110-servizi-sociali",
@@ -1091,7 +1115,7 @@
       "occhiello": "Concorsi in corso",
       "sommario": "Il bando per quindici posti di avvocato dello Stato è stato pubblicato in Gazzetta Ufficiale il 20 novembre 2026 e si chiude il 19 gennaio 2027. Non è un concorso per neolaureati: ammette nove categorie di giuristi già in carriera, dai procuratori dello Stato con due anni di servizio agli avvocati iscritti all'albo da sei. Chi parte dalla laurea passa invece dal concorso per procuratore.",
       "data": "2026-12-12",
-      "aggiornato": "2026-12-12",
+      "aggiornato": "2026-12-28",
       "manuali": [
         "amministrativo",
         "penale",
@@ -1120,7 +1144,17 @@
         }
       ],
       "titolo_seo": "Concorso avvocato dello Stato 2026: chi può fare domanda",
-      "descrizione_seo": "Quindici posti di avvocato dello Stato, domande entro il 19 gennaio 2027: le nove categorie ammesse, le quattro prove scritte da otto ore, le soglie di 8 e 7 e la via del concorso per procuratore."
+      "descrizione_seo": "Quindici posti di avvocato dello Stato, domande entro il 19 gennaio 2027: le nove categorie ammesse, le quattro prove scritte da otto ore, le soglie di 8 e 7 e la via del concorso per procuratore.",
+      "faq": [
+        {
+          "d": "Come si diventa avvocato dello Stato?",
+          "r": "Per concorso, e i concorsi sono due. Quello per procuratore dello Stato è la via d'ingresso e chiede la laurea in giurisprudenza e un'età fra i 18 e i 35 anni; dopo due anni di servizio effettivo come procuratore si può concorrere per il ruolo di avvocato, al quale si accede anche dall'esterno con un'esperienza giuridica già maturata in magistratura, nella professione forense, nell'amministrazione o nell'università."
+        },
+        {
+          "d": "Chi ha appena preso la laurea può partecipare al concorso per avvocato dello Stato?",
+          "r": "No: il bando per avvocato chiede un'esperienza giuridica già maturata. Chi parte dalla laurea deve attendere il prossimo concorso per procuratore dello Stato, che esce in Gazzetta Ufficiale e nella pagina «Concorsi avvocato e procuratore» del sito dell'Avvocatura."
+        }
+      ]
     },
     {
       "slug": "scia-termini-potere-inibitorio",
