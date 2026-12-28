@@ -238,8 +238,34 @@ def dati_articolo(a):
         "publisher": {"@type": "Organization", "name": "Normaria Edizioni"},
         "mainEntityOfPage": f"{SITO}/en/articles/{a['slug']}.html",
     }
-    return ('  <script type="application/ld+json">\n'
-            + json.dumps(blocco, ensure_ascii=False, indent=2) + "\n  </script>\n")
+    blocchi = [blocco]
+    if a.get("faq"):
+        blocchi.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": v["d"],
+                            "acceptedAnswer": {"@type": "Answer", "text": v["r"]}}
+                           for v in a["faq"]],
+        })
+    return "".join('  <script type="application/ld+json">\n'
+                   + json.dumps(b, ensure_ascii=False, indent=2) + "\n  </script>\n"
+                   for b in blocchi)
+
+
+def domande(a):
+    """Le domande frequenti in fondo all'articolo, se l'articolo ne ha."""
+    voci = a.get("faq") or []
+    if not voci:
+        return ""
+    blocchi = "\n".join(f"""      <div class="faq-voce">
+        <h3>{ga.in_linea(v["d"])}</h3>
+        <p>{ga.in_linea(v["r"])}</p>
+      </div>""" for v in voci)
+    return f"""
+    <section class="faq">
+      <h2>Common questions</h2>
+{blocchi}
+    </section>"""
 
 
 def rimandi(a, per_id):
@@ -283,6 +309,7 @@ def pagina_articolo(a, per_id, tutti=()):
     <p class="sommario">{html.escape(a['sommario'])}</p>
 
 {ga.corpo(testo)}
+{domande(a)}
 {fonti}
 {ga.correlati(a, tutti).replace('Leggi anche', 'Read next')}
 {rimandi(a, per_id)}
