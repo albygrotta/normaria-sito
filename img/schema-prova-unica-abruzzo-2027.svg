@@ -1,0 +1,56 @@
+<svg viewBox="0 0 330 452" style="min-width:0;max-width:340px;margin:0 auto" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Concorso Regione Abruzzo 2027: la prova scritta è una sola e consiste in 40 quesiti in 60 minuti, divisi in 30 quesiti sulle materie del profilo, inglese e informatica comprese, che valgono al massimo 22,50 punti, e 10 quesiti di logica che valgono al massimo 7,50 punti; ogni risposta esatta vale 0,75 punti, la risposta errata e quella lasciata in bianco valgono zero; il punteggio massimo è 30 e la soglia per superare la prova è 21, cioè 28 risposte esatte su 40, con dodici caselle al massimo fra errori e omissioni, e senza una prova orale in cui rimediare.">
+  <style>
+    .m { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    .s { font-family: "IBM Plex Sans", system-ui, sans-serif; }
+    .cap { font-size: 10px; letter-spacing: 0.13em; text-transform: uppercase; }
+    .box { font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: 0.1em; }
+    .sub { font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 10.5px; }
+    .pt { font-family: "IBM Plex Mono", monospace; font-size: 10px; }
+  </style>
+  <rect width="330" height="452" fill="#F5F0E6"/>
+
+  <text x="0" y="13" class="m cap" fill="#9E2B25">Una prova sola</text>
+  <line x1="0" y1="24" x2="330" y2="24" stroke="#111D30" stroke-opacity="0.18"/>
+  <text x="0" y="42" class="s" font-size="11" fill="#4A5468">40 quesiti in 60 minuti, al computer.</text>
+
+  <!-- MATERIE -->
+  <rect x="0" y="56" width="236" height="52" fill="none" stroke="#111D30" stroke-opacity="0.55"/>
+  <text x="14" y="79" class="box" fill="#111D30">30 DI MATERIA</text>
+  <text x="14" y="96" class="sub" fill="#4A5468">inglese e informatica comprese</text>
+  <text x="324" y="86" text-anchor="end" class="pt" fill="#111D30">max 22,50</text>
+
+  <line x1="118" y1="108" x2="118" y2="126" stroke="#111D30" stroke-opacity="0.45"/>
+  <path d="M114 122 L118 129 L122 122 Z" fill="#111D30" fill-opacity="0.45"/>
+
+  <!-- LOGICA -->
+  <rect x="0" y="130" width="236" height="52" fill="none" stroke="#111D30" stroke-opacity="0.55"/>
+  <text x="14" y="153" class="box" fill="#111D30">10 DI LOGICA</text>
+  <text x="14" y="170" class="sub" fill="#4A5468">ragionamento critico-verbale</text>
+  <text x="324" y="160" text-anchor="end" class="pt" fill="#111D30">max 7,50</text>
+
+  <line x1="118" y1="182" x2="118" y2="200" stroke="#111D30" stroke-opacity="0.45"/>
+  <path d="M114 196 L118 203 L122 196 Z" fill="#111D30" fill-opacity="0.45"/>
+
+  <!-- PUNTEGGIO PER RISPOSTA -->
+  <rect x="0" y="204" width="236" height="46" fill="none" stroke="#9E2B25" stroke-opacity="0.75"/>
+  <text x="14" y="225" class="box" fill="#9E2B25">+0,75 SE ESATTA</text>
+  <text x="14" y="241" class="sub" fill="#4A5468">errata o in bianco: zero</text>
+
+  <line x1="118" y1="250" x2="118" y2="268" stroke="#111D30" stroke-opacity="0.45"/>
+  <path d="M114 264 L118 271 L122 264 Z" fill="#111D30" fill-opacity="0.45"/>
+
+  <!-- GRADUATORIA -->
+  <rect x="0" y="272" width="236" height="54" fill="#111D30"/>
+  <text x="14" y="296" class="box" fill="#F5F0E6">GRADUATORIA</text>
+  <text x="14" y="313" class="sub" fill="#F5F0E6" fill-opacity="0.78">solo il voto della scritta</text>
+  <text x="324" y="303" text-anchor="end" class="pt" fill="#9E2B25">soglia 21/30</text>
+
+  <line x1="0" y1="348" x2="330" y2="348" stroke="#111D30" stroke-opacity="0.18"/>
+
+  <!-- NOTA -->
+  <text x="0" y="370" class="m cap" fill="#9E2B25">Il conto da ricordare</text>
+  <text x="0" y="392" class="s" font-size="11" fill="#111D30">28 risposte esatte su 40 fanno 21 punti.</text>
+  <text x="0" y="410" class="s" font-size="11" fill="#111D30">Dodici caselle sbagliate o vuote, non una di più.</text>
+  <text x="0" y="434" class="s" font-size="11" fill="#4A5468">Nessun orale in cui rimediare.</text>
+</svg>
