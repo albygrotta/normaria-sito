@@ -1356,6 +1356,43 @@
           "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36~art15!vig="
         }
       ]
+    },
+    {
+      "slug": "concorso-regione-abruzzo-47-posti-una-prova",
+      "titolo": "Concorso Regione Abruzzo, 47 posti: perché non c'è la prova orale?",
+      "occhiello": "Concorsi in corso",
+      "sommario": "Il bando del 23 dicembre 2026 si decide in una prova sola: 40 quesiti in 60 minuti, soglia a 21 su 30. La deroga che permette di saltare l'orale scade il 31 dicembre, e per 40 posti su 47 chi assume non è la Regione.",
+      "data": "2026-12-29",
+      "aggiornato": "2026-12-29",
+      "titolo_seo": "Concorso Regione Abruzzo: una sola prova",
+      "descrizione_seo": "47 posti a tempo determinato, domanda entro il 22 gennaio 2027: 40 quesiti in 60 minuti, soglia 21/30 e la norma che consente di non fare l'orale.",
+      "manuali": [
+        "amministrativo",
+        "penale",
+        "lavoro"
+      ],
+      "fonti": [
+        {
+          "testo": "Bando di concorso della Regione Abruzzo per 47 unità a tempo determinato, pubblicato il 23 dicembre 2026 — Portale inPA",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1cef3a1edc084647bd16e615fa5685d3"
+        },
+        {
+          "testo": "Art. 35-quater del d.lgs. 30 marzo 2001, n. 165 (procedimento per l'assunzione del personale non dirigenziale), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art35quater!vig="
+        },
+        {
+          "testo": "Art. 37 del d.lgs. 30 marzo 2001, n. 165 (accertamento delle conoscenze informatiche e di lingue straniere), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art37!vig="
+        },
+        {
+          "testo": "Art. 5 del d.P.R. 9 maggio 1994, n. 487 (categorie riservatarie e titoli di preferenza), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1994-05-09;487~art5!vig="
+        },
+        {
+          "testo": "«Enti locali: al via avvisi per assunzione di nuovo personale per Comuni, Province e Regione», comunicato del 23 dicembre 2026 — Regione Abruzzo",
+          "url": "http://www.regione.abruzzo.it/notizie/enti-locali-al-avvisi-assunzione-di-nuovo-personale-comuni-province-e-regione"
+        }
+      ]
     }
   ]
 }
