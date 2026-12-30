@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-La pagina dei materiali del libro «È un tuo diritto»: normaria.net/bonus/
+La pagina dei materiali del libro «È un tuo diritto»: normaria.net/diritto-7284/
 
 È l'indirizzo stampato nel libro (pagina 200) e nell'ebook. ATTENZIONE:
-- l'indirizzo /bonus/ non va mai cambiato, i libri stampati lo portano per sempre;
+- l'indirizzo /diritto-7284/ non va mai cambiato, i libri stampati lo portano per sempre;
 - i due file si scaricano SENZA chiedere l'email: Amazon KDP vieta nei libri i
   link a moduli che chiedono dati ai lettori. Per questo il modulo sta in una
-  pagina a parte (/bonus/iscrizione.html) e non qui.
-Le due pagine sono fuori dalla sitemap e dai motori di ricerca.
+  pagina a parte (/diritto-7284/iscrizione.html) e non qui.
+Le due pagine sono fuori dalla sitemap e dai motori di ricerca, e riservate a chi ha il libro:
+nessuna pagina del sito (nemmeno privacy o robots.txt) deve citarne l'indirizzo.
 """
 import pathlib
 import sys
@@ -17,7 +18,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import comune  # noqa: E402
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
-NOINDEX = '  <meta name="robots" content="noindex">\n'
+CARTELLA = "diritto-7284"
+NOINDEX = '  <meta name="robots" content="noindex, nofollow, noarchive">\n'
 
 # modulo Brevo della lista «Bonus - È un tuo diritto (lettori)» (#11). Il token finisce con "==".
 MODULO_BONUS = "https://7afa150f.sibforms.com/serve/MUIFALsqmHFcEhdF3RKMMVEACXz7zOQ987mtfwhjRtzEpUu0wUo83_QVOeY5E4ePYgHYuDqkoo-680BbC_uiJLvFAKnAFCT2zwSnja-pTIg1g0XGTYOxyaXAfOom6_Hooe4B3Lgd4QE3BmfAii7biL5ykVsfZeQBP1aA3nzML_e6hQZwr8jG1pwiYM_2ZU6Q-ZA2tiegwYs7FqaNpQ=="
@@ -113,21 +115,21 @@ ISCRIZIONE = f"""  <main id="contenuto">
 
 
 def main():
-    c = RADICE / "bonus"
+    c = RADICE / CARTELLA
     c.mkdir(exist_ok=True)
     (c / "index.html").write_text(comune.pagina(
         titolo="Lettere e scadenze di «È un tuo diritto» — Normaria",
         descrizione="Le cinque lettere in Word e il foglio delle scadenze del libro "
                     "«È un tuo diritto», da scaricare gratis.",
-        canonico=f"{comune.SITO}/bonus/", attiva="", corpo=BONUS, su="../", extra=NOINDEX),
+        canonico=f"{comune.SITO}/{CARTELLA}/", attiva="", corpo=BONUS, su="../", extra=NOINDEX),
         encoding="utf-8")
     (c / "iscrizione.html").write_text(comune.pagina(
         titolo="Ricevi i prossimi materiali — Normaria",
         descrizione="Lascia la tua email per ricevere nuove lettere e aggiornamenti "
                     "del libro «È un tuo diritto».",
-        canonico=f"{comune.SITO}/bonus/iscrizione.html", attiva="", corpo=ISCRIZIONE,
+        canonico=f"{comune.SITO}/{CARTELLA}/iscrizione.html", attiva="", corpo=ISCRIZIONE,
         su="../", extra=NOINDEX).replace(ESITO_ESTRATTO, ESITO_BONUS), encoding="utf-8")
-    print("Fatto: bonus/index.html e bonus/iscrizione.html")
+    print("Fatto: pagine riservate ai lettori del libro")
 
 
 if __name__ == "__main__":
