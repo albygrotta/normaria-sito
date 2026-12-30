@@ -81,6 +81,8 @@ def modulo(su="", id_form="modulo-estratto"):
                autocomplete="off" aria-hidden="true" class="trappola">
         <input type="hidden" name="locale" value="it">
         <input type="hidden" name="html_type" value="simple">
+        <!-- la pagina del sito da cui parte l'iscrizione: la scrive lo script all'invio -->
+        <input type="hidden" name="PROVENIENZA" value="">
         <label class="consenso">
           <input type="checkbox" required name="consenso">
           <span>Acconsento a ricevere l'estratto in PDF via email. Ho letto
@@ -106,6 +108,8 @@ SCRIPT_MODULO = """
       var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        var provenienza = f.querySelector('input[name=PROVENIENZA]');
+        if (provenienza) provenienza.value = location.pathname;
         // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
         // che iscrive anche alle spiegazioni
         if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
@@ -118,7 +122,7 @@ SCRIPT_MODULO = """
           f.querySelector('.signup-riga').hidden = true;
           f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
-          esito.textContent = 'Fatto. Ti abbiamo mandato una email con l\u2019estratto: controlla la posta, e anche la cartella spam se non la vedi.';
+          esito.textContent = 'Manca un passo: ti abbiamo mandato una email, premi il link di conferma e ti arriva l\u2019estratto. Se non la vedi, guarda nella cartella spam.';
           esito.hidden = false;
         });
       }

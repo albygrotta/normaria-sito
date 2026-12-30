@@ -194,6 +194,8 @@
       var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        var provenienza = f.querySelector('input[name=PROVENIENZA]');
+        if (provenienza) provenienza.value = location.pathname;
         // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
         // che iscrive anche alle spiegazioni
         if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
@@ -206,7 +208,7 @@
           f.querySelector('.signup-riga').hidden = true;
           f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
-          esito.textContent = 'Fatto. Ti abbiamo mandato una email con l’estratto: controlla la posta, e anche la cartella spam se non la vedi.';
+          esito.textContent = 'Manca un passo: ti abbiamo mandato una email, premi il link di conferma e ti arriva l’estratto. Se non la vedi, guarda nella cartella spam.';
           esito.hidden = false;
         });
       }

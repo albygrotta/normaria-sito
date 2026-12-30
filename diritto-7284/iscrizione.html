@@ -145,6 +145,8 @@
       var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        var provenienza = f.querySelector('input[name=PROVENIENZA]');
+        if (provenienza) provenienza.value = location.pathname;
         // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
         // che iscrive anche alle spiegazioni
         if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;

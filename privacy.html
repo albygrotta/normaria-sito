@@ -43,7 +43,7 @@
 
     <h2>2. Quali dati raccogliamo</h2>
     <ul>
-      <li><strong>Dati che ci fornisci tu:</strong> l'indirizzo email che inserisci nel modulo per ricevere l'estratto gratuito in PDF o nel modulo per i lettori di «È un tuo diritto». I file riservati ai lettori del libro si scaricano senza lasciare dati.</li>
+      <li><strong>Dati che ci fornisci tu:</strong> l'indirizzo email che inserisci nel modulo per ricevere l'estratto gratuito in PDF o nel modulo per i lettori di «È un tuo diritto». Con il modulo dell'estratto registriamo anche la pagina del sito da cui ti iscrivi, per capire quali articoli sono utili. I file riservati ai lettori del libro si scaricano senza lasciare dati.</li>
       <li><strong>Dati raccolti automaticamente:</strong> dati tecnici di navigazione (indirizzo IP, tipo di browser, pagine visitate) eventualmente registrati dal fornitore di hosting per motivi di sicurezza e funzionamento del sito.</li>
     </ul>
 
@@ -145,6 +145,8 @@
       var spiegazioni = f.querySelector('.consenso-spiegazioni');
       f.addEventListener('submit', function () {
         inviato = true;
+        var provenienza = f.querySelector('input[name=PROVENIENZA]');
+        if (provenienza) provenienza.value = location.pathname;
         // la seconda casella e' facoltativa: solo chi la spunta passa dal modulo
         // che iscrive anche alle spiegazioni
         if (spiegazioni && spiegazioni.checked) f.action = f.dataset.spiegazioni;
@@ -157,7 +159,7 @@
           f.querySelector('.signup-riga').hidden = true;
           f.querySelectorAll('.consenso').forEach(function (c) { c.hidden = true; });
           esito.className = 'esito riuscito';
-          esito.textContent = 'Fatto. Ti abbiamo mandato una email con l’estratto: controlla la posta, e anche la cartella spam se non la vedi.';
+          esito.textContent = 'Manca un passo: ti abbiamo mandato una email, premi il link di conferma e ti arriva l’estratto. Se non la vedi, guarda nella cartella spam.';
           esito.hidden = false;
         });
       }

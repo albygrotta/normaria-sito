@@ -25,8 +25,8 @@ NOINDEX = '  <meta name="robots" content="noindex, nofollow, noarchive">\n'
 MODULO_BONUS = "https://7afa150f.sibforms.com/serve/MUIFALsqmHFcEhdF3RKMMVEACXz7zOQ987mtfwhjRtzEpUu0wUo83_QVOeY5E4ePYgHYuDqkoo-680BbC_uiJLvFAKnAFCT2zwSnja-pTIg1g0XGTYOxyaXAfOom6_Hooe4B3Lgd4QE3BmfAii7biL5ykVsfZeQBP1aA3nzML_e6hQZwr8jG1pwiYM_2ZU6Q-ZA2tiegwYs7FqaNpQ=="
 
 # il messaggio dopo l'invio, nello script comune, parla dell'estratto: qui va cambiato
-ESITO_ESTRATTO = ("Fatto. Ti abbiamo mandato una email con l\u2019estratto: controlla la posta, "
-                  "e anche la cartella spam se non la vedi.")
+ESITO_ESTRATTO = ("Manca un passo: ti abbiamo mandato una email, premi il link di conferma e ti arriva "
+                  "l\u2019estratto. Se non la vedi, guarda nella cartella spam.")
 ESITO_BONUS = "Fatto. Ti scriviamo appena è pronto il prossimo materiale."
 
 BONUS = """  <main id="contenuto">
