@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 470" width="330" height="470"
+     role="img" aria-label="Quanto resta di uno stipendio netto di 1.400 euro nei tre casi di pignoramento"
+     style="min-width:0;max-width:340px;margin:0 auto">
+  <style>
+    .bg    { fill:#F5F0E6; }
+    .head  { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500;
+             fill:#9E2B25; letter-spacing:1.6px; }
+    .caso  { font-family:"IBM Plex Sans",sans-serif; font-size:13px; font-weight:600; fill:#111D30; }
+    .d     { font-family:"IBM Plex Sans",sans-serif; font-size:11.5px; fill:#4A5468; }
+    .resta { font-family:"IBM Plex Mono",monospace; font-size:12px; font-weight:500; fill:#F5F0E6; }
+    .via   { font-family:"IBM Plex Mono",monospace; font-size:12px; font-weight:500; fill:#F5F0E6; }
+    .foot  { font-family:"IBM Plex Sans",sans-serif; font-size:11.5px; fill:#4A5468; }
+    .leg   { font-family:"IBM Plex Sans",sans-serif; font-size:11px; fill:#4A5468; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="330" height="470"/>
+
+  <text class="head" x="14" y="22">SU 1.400 EURO NETTI</text>
+  <line x1="14" y1="32" x2="316" y2="32" stroke="#9E2B25" stroke-width="2"/>
+
+  <!-- legenda -->
+  <rect x="14" y="44" width="12" height="12" fill="#111D30"/>
+  <text class="leg" x="32" y="54">resta a te</text>
+  <rect x="120" y="44" width="12" height="12" fill="#9E2B25"/>
+  <text class="leg" x="138" y="54">va al creditore</text>
+
+  <!-- caso 1: banca o finanziaria, un quinto -->
+  <text class="caso" x="14" y="86">Banca o finanziaria</text>
+  <text class="d" x="14" y="103">Un quinto del netto</text>
+  <rect x="14" y="112" width="241.6" height="28" fill="#111D30"/>
+  <rect x="255.6" y="112" width="60.4" height="28" fill="#9E2B25"/>
+  <text class="resta" x="22" y="131">1.120 €</text>
+  <text class="via" x="261" y="131">280</text>
+
+  <!-- caso 2: cartella esattoriale, un decimo -->
+  <text class="caso" x="14" y="178">Cartella esattoriale</text>
+  <text class="d" x="14" y="195">Un decimo, sotto i 2.500 € di stipendio</text>
+  <rect x="14" y="204" width="271.8" height="28" fill="#111D30"/>
+  <rect x="285.8" y="204" width="30.2" height="28" fill="#9E2B25"/>
+  <text class="resta" x="22" y="223">1.260 €</text>
+  <text class="via" x="288" y="223">140</text>
+
+  <!-- caso 3: cause diverse, tetto della meta' -->
+  <text class="caso" x="14" y="270">Più creditori, cause diverse</text>
+  <text class="d" x="14" y="287">Il tetto che non si può superare</text>
+  <rect x="14" y="296" width="151" height="28" fill="#111D30"/>
+  <rect x="165" y="296" width="151" height="28" fill="#9E2B25"/>
+  <text class="resta" x="22" y="315">700 €</text>
+  <text class="via" x="173" y="315">700</text>
+
+  <!-- nota finale -->
+  <line x1="14" y1="358" x2="316" y2="358" stroke="#D8D0BE" stroke-width="1"/>
+  <text class="foot" x="14" y="380">La metà dello stipendio arriva comunque,</text>
+  <text class="foot" x="14" y="398">quanti che siano i creditori: è il limite</text>
+  <text class="foot" x="14" y="416">del quinto comma dell'articolo 545.</text>
+  <text class="foot" x="14" y="444">Sulla pensione il calcolo è diverso:</text>
+  <text class="foot" x="14" y="462">prima si mette da parte la quota intoccabile.</text>
+</svg>
