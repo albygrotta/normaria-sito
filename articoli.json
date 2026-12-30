@@ -1393,6 +1393,109 @@
           "url": "http://www.regione.abruzzo.it/notizie/enti-locali-al-avvisi-assunzione-di-nuovo-personale-comuni-province-e-regione"
         }
       ]
+    },
+    {
+      "slug": "pignoramento-stipendio-quanto-possono-trattenere",
+      "titolo": "Pignoramento dello stipendio: quanto possono trattenerti davvero",
+      "occhiello": "Il diritto per tutti",
+      "sommario": "Per i debiti ordinari il tetto è un quinto del netto, per le cartelle esattoriali scende a un decimo sotto i 2.500 euro, e con più creditori non si va mai oltre la metà. Dal 1° gennaio 2027 cambia la norma di riferimento, non le percentuali.",
+      "data": "2026-12-30",
+      "aggiornato": "2026-12-30",
+      "titolo_seo": "Pignoramento stipendio: i limiti 2027",
+      "descrizione_seo": "Un quinto per i debiti ordinari, un decimo per le cartelle sotto i 2.500 €, mai oltre metà stipendio: le soglie dell'art. 545 c.p.c. con esempi in euro.",
+      "manuali": [
+        "e-un-tuo-diritto",
+        "lavoro"
+      ],
+      "faq": [
+        {
+          "d": "Ti possono pignorare tutto lo stipendio?",
+          "r": "No. Per i debiti ordinari il limite è un quinto dello stipendio netto, e anche quando i creditori sono più di uno con cause diverse le trattenute non possono superare la metà del netto. Il calcolo si fa sempre sul netto, non sul lordo."
+        },
+        {
+          "d": "Quanto può trattenere l'Agenzia delle Entrate-Riscossione?",
+          "r": "Dipende dallo stipendio: un decimo fino a 2.500 euro netti al mese, un settimo fra 2.500 e 5.000 euro, un quinto oltre i 5.000. Su 1.400 euro netti la trattenuta è quindi di 140 euro."
+        },
+        {
+          "d": "La pensione si può pignorare?",
+          "r": "Sì, ma solo per la parte che supera il doppio dell'assegno sociale, e comunque mai sotto i 1.000 euro. Nel 2026 restano intoccabili 1.092,48 euro; il quinto si calcola solo su quello che avanza."
+        },
+        {
+          "d": "Possono bloccare lo stipendio già arrivato sul conto corrente?",
+          "r": "Le somme accreditate prima del pignoramento restano libere fino al triplo dell'assegno sociale, cioè 1.638,72 euro nel 2026. Quello che supera questa cifra può essere bloccato per intero; sugli accrediti successivi valgono di nuovo i limiti ordinari."
+        },
+        {
+          "d": "Che cosa cambia dal 1° gennaio 2027?",
+          "r": "Cambia solo la norma da citare. Le fasce del pignoramento esattoriale passano dall'articolo 72-ter del d.P.R. 602/1973 all'articolo 171 del d.lgs. 33/2025, il nuovo testo unico della riscossione. Le percentuali restano le stesse."
+        }
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 545 del codice di procedura civile (crediti impignorabili), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-10-28;1443~art545!vig="
+        },
+        {
+          "testo": "Art. 72-ter del d.P.R. 29 settembre 1973, n. 602 (limiti di pignorabilità per la riscossione), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602~art72ter!vig="
+        },
+        {
+          "testo": "Art. 171 del d.lgs. 24 marzo 2025, n. 33, testo unico in materia di versamenti e di riscossione, in vigore dal 1° gennaio 2027 — Documentazione economica e finanziaria",
+          "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/getArticoloDetailFromResultList.do?id=%7B656DFD1E-F9EF-4BDA-B1F3-60EDE4E903B7%7D&codiceOrdinamento=0000000000001710000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "testo": "Rivalutazione delle pensioni per il 2027 (+3,2%): decreto interministeriale 13 novembre 2026, in Gazzetta Ufficiale n. 274 del 24 novembre 2026",
+          "url": "https://www.pmi.it/economia/lavoro/499384/rivalutazione-assegno-sociale-importo-requisiti.html"
+        }
+      ]
+    },
+    {
+      "slug": "convivente-eredita-diritto-abitazione",
+      "titolo": "Il convivente eredita? No, e il problema vero è la casa",
+      "occhiello": "Il diritto per tutti",
+      "sommario": "Senza testamento il convivente di fatto non prende nulla: il patrimonio va ai parenti del defunto. La legge gli riconosce solo il diritto di restare nella casa comune, da due a cinque anni. Che cosa si può fare prima.",
+      "data": "2026-12-30",
+      "aggiornato": "2026-12-30",
+      "titolo_seo": "Il convivente eredita? La risposta",
+      "descrizione_seo": "Senza testamento il convivente di fatto non eredita. Gli resta il diritto di abitazione per due-cinque anni: durata, limiti della legittima e i tre rimedi.",
+      "manuali": [
+        "e-un-tuo-diritto"
+      ],
+      "faq": [
+        {
+          "d": "Il convivente eredita se non c'è testamento?",
+          "r": "No. Il convivente di fatto non rientra fra gli eredi legittimi previsti dal codice civile: senza testamento il patrimonio va a figli, genitori, fratelli o altri parenti fino al sesto grado. La legge 76 del 2016 non ha cambiato questo punto."
+        },
+        {
+          "d": "Quanto può restare nella casa il convivente superstite?",
+          "r": "Due anni se la convivenza è durata fino a due anni, un periodo pari alla convivenza se è durata di più, e in ogni caso mai oltre cinque anni. Se in casa abitano figli minori o disabili il diritto non può durare meno di tre anni."
+        },
+        {
+          "d": "Quanto si può lasciare al convivente per testamento?",
+          "r": "Solo la quota disponibile: metà del patrimonio con un figlio, un terzo con due o più figli, due terzi se restano solo genitori o nonni, tutto se non ci sono parenti stretti. Oltre quel limite gli eredi possono chiedere la riduzione."
+        },
+        {
+          "d": "L'unito civilmente eredita come un coniuge?",
+          "r": "Sì. L'unione civile è equiparata al matrimonio sul piano successorio: il partner eredita anche senza testamento, ha diritto alla legittima, al diritto di abitazione a vita e alla reversibilità. La convivenza di fatto no."
+        }
+      ],
+      "fonti": [
+        {
+          "testo": "Art. 1, commi 36-65, della legge 20 maggio 2016, n. 76 (unioni civili e convivenze di fatto), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-05-20;76~art1!vig="
+        },
+        {
+          "testo": "Artt. 565 e seguenti del codice civile (successione legittima), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art565!vig="
+        },
+        {
+          "testo": "Artt. 536-542 del codice civile (quote riservate ai legittimari), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art536!vig="
+        },
+        {
+          "testo": "Diritti successori del convivente di fatto — Notaio Del Monte",
+          "url": "https://www.notaiodelmonte.it/diritti-successori-del-convivente/"
+        }
+      ]
     }
   ]
 }
