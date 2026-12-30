@@ -82,9 +82,21 @@ def sezione(s):
         </div>"""
 
 
+GENERE_PREDEFINITO = "Preparazione ai concorsi pubblici"
+
+
 def tutti(sezioni):
-    """Tutti i manuali di tutte le sezioni, in ordine di pagina."""
-    return [m for s in sezioni for m in s["manuali"]]
+    """Tutti i titoli di tutte le sezioni, in ordine di pagina.
+
+    Ogni titolo si porta dietro il genere della sua sezione: le guide per il
+    pubblico generale non sono preparazione ai concorsi, e dirlo a Google
+    sbagliato le farebbe cercare dal pubblico sbagliato."""
+    elenco = []
+    for s in sezioni:
+        genere = s.get("genere") or GENERE_PREDEFINITO
+        for m in s["manuali"]:
+            elenco.append({**m, "_genere": genere})
+    return elenco
 
 
 def dati_per_google(manuali):
@@ -97,7 +109,7 @@ def dati_per_google(manuali):
             "bookFormat": "https://schema.org/Paperback",
             "inLanguage": "it",
             "about": m["materia"],
-            "genre": "Preparazione ai concorsi pubblici",
+            "genre": m.get("_genere", GENERE_PREDEFINITO),
             "publisher": {"@type": "Organization", "name": "Normaria Edizioni"},
             "description": m["descrizione"],
             **({"image": SITO + "/" + m["copertina"]} if m.get("copertina") else {}),
@@ -135,7 +147,7 @@ def cifre(sezioni):
                 for m in per_materia["manuali"] if m.get("misura"))
     return ('<div class="cifre">\n'
             f'          <div><p class="n">{len(manuali)}</p>'
-            '<p class="e">manuali<br>in catalogo</p></div>\n'
+            '<p class="e">titoli<br>in catalogo</p></div>\n'
             f'          <div><p class="n">{norme:,}</p>'.replace(",", ".")
             + '<p class="e">norme ridotte a scheda<br>nella collana per materia</p></div>\n'
             '          <div><p class="n">4</p>'
@@ -151,7 +163,7 @@ def main():
     pagina = sostituisci(pagina, "SCHEMA", dati_per_google(tutti(sezioni)))
     pagina = sostituisci(pagina, "CIFRE", "        " + cifre(sezioni))
     PAGINA.write_text(pagina, encoding="utf-8")
-    print(f"Fatto: {len(tutti(sezioni))} manuali in {len(sezioni)} sezioni")
+    print(f"Fatto: {len(tutti(sezioni))} titoli in {len(sezioni)} sezioni")
 
 
 if __name__ == "__main__":
