@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 496" width="330" height="496"
+     role="img" aria-label="Lo schema dell'articolo 11 della legge 241/1990: da dove nasce l'accordo, la differenza fra accordo integrativo e accordo sostitutivo, le regole comuni e il giudice competente"
+     style="min-width:0;max-width:340px;margin:0 auto">
+  <style>
+    .bg   { fill:#F5F0E6; }
+    .card { fill:#ffffff; stroke:#D8D0BE; stroke-width:1; }
+    .head { font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.6px; }
+    .e    { font-family:"IBM Plex Mono",monospace; font-size:9.5px; font-weight:500;
+            fill:#9E2B25; letter-spacing:1.1px; }
+    .t    { font-family:"IBM Plex Sans",sans-serif; font-size:13px; font-weight:600; fill:#111D30; }
+    .d    { font-family:"IBM Plex Sans",sans-serif; font-size:11.5px; fill:#4A5468; }
+    .sm   { font-family:"IBM Plex Sans",sans-serif; font-size:10.5px; fill:#4A5468; }
+    .foot { font-family:"IBM Plex Sans",sans-serif; font-size:11px; fill:#4A5468; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="330" height="496"/>
+
+  <text class="head" x="14" y="22">ACCORDO INVECE DI PROVVEDIMENTO</text>
+  <line x1="14" y1="32" x2="316" y2="32" stroke="#9E2B25" stroke-width="2"/>
+
+  <!-- punto di partenza -->
+  <rect class="card" x="14" y="46" width="302" height="62" rx="2"/>
+  <text class="e" x="26" y="64">DA DOVE NASCE</text>
+  <text class="d" x="26" y="82">Art. 10: osservazioni e proposte</text>
+  <text class="d" x="26" y="98">presentate dal privato nel procedimento</text>
+
+  <line x1="165" y1="108" x2="165" y2="124" stroke="#9E2B25" stroke-width="1.5"/>
+  <path d="M161 120 L165 127 L169 120 Z" fill="#9E2B25"/>
+
+  <!-- due forme -->
+  <rect class="card" x="14" y="130" width="146" height="122" rx="2"/>
+  <text class="e" x="26" y="148">INTEGRATIVO</text>
+  <text class="d" x="26" y="168">Determina il</text>
+  <text class="d" x="26" y="183">contenuto</text>
+  <text class="d" x="26" y="198">discrezionale del</text>
+  <text class="d" x="26" y="213">provvedimento,</text>
+  <text class="d" x="26" y="228">che viene adottato</text>
+  <text class="d" x="26" y="243">lo stesso.</text>
+
+  <rect class="card" x="170" y="130" width="146" height="122" rx="2"/>
+  <text class="e" x="182" y="148">SOSTITUTIVO</text>
+  <text class="d" x="182" y="168">Prende il posto</text>
+  <text class="d" x="182" y="183">del provvedimento,</text>
+  <text class="d" x="182" y="198">che non viene</text>
+  <text class="d" x="182" y="213">adottato. Stessi</text>
+  <text class="d" x="182" y="228">controlli dell'atto</text>
+  <text class="d" x="182" y="243">sostituito (c. 3).</text>
+
+  <line x1="165" y1="252" x2="165" y2="268" stroke="#9E2B25" stroke-width="1.5"/>
+  <path d="M161 264 L165 271 L169 264 Z" fill="#9E2B25"/>
+
+  <!-- regole comuni -->
+  <rect class="card" x="14" y="274" width="302" height="110" rx="2"/>
+  <text class="e" x="26" y="292">PER ENTRAMBI</text>
+  <text class="d" x="26" y="312">Forma scritta a pena di nullità (c. 2)</text>
+  <text class="d" x="26" y="330">Motivazione ai sensi dell'art. 3 (c. 2)</text>
+  <text class="d" x="26" y="348">Principi del codice civile, se compatibili</text>
+  <text class="d" x="26" y="364">Prima della firma, la determinazione</text>
+  <text class="d" x="26" y="379">dell'organo competente (c. 4-bis)</text>
+
+  <!-- recesso -->
+  <rect class="card" x="14" y="396" width="302" height="64" rx="2"/>
+  <text class="e" x="26" y="414">SE LA PA CAMBIA IDEA</text>
+  <text class="d" x="26" y="434">Recesso per sopravvenuti motivi di</text>
+  <text class="d" x="26" y="450">pubblico interesse, con indennizzo (c. 4)</text>
+
+  <text class="foot" x="14" y="480">Controversie: giudice amministrativo, giurisdizione esclusiva.</text>
+</svg>
