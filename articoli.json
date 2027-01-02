@@ -1532,6 +1532,49 @@
           "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=13&art.idGruppo=39&art.flagTipoArticolo=2&art.codiceRedazionale=010G0127&art.idArticolo=133&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2010-07-07&art.progressivo=0"
         }
       ]
+    },
+    {
+      "slug": "inail-109-collaboratori-tecnici-una-sola-area",
+      "titolo": "Concorso INAIL, 109 posti per diplomati tecnici: si può concorrere per più di un'Area?",
+      "occhiello": "Concorsi in corso",
+      "sommario": "Centonove assunzioni a tempo indeterminato all'INAIL, aperte ai diplomati di istituto tecnico. Le tre Aree, i diplomi ammessi, la regola che esclude chi presenta più di una domanda, le due soglie da superare e il peso dei titoli.",
+      "data": "2027-01-02",
+      "aggiornato": "2027-01-02",
+      "titolo_seo": "Concorso INAIL 109 collaboratori tecnici: una sola Area",
+      "descrizione_seo": "Concorso INAIL per 109 collaboratori tecnici enti di ricerca: domande entro il 16 gennaio 2027, diplomi ammessi per le Aree A, B1 e B2, divieto di più domande, soglie di 18/30 e 24/40, titoli fino a 30 punti.",
+      "manuali": [
+        "previdenza"
+      ],
+      "fonti": [
+        {
+          "testo": "Bando di concorso INAIL per 109 collaboratori tecnici enti di ricerca (determinazione 16 dicembre 2026, n. 370) — portale inPA",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=a14cdbbccabc4dc8be92b88ae2e3679d"
+        },
+        {
+          "testo": "Avviso dell'INAIL sul concorso per 109 collaboratori tecnici enti di ricerca, 18 dicembre 2026",
+          "url": "https://www.inail.it/portale/it/inail-comunica/avvisi/avviso.2026.12.avv-conc-109-coll-tec-dic-26.html"
+        },
+        {
+          "testo": "Art. 5 del d.p.r. 9 maggio 1994, n. 487 (riserve di posti e titoli di preferenza), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1994-05-09;487~art5!vig="
+        },
+        {
+          "testo": "Art. 20 della legge 5 febbraio 1992, n. 104 (prove d'esame nei concorsi pubblici), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art20!vig="
+        },
+        {
+          "testo": "Art. 21 della legge 5 febbraio 1992, n. 104 (precedenza nella scelta della sede), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art21!vig="
+        },
+        {
+          "testo": "Art. 35 del d.lgs. 30 marzo 2001, n. 165 (reclutamento e validità delle graduatorie), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art35!vig="
+        },
+        {
+          "testo": "Artt. 3 e 18 della legge 12 marzo 1999, n. 68 (collocamento mirato), testo vigente — Normattiva",
+          "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68~art3!vig="
+        }
+      ]
     }
   ]
 }
