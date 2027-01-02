@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 424" width="330" height="424" role="img" aria-label="Percorso del concorso INAIL per collaboratori tecnici: preselezione eventuale, prova teorico-pratica, prova orale, titoli e totale di cento punti" style="min-width:0;max-width:340px;margin:0 auto">
+  <rect width="330" height="424" fill="#F5F0E6"/>
+
+  <text x="20" y="26" font-family="'IBM Plex Mono',monospace" font-size="10" letter-spacing="1.6" fill="#9E2B25">DAL TEST ALLA GRADUATORIA</text>
+  <line x1="20" y1="34" x2="310" y2="34" stroke="#9E2B25" stroke-width="1"/>
+
+  <!-- 1 preselezione -->
+  <rect x="20" y="48" width="290" height="58" fill="none" stroke="#4A5468" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="34" y="70" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1" fill="#111D30">PRESELEZIONE</text>
+  <text x="34" y="85" font-family="'IBM Plex Sans',sans-serif" font-size="9.5" fill="#4A5468">solo se le domande sono molte</text>
+  <text x="34" y="98" font-family="'IBM Plex Sans',sans-serif" font-size="9.5" fill="#4A5468">passano 5 volte i posti</text>
+  <text x="296" y="74" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="13" fill="#9E2B25">465 / 40 / 40</text>
+  <text x="296" y="89" text-anchor="end" font-family="'IBM Plex Sans',sans-serif" font-size="9" fill="#4A5468">area A / B1 / B2</text>
+
+  <line x1="165" y1="106" x2="165" y2="120" stroke="#111D30" stroke-width="1"/>
+  <path d="M161 116 L165 122 L169 116 Z" fill="#111D30"/>
+
+  <!-- 2 teorico-pratica -->
+  <rect x="20" y="124" width="290" height="54" fill="none" stroke="#111D30" stroke-width="1.4"/>
+  <text x="34" y="146" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1" fill="#111D30">PROVA TEORICO-PRATICA</text>
+  <text x="34" y="163" font-family="'IBM Plex Sans',sans-serif" font-size="9.5" fill="#4A5468">quiz al computer</text>
+  <text x="296" y="148" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#9E2B25">30</text>
+  <text x="296" y="163" text-anchor="end" font-family="'IBM Plex Sans',sans-serif" font-size="9" fill="#4A5468">soglia 18</text>
+
+  <line x1="165" y1="178" x2="165" y2="192" stroke="#111D30" stroke-width="1"/>
+  <path d="M161 188 L165 194 L169 188 Z" fill="#111D30"/>
+
+  <!-- 3 orale -->
+  <rect x="20" y="196" width="290" height="54" fill="none" stroke="#111D30" stroke-width="1.4"/>
+  <text x="34" y="218" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1" fill="#111D30">PROVA ORALE</text>
+  <text x="34" y="235" font-family="'IBM Plex Sans',sans-serif" font-size="9.5" fill="#4A5468">più inglese e informatica</text>
+  <text x="296" y="220" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#9E2B25">40</text>
+  <text x="296" y="235" text-anchor="end" font-family="'IBM Plex Sans',sans-serif" font-size="9" fill="#4A5468">soglia 24</text>
+
+  <line x1="165" y1="250" x2="165" y2="264" stroke="#111D30" stroke-width="1"/>
+  <path d="M161 260 L165 266 L169 260 Z" fill="#111D30"/>
+
+  <!-- 4 titoli -->
+  <rect x="20" y="268" width="290" height="54" fill="none" stroke="#111D30" stroke-width="1.4"/>
+  <text x="34" y="290" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1" fill="#111D30">TITOLI</text>
+  <text x="34" y="307" font-family="'IBM Plex Sans',sans-serif" font-size="9.5" fill="#4A5468">valutati dopo l'orale</text>
+  <text x="296" y="292" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="17" fill="#9E2B25">30</text>
+  <text x="296" y="307" text-anchor="end" font-family="'IBM Plex Sans',sans-serif" font-size="9" fill="#4A5468">15 + 15</text>
+
+  <line x1="165" y1="322" x2="165" y2="336" stroke="#111D30" stroke-width="1"/>
+  <path d="M161 332 L165 338 L169 332 Z" fill="#111D30"/>
+
+  <!-- totale -->
+  <rect x="20" y="340" width="290" height="46" fill="#111D30"/>
+  <text x="34" y="362" font-family="'IBM Plex Mono',monospace" font-size="10.5" letter-spacing="1" fill="#F5F0E6">GRADUATORIA PER AREA</text>
+  <text x="34" y="377" font-family="'IBM Plex Sans',sans-serif" font-size="9" fill="#F5F0E6" opacity="0.75">valida due anni</text>
+  <text x="296" y="370" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="19" fill="#F5F0E6">100</text>
+
+  <text x="20" y="406" font-family="'IBM Plex Sans',sans-serif" font-size="8.5" fill="#4A5468">Fonte: bando INAIL del 16 dicembre 2026, artt. 7-11 e 14.</text>
+</svg>
